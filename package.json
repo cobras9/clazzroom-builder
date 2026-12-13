@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "npm run validate:content && tsc -b && vite build",
+    "build": "npm run validate:lockfile && npm run validate:content && tsc -b && vite build",
+    "validate:lockfile": "node scripts/validate-lockfile.mjs",
     "validate:content": "vitest run tests/content.test.ts",
-    "test": "vitest run",
+    "test": "node --test tests/platform-lock.test.mjs && vitest run",
     "test:e2e": "playwright test",
     "preview": "vite preview",
     "check": "tsc --noEmit"

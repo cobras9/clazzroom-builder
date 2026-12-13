@@ -12,7 +12,7 @@ React + TypeScript + Vite foundation for `cobras9/clazzroom-builder`.
 ## Run locally
 
 ```bash
-npm install
+npm ci
 npm run dev
 npm run build
 npm test
@@ -26,6 +26,10 @@ In the repository's **Settings → Pages → Build and deployment → Source**, 
 `.github/workflows/deploy-pages.yml` installs the locked dependencies with `npm ci`, runs `npm run build` (including content validation and TypeScript), uploads `dist` and deploys it using the official Pages actions. Pushes to `main` trigger deployment; pushes to `studio-phase1` do not. The Vite base is already `/clazzroom-builder/`.
 
 Before dependency setup, the workflow rejects unresolved merge markers in tracked files. Resolve source and manifest conflicts before committing a merge; regenerate `package-lock.json` with `npm install`, then verify `npm ci` and the build. Do not commit `node_modules` or `.DS_Store`.
+
+The workflow also runs the dependency-free `npm run validate:lockfile` before installation. It requires every declared Rollup and esbuild platform binary to be locked at the matching version and remain optional. macOS-only lockfiles can install locally but fail on the Linux Pages runner; do not add Linux binaries as unconditional dependencies.
+
+If the lockfile is missing platform entries, regenerate it in a clean temporary directory containing **only a copy of `package.json`**, with neither `package-lock.json` nor `node_modules`: run `npm install --package-lock-only --ignore-scripts` there, copy the generated lockfile back, and review it for unintended version changes. Regenerating beside an existing `node_modules` tree can reproduce npm's optional-dependency pruning bug. Run `npm run validate:lockfile`, `npm ci`, build and tests before committing.
 
 To deploy `studio-phase1` without merging its application changes:
 1. Register this same workflow file on the default branch (`main`). GitHub requires the workflow to exist there before manual dispatch is available. Adding **only the workflow file** to `main` does not merge the Studio application changes; this step is not performed automatically.
