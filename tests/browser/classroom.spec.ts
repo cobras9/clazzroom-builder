@@ -29,6 +29,9 @@ for (const lesson of lessons) {
     await nav.getByRole('link',{name:'課堂小測驗'}).click();
     await expect(page.locator('details.card')).toHaveCount(lesson.quiz.length);
 
+    await nav.getByRole('link',{name:'課堂任務'}).click();
+    await expect(page.getByRole('heading',{name:lesson.lesson===7?'🏥 小小中文診所':'🎪 遊戲嘉年華'})).toBeVisible();
+
     await nav.getByRole('link',{name:'課文閱讀'}).click();
     await expect(nav.getByRole('link',{name:'課文閱讀'})).toHaveAttribute('aria-current','page');
     await expect(page.locator('.reading')).toHaveCount(lesson.lines.length);
@@ -58,6 +61,7 @@ for (const lesson of lessons) {
       await button.focus();await page.keyboard.press('Enter');
       await expect(button).toBeDisabled();
     }
+
     await expect(game.getByTestId('sentence-answer')).toHaveText(first.text);
     await expect(game.getByRole('status')).toHaveText('✅ 答對了！');
 
@@ -69,3 +73,26 @@ for (const lesson of lessons) {
     await page.screenshot({path:`test-results/classroom-sentences-${lesson.id}-${test.info().project.name}.png`,fullPage:true});
   });
 }
+
+test('main-side section URLs keep reading, cards and assessments working', async ({page}) => {
+  await page.goto('#/lessons/lesson-07?section=reading');
+  await expect(page.locator('.reading')).toHaveCount(8);
+  await expect(page.getByRole('link', {name:'課文閱讀', exact:true})).toHaveAttribute('aria-current', 'page');
+  await page.goto('#/lessons/lesson-07?section=games');
+  await expect(page.getByRole('button', {name:'抽一張 🎴'})).toHaveCount(5);
+  await page.goto('#/lessons/lesson-07?section=assessment');
+  await expect(page.locator('details.card')).toHaveCount(lessons[0].quiz.length);
+});
+
+test('random decks retain instructions and do not repeat the same card consecutively', async ({page}) => {
+  await page.addInitScript(() => {Math.random = () => 0;});
+  await page.goto('#/lessons/lesson-07?section=cards');
+  for (const [key, items] of Object.entries(lessons[0].activities)) {
+    const deck = page.locator('.card').filter({has:page.getByRole('heading',{name:key,exact:true})});
+    await expect(deck).toContainText('先抽牌，再用中文說一句完整的話。');
+    await deck.getByRole('button').click();
+    await expect(deck.locator('.big')).toHaveText(items[0]);
+    await deck.getByRole('button').click();
+    await expect(deck.locator('.big')).toHaveText(items[1]);
+  }
+});

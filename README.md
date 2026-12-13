@@ -2,7 +2,6 @@
 
 React + TypeScript + Vite foundation for `cobras9/clazzroom-builder`.
 
-<<<<<<< HEAD
 ## Included
 - Complete Lesson 7 and Lesson 8 dialogues supplied by the project user (eight lines each), with reviewed character-level Zhuyin and supplied core phrases
 - Shared lesson schema (Zod), reusable reading and random-card UI
@@ -10,17 +9,7 @@ React + TypeScript + Vite foundation for `cobras9/clazzroom-builder`.
 - Classroom lesson sidebar (overview, reading, core patterns, sentence game, random cards, quiz) and a sentence-reordering game built from each lesson's dialogue
 - Teacher Studio Phase 1: form-based local authoring, persistent drafts, live classroom preview and validated JSON import/export
 - Hash routing and GitHub Pages Actions deployment
-=======
-## Delivered in milestone 1
-- Reusable per-lesson **sidebar navigation**, driven by `sections` in JSON.
-- Lesson 7 and Lesson 8 complete dialogue text and core sentence patterns.
-- Reusable **random card** games, based on lesson `activities`.
-- Reading mode, line focus, print control and vertical Zhuyin renderer (pronunciation data awaiting verification).
-- Teacher Studio Phase 1: JSON import, validation and download.
-- GitHub Pages workflow and hash-based routes.
-
 ## Run locally
->>>>>>> main
 
 ```bash
 npm install
@@ -32,10 +21,11 @@ npm run test:e2e
 ```
 
 ## Publish
-<<<<<<< HEAD
 In the repository's **Settings → Pages → Build and deployment → Source**, choose **GitHub Actions** instead of **Deploy from a branch**. The legacy `main` root contains Vite source files, not a production site; serving `/src/main.tsx` directly cannot run the app.
 
 `.github/workflows/deploy-pages.yml` installs the locked dependencies with `npm ci`, runs `npm run build` (including content validation and TypeScript), uploads `dist` and deploys it using the official Pages actions. Pushes to `main` trigger deployment; pushes to `studio-phase1` do not. The Vite base is already `/clazzroom-builder/`.
+
+Before dependency setup, the workflow rejects unresolved merge markers in tracked files. Resolve source and manifest conflicts before committing a merge; regenerate `package-lock.json` with `npm install`, then verify `npm ci` and the build. Do not commit `node_modules` or `.DS_Store`.
 
 To deploy `studio-phase1` without merging its application changes:
 1. Register this same workflow file on the default branch (`main`). GitHub requires the workflow to exist there before manual dispatch is available. Adding **only the workflow file** to `main` does not merge the Studio application changes; this step is not performed automatically.
@@ -44,19 +34,15 @@ To deploy `studio-phase1` without merging its application changes:
 4. Wait for both **build** and **deploy** to succeed, then use the deployment URL reported by the workflow. A pushed workflow is not evidence of a deployed site.
 
 A branch deployment replaces the repository's single Pages site; it is not a separate preview URL. A later successful `main` deployment replaces it again. This workflow does not change repository settings, merge branches or publish Teacher Studio drafts automatically.
-=======
->>>>>>> main
-
-Push to `main` and set GitHub **Settings > Pages > Build and deployment > Source: GitHub Actions**.
-The Vite base path is `/clazzroom-builder/`.
-
 ## Editing
 
-Edit `content/lesson-07.json` or `content/lesson-08.json`.
-- `sections`: sidebar items and ordering.
+Edit `content/lessons/lesson-07.json` or `content/lessons/lesson-08.json`.
 - `patterns`: core sentence patterns.
 - `activities`: random-card games.
-- `dialogue`: text and per-character Zhuyin (`tokens`).
+- `lines`: dialogue text and per-character Zhuyin (`characters`).
+- `quiz`: learning assessment.
+
+These files are the unified Classroom/Studio source. The older `content/lesson-*.json` files and `src/style.css` remain as legacy reference material; they are not imported by the application. The sidebar uses the shared Classroom sections rather than the older `sections` schema. Its classroom tasks, extra cards and assessment content have been carried into the unified application; the user's reviewed dialogue wording and core phrases remain authoritative.
 
 The editor currently exports JSON for manual commit. It does **not** save to GitHub or offer authentication. To register a newly created lesson, add its import to `src/data.ts`.
 
@@ -74,14 +60,13 @@ JSON import validates before adding a new draft and never overwrites another dra
 To use an export in Classroom, save the downloaded `<id>.json` in `content/lessons/`, register a new lesson in `src/data.ts` (or replace the existing file), run the build and tests, then commit manually. There is no login, backend, remote publishing or automatic Git operation in this milestone.
 
 ## Known limitations
-<<<<<<< HEAD
 - Pronunciation follows the documented dictionary/lexical-tone convention below, not an audio model of connected speech. Teachers may adapt regional variants; automated validation is not proof of linguistic correctness.
 - Browser-local drafts are not synchronized across devices or tabs. Clearing browser storage removes them; exported JSON is the portable backup.
 - No audio service, accounts, or backend.
 - Vite base is set to `/clazzroom-builder/`; adjust if repository name changes.
 
 ## Lesson source and pronunciation review
-The full dialogues and core phrases were supplied by the project user for this change, not reconstructed from a third-party course. Wording, speaker names and punctuation are preserved, including `妳媽媽` in Lesson 7. Core phrases use the existing `patterns` field; existing game decks are unchanged.
+The full dialogues and core phrases were supplied by the project user for this change, not reconstructed from a third-party course. Wording, speaker names and punctuation are preserved, including `妳媽媽` in Lesson 7. Core phrases use the existing `patterns` field; Studio game decks are retained alongside the additional cards from main.
 
 Every dialogue character was reviewed in its word/sentence context. Annotations retain lexical tones (including 一 and 不) rather than applying connected-speech tone sandhi; dictionary neutral tones and particles are explicit. Context-sensitive choices include 為 `ㄨㄟˋ`, 教 in 教室 `ㄐㄧㄠˋ`, 覺 in 覺得 `ㄐㄩㄝˊ`, 給 `ㄍㄟˇ`, 藏 in 捉迷藏 `ㄘㄤˊ`, and complement 得 `˙ㄉㄜ`.
 
@@ -93,14 +78,6 @@ The reader keeps each Han character and its right-hand vertical Zhuyin in one no
 Each `characters` entry must contain one Unicode character and concatenate exactly to the dialogue `text`. Published content requires Zhuyin on every Han character, non-Han text must have none, and game decks must not be empty. Draft lessons may leave readings blank. The structural parser accepts one to three ordered Bopomofo symbols, an optional trailing tone (including explicit first-tone `ˉ`), and a neutral `˙` at either end. Build and Teacher Studio preview/export enforce these checks. Neither validation nor a `published` status establishes source authorization, full-dialogue completeness, or context-sensitive reading accuracy.
 
 ## Classroom
-Each lesson page has a sidebar (a horizontally scrolling bar on narrow screens) linking to its overview, reading, core patterns, sentence game, random cards and quiz. The sentence game (句子重組) splits each multi-clause dialogue line at punctuation, shuffles the phrases and asks students to tap them back into order; it needs no extra JSON fields, so lessons authored in Teacher Studio get it automatically and the Studio preview shows it.
+Each lesson page has a sidebar (a horizontally scrolling bar on narrow screens) linking to its overview, reading, core patterns, sentence game, random cards, classroom task and quiz. Random cards include the instruction to say a complete sentence and avoid consecutive repeats when a deck has multiple cards. Existing `?section=reading`, `games` and `assessment` links continue to work. The sentence game (句子重組) splits each multi-clause dialogue line at punctuation, shuffles the phrases and asks students to tap them back into order; it needs no extra JSON fields, so lessons authored in Teacher Studio get it automatically and the Studio preview shows it.
 
 Browser tests exercise both lessons at desktop and narrow-mobile widths: tone geometry and wrapping, the Zhuyin toggle, sidebar navigation, the sentence game, every card deck, and the Studio authoring flows.
-=======
-
-- **Zhuyin tokens are deliberately blank** until reviewed. This avoids publishing unverified readings. The component renders vertical Zhuyin as soon as values are supplied.
-- Lesson 7 and 8 have lesson-level activities, not yet a full timed three-session curriculum UI.
-- `npm install` and `npm run build` completed successfully in the build environment.
-- No speech service or external API is required.
-- Files are supplied as a ZIP; nothing has been pushed to GitHub.
->>>>>>> main
