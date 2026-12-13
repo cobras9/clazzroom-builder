@@ -8,11 +8,11 @@
       "characters": [
         {
           "text": "東",
-          "zhuyin": ""
+          "zhuyin": "ㄉㄨㄥ"
         },
         {
           "text": "明",
-          "zhuyin": ""
+          "zhuyin": "ㄇㄧㄥˊ"
         },
         {
           "text": "，",
@@ -20,19 +20,19 @@
         },
         {
           "text": "你",
-          "zhuyin": ""
+          "zhuyin": "ㄋㄧˇ"
         },
         {
           "text": "怎",
-          "zhuyin": ""
+          "zhuyin": "ㄗㄣˇ"
         },
         {
           "text": "麼",
-          "zhuyin": ""
+          "zhuyin": "˙ㄇㄜ"
         },
         {
           "text": "了",
-          "zhuyin": ""
+          "zhuyin": "˙ㄌㄜ"
         },
         {
           "text": "？",
@@ -40,35 +40,35 @@
         },
         {
           "text": "為",
-          "zhuyin": ""
+          "zhuyin": "ㄨㄟˋ"
         },
         {
           "text": "什",
-          "zhuyin": ""
+          "zhuyin": "ㄕㄣˊ"
         },
         {
           "text": "麼",
-          "zhuyin": ""
+          "zhuyin": "˙ㄇㄜ"
         },
         {
           "text": "趴",
-          "zhuyin": ""
+          "zhuyin": "ㄆㄚ"
         },
         {
           "text": "在",
-          "zhuyin": ""
+          "zhuyin": "ㄗㄞˋ"
         },
         {
           "text": "桌",
-          "zhuyin": ""
+          "zhuyin": "ㄓㄨㄛ"
         },
         {
           "text": "子",
-          "zhuyin": ""
+          "zhuyin": "˙ㄗ"
         },
         {
           "text": "上",
-          "zhuyin": ""
+          "zhuyin": "ㄕㄤˋ"
         },
         {
           "text": "？",
@@ -82,11 +82,11 @@
       "characters": [
         {
           "text": "老",
-          "zhuyin": ""
+          "zhuyin": "ㄌㄠˇ"
         },
         {
           "text": "師",
-          "zhuyin": ""
+          "zhuyin": "ㄕ"
         },
         {
           "text": "，",
@@ -94,39 +94,39 @@
         },
         {
           "text": "東",
-          "zhuyin": ""
+          "zhuyin": "ㄉㄨㄥ"
         },
         {
           "text": "明",
-          "zhuyin": ""
+          "zhuyin": "ㄇㄧㄥˊ"
         },
         {
           "text": "說",
-          "zhuyin": ""
+          "zhuyin": "ㄕㄨㄛ"
         },
         {
           "text": "他",
-          "zhuyin": ""
+          "zhuyin": "ㄊㄚ"
         },
         {
           "text": "身",
-          "zhuyin": ""
+          "zhuyin": "ㄕㄣ"
         },
         {
           "text": "體",
-          "zhuyin": ""
+          "zhuyin": "ㄊㄧˇ"
         },
         {
           "text": "不",
-          "zhuyin": ""
+          "zhuyin": "ㄅㄨˋ"
         },
         {
           "text": "舒",
-          "zhuyin": ""
+          "zhuyin": "ㄕㄨ"
         },
         {
           "text": "服",
-          "zhuyin": ""
+          "zhuyin": "˙ㄈㄨ"
         },
         {
           "text": "，",
@@ -134,23 +134,587 @@
         },
         {
           "text": "好",
-          "zhuyin": ""
+          "zhuyin": "ㄏㄠˇ"
         },
         {
           "text": "像",
-          "zhuyin": ""
+          "zhuyin": "ㄒㄧㄤˋ"
         },
         {
           "text": "生",
-          "zhuyin": ""
+          "zhuyin": "ㄕㄥ"
         },
         {
           "text": "病",
-          "zhuyin": ""
+          "zhuyin": "ㄅㄧㄥˋ"
         },
         {
           "text": "了",
+          "zhuyin": "˙ㄌㄜ"
+        },
+        {
+          "text": "。",
           "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "老師",
+      "text": "東明，你的臉有點紅，可能是發燒了。你什麼時候開始覺得不舒服？",
+      "characters": [
+        {
+          "text": "東",
+          "zhuyin": "ㄉㄨㄥ"
+        },
+        {
+          "text": "明",
+          "zhuyin": "ㄇㄧㄥˊ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": "ㄋㄧˇ"
+        },
+        {
+          "text": "的",
+          "zhuyin": "˙ㄉㄜ"
+        },
+        {
+          "text": "臉",
+          "zhuyin": "ㄌㄧㄢˇ"
+        },
+        {
+          "text": "有",
+          "zhuyin": "ㄧㄡˇ"
+        },
+        {
+          "text": "點",
+          "zhuyin": "ㄉㄧㄢˇ"
+        },
+        {
+          "text": "紅",
+          "zhuyin": "ㄏㄨㄥˊ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "可",
+          "zhuyin": "ㄎㄜˇ"
+        },
+        {
+          "text": "能",
+          "zhuyin": "ㄋㄥˊ"
+        },
+        {
+          "text": "是",
+          "zhuyin": "ㄕˋ"
+        },
+        {
+          "text": "發",
+          "zhuyin": "ㄈㄚ"
+        },
+        {
+          "text": "燒",
+          "zhuyin": "ㄕㄠ"
+        },
+        {
+          "text": "了",
+          "zhuyin": "˙ㄌㄜ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": "ㄋㄧˇ"
+        },
+        {
+          "text": "什",
+          "zhuyin": "ㄕㄣˊ"
+        },
+        {
+          "text": "麼",
+          "zhuyin": "˙ㄇㄜ"
+        },
+        {
+          "text": "時",
+          "zhuyin": "ㄕˊ"
+        },
+        {
+          "text": "候",
+          "zhuyin": "ㄏㄡˋ"
+        },
+        {
+          "text": "開",
+          "zhuyin": "ㄎㄞ"
+        },
+        {
+          "text": "始",
+          "zhuyin": "ㄕˇ"
+        },
+        {
+          "text": "覺",
+          "zhuyin": "ㄐㄩㄝˊ"
+        },
+        {
+          "text": "得",
+          "zhuyin": "˙ㄉㄜ"
+        },
+        {
+          "text": "不",
+          "zhuyin": "ㄅㄨˋ"
+        },
+        {
+          "text": "舒",
+          "zhuyin": "ㄕㄨ"
+        },
+        {
+          "text": "服",
+          "zhuyin": "˙ㄈㄨ"
+        },
+        {
+          "text": "？",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "東明",
+      "text": "早上的時候就有點不舒服，現在喉嚨痛，頭也很痛。",
+      "characters": [
+        {
+          "text": "早",
+          "zhuyin": "ㄗㄠˇ"
+        },
+        {
+          "text": "上",
+          "zhuyin": "ㄕㄤˋ"
+        },
+        {
+          "text": "的",
+          "zhuyin": "˙ㄉㄜ"
+        },
+        {
+          "text": "時",
+          "zhuyin": "ㄕˊ"
+        },
+        {
+          "text": "候",
+          "zhuyin": "ㄏㄡˋ"
+        },
+        {
+          "text": "就",
+          "zhuyin": "ㄐㄧㄡˋ"
+        },
+        {
+          "text": "有",
+          "zhuyin": "ㄧㄡˇ"
+        },
+        {
+          "text": "點",
+          "zhuyin": "ㄉㄧㄢˇ"
+        },
+        {
+          "text": "不",
+          "zhuyin": "ㄅㄨˋ"
+        },
+        {
+          "text": "舒",
+          "zhuyin": "ㄕㄨ"
+        },
+        {
+          "text": "服",
+          "zhuyin": "˙ㄈㄨ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "現",
+          "zhuyin": "ㄒㄧㄢˋ"
+        },
+        {
+          "text": "在",
+          "zhuyin": "ㄗㄞˋ"
+        },
+        {
+          "text": "喉",
+          "zhuyin": "ㄏㄡˊ"
+        },
+        {
+          "text": "嚨",
+          "zhuyin": "˙ㄌㄨㄥ"
+        },
+        {
+          "text": "痛",
+          "zhuyin": "ㄊㄨㄥˋ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "頭",
+          "zhuyin": "ㄊㄡˊ"
+        },
+        {
+          "text": "也",
+          "zhuyin": "ㄧㄝˇ"
+        },
+        {
+          "text": "很",
+          "zhuyin": "ㄏㄣˇ"
+        },
+        {
+          "text": "痛",
+          "zhuyin": "ㄊㄨㄥˋ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "老師",
+      "text": "我想你是感冒了。你先休息一下，我給你媽媽打電話。",
+      "characters": [
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "想",
+          "zhuyin": "ㄒㄧㄤˇ"
+        },
+        {
+          "text": "你",
+          "zhuyin": "ㄋㄧˇ"
+        },
+        {
+          "text": "是",
+          "zhuyin": "ㄕˋ"
+        },
+        {
+          "text": "感",
+          "zhuyin": "ㄍㄢˇ"
+        },
+        {
+          "text": "冒",
+          "zhuyin": "ㄇㄠˋ"
+        },
+        {
+          "text": "了",
+          "zhuyin": "˙ㄌㄜ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": "ㄋㄧˇ"
+        },
+        {
+          "text": "先",
+          "zhuyin": "ㄒㄧㄢ"
+        },
+        {
+          "text": "休",
+          "zhuyin": "ㄒㄧㄡ"
+        },
+        {
+          "text": "息",
+          "zhuyin": "ㄒㄧˊ"
+        },
+        {
+          "text": "一",
+          "zhuyin": "ㄧ"
+        },
+        {
+          "text": "下",
+          "zhuyin": "ㄒㄧㄚˋ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "給",
+          "zhuyin": "ㄍㄟˇ"
+        },
+        {
+          "text": "你",
+          "zhuyin": "ㄋㄧˇ"
+        },
+        {
+          "text": "媽",
+          "zhuyin": "ㄇㄚ"
+        },
+        {
+          "text": "媽",
+          "zhuyin": "˙ㄇㄚ"
+        },
+        {
+          "text": "打",
+          "zhuyin": "ㄉㄚˇ"
+        },
+        {
+          "text": "電",
+          "zhuyin": "ㄉㄧㄢˋ"
+        },
+        {
+          "text": "話",
+          "zhuyin": "ㄏㄨㄚˋ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "心美",
+      "text": "老師，我的肚子很痛，很想吐。我想去上廁所，可以嗎？",
+      "characters": [
+        {
+          "text": "老",
+          "zhuyin": "ㄌㄠˇ"
+        },
+        {
+          "text": "師",
+          "zhuyin": "ㄕ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "的",
+          "zhuyin": "˙ㄉㄜ"
+        },
+        {
+          "text": "肚",
+          "zhuyin": "ㄉㄨˋ"
+        },
+        {
+          "text": "子",
+          "zhuyin": "˙ㄗ"
+        },
+        {
+          "text": "很",
+          "zhuyin": "ㄏㄣˇ"
+        },
+        {
+          "text": "痛",
+          "zhuyin": "ㄊㄨㄥˋ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "很",
+          "zhuyin": "ㄏㄣˇ"
+        },
+        {
+          "text": "想",
+          "zhuyin": "ㄒㄧㄤˇ"
+        },
+        {
+          "text": "吐",
+          "zhuyin": "ㄊㄨˋ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        },
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "想",
+          "zhuyin": "ㄒㄧㄤˇ"
+        },
+        {
+          "text": "去",
+          "zhuyin": "ㄑㄩˋ"
+        },
+        {
+          "text": "上",
+          "zhuyin": "ㄕㄤˋ"
+        },
+        {
+          "text": "廁",
+          "zhuyin": "ㄘㄜˋ"
+        },
+        {
+          "text": "所",
+          "zhuyin": "ㄙㄨㄛˇ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "可",
+          "zhuyin": "ㄎㄜˇ"
+        },
+        {
+          "text": "以",
+          "zhuyin": "ㄧˇ"
+        },
+        {
+          "text": "嗎",
+          "zhuyin": "˙ㄇㄚ"
+        },
+        {
+          "text": "？",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "張莉",
+      "text": "老師，我陪心美去。",
+      "characters": [
+        {
+          "text": "老",
+          "zhuyin": "ㄌㄠˇ"
+        },
+        {
+          "text": "師",
+          "zhuyin": "ㄕ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "陪",
+          "zhuyin": "ㄆㄟˊ"
+        },
+        {
+          "text": "心",
+          "zhuyin": "ㄒㄧㄣ"
+        },
+        {
+          "text": "美",
+          "zhuyin": "ㄇㄟˇ"
+        },
+        {
+          "text": "去",
+          "zhuyin": "ㄑㄩˋ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "老師",
+      "text": "東明，等一下妳媽媽會來接你，帶你去看醫生。",
+      "characters": [
+        {
+          "text": "東",
+          "zhuyin": "ㄉㄨㄥ"
+        },
+        {
+          "text": "明",
+          "zhuyin": "ㄇㄧㄥˊ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "等",
+          "zhuyin": "ㄉㄥˇ"
+        },
+        {
+          "text": "一",
+          "zhuyin": "ㄧ"
+        },
+        {
+          "text": "下",
+          "zhuyin": "ㄒㄧㄚˋ"
+        },
+        {
+          "text": "妳",
+          "zhuyin": "ㄋㄧˇ"
+        },
+        {
+          "text": "媽",
+          "zhuyin": "ㄇㄚ"
+        },
+        {
+          "text": "媽",
+          "zhuyin": "˙ㄇㄚ"
+        },
+        {
+          "text": "會",
+          "zhuyin": "ㄏㄨㄟˋ"
+        },
+        {
+          "text": "來",
+          "zhuyin": "ㄌㄞˊ"
+        },
+        {
+          "text": "接",
+          "zhuyin": "ㄐㄧㄝ"
+        },
+        {
+          "text": "你",
+          "zhuyin": "ㄋㄧˇ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "帶",
+          "zhuyin": "ㄉㄞˋ"
+        },
+        {
+          "text": "你",
+          "zhuyin": "ㄋㄧˇ"
+        },
+        {
+          "text": "去",
+          "zhuyin": "ㄑㄩˋ"
+        },
+        {
+          "text": "看",
+          "zhuyin": "ㄎㄢˋ"
+        },
+        {
+          "text": "醫",
+          "zhuyin": "ㄧ"
+        },
+        {
+          "text": "生",
+          "zhuyin": "ㄕㄥ"
         },
         {
           "text": "。",
@@ -163,11 +727,11 @@
   "status": "published",
   "sessions": 1,
   "patterns": [
-    "怎麼了？",
-    "為什麼？因為……",
-    "他／她說……",
-    "好像……",
-    "陪……"
+    "怎麼了",
+    "為什麼？因為",
+    "說他/她",
+    "好像",
+    "陪"
   ],
   "activities": {
     "symptoms": [

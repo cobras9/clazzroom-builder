@@ -2,6 +2,15 @@
 
 React + TypeScript + Vite foundation for `cobras9/clazzroom-builder`.
 
+<<<<<<< HEAD
+## Included
+- Complete Lesson 7 and Lesson 8 dialogues supplied by the project user (eight lines each), with reviewed character-level Zhuyin and supplied core phrases
+- Shared lesson schema (Zod), reusable reading and random-card UI
+- Traditional Chinese with character-level vertical Zhuyin
+- Classroom lesson sidebar (overview, reading, core patterns, sentence game, random cards, quiz) and a sentence-reordering game built from each lesson's dialogue
+- Teacher Studio Phase 1: form-based local authoring, persistent drafts, live classroom preview and validated JSON import/export
+- Hash routing and GitHub Pages Actions deployment
+=======
 ## Delivered in milestone 1
 - Reusable per-lesson **sidebar navigation**, driven by `sections` in JSON.
 - Lesson 7 and Lesson 8 complete dialogue text and core sentence patterns.
@@ -11,14 +20,32 @@ React + TypeScript + Vite foundation for `cobras9/clazzroom-builder`.
 - GitHub Pages workflow and hash-based routes.
 
 ## Run locally
+>>>>>>> main
 
 ```bash
 npm install
 npm run dev
 npm run build
+npm test
+npx playwright install chromium
+npm run test:e2e
 ```
 
 ## Publish
+<<<<<<< HEAD
+In the repository's **Settings → Pages → Build and deployment → Source**, choose **GitHub Actions** instead of **Deploy from a branch**. The legacy `main` root contains Vite source files, not a production site; serving `/src/main.tsx` directly cannot run the app.
+
+`.github/workflows/deploy-pages.yml` installs the locked dependencies with `npm ci`, runs `npm run build` (including content validation and TypeScript), uploads `dist` and deploys it using the official Pages actions. Pushes to `main` trigger deployment; pushes to `studio-phase1` do not. The Vite base is already `/clazzroom-builder/`.
+
+To deploy `studio-phase1` without merging its application changes:
+1. Register this same workflow file on the default branch (`main`). GitHub requires the workflow to exist there before manual dispatch is available. Adding **only the workflow file** to `main` does not merge the Studio application changes; this step is not performed automatically.
+2. Under **Settings → Environments → github-pages**, ensure any deployment branch restrictions allow `studio-phase1`. Preserve any required reviewer approvals.
+3. Open **Actions → Deploy to GitHub Pages → Run workflow**, select **Branch: studio-phase1**, then click **Run workflow**. If the button is missing, check the default-branch prerequisite and your repository write access.
+4. Wait for both **build** and **deploy** to succeed, then use the deployment URL reported by the workflow. A pushed workflow is not evidence of a deployed site.
+
+A branch deployment replaces the repository's single Pages site; it is not a separate preview URL. A later successful `main` deployment replaces it again. This workflow does not change repository settings, merge branches or publish Teacher Studio drafts automatically.
+=======
+>>>>>>> main
 
 Push to `main` and set GitHub **Settings > Pages > Build and deployment > Source: GitHub Actions**.
 The Vite base path is `/clazzroom-builder/`.
@@ -33,10 +60,47 @@ Edit `content/lesson-07.json` or `content/lesson-08.json`.
 
 The editor currently exports JSON for manual commit. It does **not** save to GitHub or offer authentication. To register a newly created lesson, add its import to `src/data.ts`.
 
+## Teacher Studio local authoring
+Open **Teacher Studio** from the header, or **編輯內容** from a classroom lesson to select that lesson's local draft. Classroom continues to use the checked-in lessons; editing a Studio draft never changes the student pages automatically.
+
+Use the form to edit metadata, speakers, dialogue text and character-level Zhuyin. Add/delete/reorder dialogues and core sentence patterns; edit/reorder/add/delete cards and add/delete game decks. **新增課程** starts a blank lesson; **複製課程** deep-copies the selected lesson with a fresh ID and lesson number. Initial classroom copies and new/duplicated lessons start as drafts; marking content formal requires complete Zhuyin.
+
+The live preview reuses the classroom reading and random-card components. Invalid content shows explicit errors rather than crashing or displaying a stale validated preview. When dialogue text changes, unchanged prefix/suffix readings are retained; the edited region starts with blank readings for teacher review. Drafts can omit Zhuyin, but malformed readings are always rejected.
+
+Draft versions, selection and unapplied advanced JSON edits are stored in browser `localStorage` under `clazzroom.studio.v1`. Incomplete forms survive reload, but cannot be exported until shared validation passes. Storage failures are visible; corrupted stored data is not overwritten unless you explicitly choose recovery. Storage is local to this browser/origin, not cloud storage or a backup: export regularly, and do not edit the same workspace in multiple tabs.
+
+JSON import validates before adding a new draft and never overwrites another draft. Advanced JSON changes must be applied or explicitly discarded before using the form; export validates pending JSON too. Existing quizzes remain intact and can be edited in advanced JSON.
+
+To use an export in Classroom, save the downloaded `<id>.json` in `content/lessons/`, register a new lesson in `src/data.ts` (or replace the existing file), run the build and tests, then commit manually. There is no login, backend, remote publishing or automatic Git operation in this milestone.
+
 ## Known limitations
+<<<<<<< HEAD
+- Pronunciation follows the documented dictionary/lexical-tone convention below, not an audio model of connected speech. Teachers may adapt regional variants; automated validation is not proof of linguistic correctness.
+- Browser-local drafts are not synchronized across devices or tabs. Clearing browser storage removes them; exported JSON is the portable backup.
+- No audio service, accounts, or backend.
+- Vite base is set to `/clazzroom-builder/`; adjust if repository name changes.
+
+## Lesson source and pronunciation review
+The full dialogues and core phrases were supplied by the project user for this change, not reconstructed from a third-party course. Wording, speaker names and punctuation are preserved, including `妳媽媽` in Lesson 7. Core phrases use the existing `patterns` field; existing game decks are unchanged.
+
+Every dialogue character was reviewed in its word/sentence context. Annotations retain lexical tones (including 一 and 不) rather than applying connected-speech tone sandhi; dictionary neutral tones and particles are explicit. Context-sensitive choices include 為 `ㄨㄟˋ`, 教 in 教室 `ㄐㄧㄠˋ`, 覺 in 覺得 `ㄐㄩㄝˊ`, 給 `ㄍㄟˇ`, 藏 in 捉迷藏 `ㄘㄤˊ`, and complement 得 `˙ㄉㄜ`.
+
+Dictionary cross-checks against Taiwan Ministry of Education entries include [舒服](https://dict.revised.moe.edu.tw/dictView.jsp?ID=132968) (`ㄕㄨ ˙ㄈㄨ`), [喉嚨](https://dict.revised.moe.edu.tw/dictView.jsp?ID=81249) (`ㄏㄡˊ ˙ㄌㄨㄥ`), [時候](https://dict.revised.moe.edu.tw/dictView.jsp?ID=127914) (`ㄕˊ ㄏㄡˋ`), [休息](https://dict.revised.moe.edu.tw/dictView.jsp?ID=107349) (`ㄒㄧㄡ ㄒㄧˊ`), [吐](https://dict.revised.moe.edu.tw/dictView.jsp?ID=2784&ver=4) (`ㄊㄨˋ` for involuntary vomiting), [星期](https://dict.revised.moe.edu.tw/dictView.jsp?ID=110418) (`ㄒㄧㄥ ㄑㄧˊ`), [溜](https://dict.concised.moe.edu.tw/dictView.jsp?ID=14440) (`ㄌㄧㄡ` in 溜滑梯), [看看](https://dict.revised.moe.edu.tw/dictView.jsp?ID=77456) (`ㄎㄢˋ ˙ㄎㄢ`), and [石頭](https://dict.revised.moe.edu.tw/dictView.jsp?ID=167281&ver=4) (`ㄕˊ ˙ㄊㄡ`). These references inform the manual review; tests only guard the supplied text, reviewed choices and structural coverage.
+
+## Zhuyin and validation
+The reader keeps each Han character and its right-hand vertical Zhuyin in one non-splitting unit. First tone has no visible mark; other lexical tone marks have a reserved column beside the symbols; neutral tone appears above the symbols. The toggle hides pronunciation without removing text or punctuation.
+
+Each `characters` entry must contain one Unicode character and concatenate exactly to the dialogue `text`. Published content requires Zhuyin on every Han character, non-Han text must have none, and game decks must not be empty. Draft lessons may leave readings blank. The structural parser accepts one to three ordered Bopomofo symbols, an optional trailing tone (including explicit first-tone `ˉ`), and a neutral `˙` at either end. Build and Teacher Studio preview/export enforce these checks. Neither validation nor a `published` status establishes source authorization, full-dialogue completeness, or context-sensitive reading accuracy.
+
+## Classroom
+Each lesson page has a sidebar (a horizontally scrolling bar on narrow screens) linking to its overview, reading, core patterns, sentence game, random cards and quiz. The sentence game (句子重組) splits each multi-clause dialogue line at punctuation, shuffles the phrases and asks students to tap them back into order; it needs no extra JSON fields, so lessons authored in Teacher Studio get it automatically and the Studio preview shows it.
+
+Browser tests exercise both lessons at desktop and narrow-mobile widths: tone geometry and wrapping, the Zhuyin toggle, sidebar navigation, the sentence game, every card deck, and the Studio authoring flows.
+=======
 
 - **Zhuyin tokens are deliberately blank** until reviewed. This avoids publishing unverified readings. The component renders vertical Zhuyin as soon as values are supplied.
 - Lesson 7 and 8 have lesson-level activities, not yet a full timed three-session curriculum UI.
 - `npm install` and `npm run build` completed successfully in the build environment.
 - No speech service or external API is required.
 - Files are supplied as a ZIP; nothing has been pushed to GitHub.
+>>>>>>> main
