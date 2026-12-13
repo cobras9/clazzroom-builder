@@ -2,7 +2,7 @@ import {expect, test} from '@playwright/test';
 import {readFileSync} from 'node:fs';
 import {validateLesson} from '../../src/schema';
 
-const lessons = [7, 8].map(number => validateLesson(JSON.parse(
+const lessons = [7, 8, 9].map(number => validateLesson(JSON.parse(
   readFileSync(`content/lessons/lesson-0${number}.json`, 'utf8')
 )));
 
@@ -12,6 +12,12 @@ for (const lesson of lessons) {
     await expect(page.locator('.reading')).toHaveCount(lesson.lines.length);
     for (const line of lesson.lines) {
       await expect(page.getByRole('group', {name: line.text, exact: true})).toBeVisible();
+    }
+    if (lesson.lesson === 9) {
+      const address = page.locator('.reading').nth(1);
+      expect((await address.locator('.hanzi, .punct').allTextContents()).join('')).toBe(lesson.lines[1].text);
+      expect((await address.locator('.punct').allTextContents()).filter(text => /^[0-9]$/.test(text))).toEqual(['1','0','0']);
+      await expect(page.locator('.punct').filter({hasText:'?'})).toHaveCount(2);
     }
     const geometry = await page.locator('.glyph').evaluateAll(glyphs => glyphs.map(glyph => {
       const hanzi = glyph.querySelector('.hanzi')!.getBoundingClientRect();
@@ -58,7 +64,7 @@ for (const lesson of lessons) {
 
   test(`${lesson.id} navigation and all random-card decks`, async ({page}) => {
     await page.goto('#/');
-    await page.getByRole('link', {name: '進入課程 →'}).nth(lesson.lesson === 7 ? 0 : 1).click();
+    await page.getByRole('link', {name: '進入課程 →'}).nth(lessons.indexOf(lesson)).click();
     await expect(page.getByRole('heading', {level: 1})).toContainText(lesson.title);
     for (const [key, items] of Object.entries(lesson.activities)) {
       const deck = page.locator('.card').filter({has: page.getByRole('heading', {name: key, exact: true})});

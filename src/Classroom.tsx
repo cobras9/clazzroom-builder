@@ -15,6 +15,12 @@ export const CLASSROOM_SECTIONS = [
 ] as const;
 export type ClassroomSection = typeof CLASSROOM_SECTIONS[number]['id'];
 
+const classroomMissions:Partial<Record<number,{title:string;text:string}>> = {
+  7:{title:'🏥 小小中文診所',text:'四人輪流當醫生、病人、護士與朋友，練習五個核心句型。'},
+  8:{title:'🎪 遊戲嘉年華',text:'四個活動站：尋寶、勇氣、動作挑戰、時間句型。第三堂綜合運用。'},
+  9:{title:'🏘️ 我的鄰居小地圖',text:'第一堂聽說與搬家，第二堂找位置與比遠近，第三堂反義詞配對與鄰居介紹。小組輪流抽牌，在虛構地圖上說完整句子。'}
+};
+
 export function isClassroomSection(value:string|null):value is ClassroomSection {
   return CLASSROOM_SECTIONS.some(section=>section.id===value);
 }
@@ -66,6 +72,7 @@ export function SentenceGame({lesson}:{lesson:Lesson}) {
 
 export function LessonContent({lesson,section='overview'}:{lesson:Lesson,section?:ClassroomSection}) {
   const [card,setCard] = useState('');
+  const mission = classroomMissions[lesson.lesson];
   const show = (id:ClassroomSection)=>section==='overview'||section===id;
   function draw(key:string,items:string[]) {
     setCard(previous=>{
@@ -94,10 +101,9 @@ export function LessonContent({lesson,section='overview'}:{lesson:Lesson,section
           <button onClick={()=>draw(key,items)}>抽一張 🎴</button>
         </div>)}</div>
     </>}
-    {show('mission')&&(lesson.lesson===7||lesson.lesson===8)&&<section className="card">
-      <h2>{lesson.lesson===7?'🏥 小小中文診所':'🎪 遊戲嘉年華'}</h2>
-      <p>{lesson.lesson===7?'四人輪流當醫生、病人、護士與朋友，練習五個核心句型。':
-        '四個活動站：尋寶、勇氣、動作挑戰、時間句型。第三堂綜合運用。'}</p>
+    {show('mission')&&mission&&<section className="card">
+      <h2>{mission.title}</h2>
+      <p>{mission.text}</p>
     </section>}
     {show('quiz')&&<>
       <h2>課堂小測驗</h2>
