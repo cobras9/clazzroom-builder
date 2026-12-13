@@ -1,0 +1,160 @@
+{
+  "lesson": 8,
+  "title": "我們來玩吧",
+  "lines": [
+    {
+      "speaker": "心美",
+      "text": "下課了，我們去教室外面玩吧！",
+      "characters": [
+        {
+          "text": "下",
+          "zhuyin": ""
+        },
+        {
+          "text": "課",
+          "zhuyin": ""
+        },
+        {
+          "text": "了",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "我",
+          "zhuyin": ""
+        },
+        {
+          "text": "們",
+          "zhuyin": ""
+        },
+        {
+          "text": "去",
+          "zhuyin": ""
+        },
+        {
+          "text": "教",
+          "zhuyin": ""
+        },
+        {
+          "text": "室",
+          "zhuyin": ""
+        },
+        {
+          "text": "外",
+          "zhuyin": ""
+        },
+        {
+          "text": "面",
+          "zhuyin": ""
+        },
+        {
+          "text": "玩",
+          "zhuyin": ""
+        },
+        {
+          "text": "吧",
+          "zhuyin": ""
+        },
+        {
+          "text": "！",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "大文",
+      "text": "我們來玩捉迷藏，好不好？",
+      "characters": [
+        {
+          "text": "我",
+          "zhuyin": ""
+        },
+        {
+          "text": "們",
+          "zhuyin": ""
+        },
+        {
+          "text": "來",
+          "zhuyin": ""
+        },
+        {
+          "text": "玩",
+          "zhuyin": ""
+        },
+        {
+          "text": "捉",
+          "zhuyin": ""
+        },
+        {
+          "text": "迷",
+          "zhuyin": ""
+        },
+        {
+          "text": "藏",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "好",
+          "zhuyin": ""
+        },
+        {
+          "text": "不",
+          "zhuyin": ""
+        },
+        {
+          "text": "好",
+          "zhuyin": ""
+        },
+        {
+          "text": "？",
+          "zhuyin": ""
+        }
+      ]
+    }
+  ],
+  "id": "lesson-08",
+  "status": "published",
+  "sessions": 3,
+  "patterns": [
+    "找不到／找得到",
+    "敢／不敢",
+    "看看誰……得……",
+    "時間＋才"
+  ],
+  "activities": {
+    "games": [
+      "捉迷藏",
+      "溜滑梯",
+      "扯鈴",
+      "跳繩"
+    ],
+    "dare": [
+      "溜滑梯",
+      "跳繩",
+      "扯鈴"
+    ],
+    "challenge": [
+      "跳得久",
+      "找得快",
+      "跑得快"
+    ],
+    "time": [
+      "上個星期",
+      "昨天",
+      "今天"
+    ]
+  },
+  "quiz": [
+    {
+      "question": "張莉為什麼不敢溜滑梯？",
+      "answer": "因為太高了。"
+    }
+  ]
+}

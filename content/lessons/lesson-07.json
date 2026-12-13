@@ -1,0 +1,205 @@
+{
+  "lesson": 7,
+  "title": "東明生病了",
+  "lines": [
+    {
+      "speaker": "老師",
+      "text": "東明，你怎麼了？為什麼趴在桌子上？",
+      "characters": [
+        {
+          "text": "東",
+          "zhuyin": ""
+        },
+        {
+          "text": "明",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": ""
+        },
+        {
+          "text": "怎",
+          "zhuyin": ""
+        },
+        {
+          "text": "麼",
+          "zhuyin": ""
+        },
+        {
+          "text": "了",
+          "zhuyin": ""
+        },
+        {
+          "text": "？",
+          "zhuyin": ""
+        },
+        {
+          "text": "為",
+          "zhuyin": ""
+        },
+        {
+          "text": "什",
+          "zhuyin": ""
+        },
+        {
+          "text": "麼",
+          "zhuyin": ""
+        },
+        {
+          "text": "趴",
+          "zhuyin": ""
+        },
+        {
+          "text": "在",
+          "zhuyin": ""
+        },
+        {
+          "text": "桌",
+          "zhuyin": ""
+        },
+        {
+          "text": "子",
+          "zhuyin": ""
+        },
+        {
+          "text": "上",
+          "zhuyin": ""
+        },
+        {
+          "text": "？",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "張莉",
+      "text": "老師，東明說他身體不舒服，好像生病了。",
+      "characters": [
+        {
+          "text": "老",
+          "zhuyin": ""
+        },
+        {
+          "text": "師",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "東",
+          "zhuyin": ""
+        },
+        {
+          "text": "明",
+          "zhuyin": ""
+        },
+        {
+          "text": "說",
+          "zhuyin": ""
+        },
+        {
+          "text": "他",
+          "zhuyin": ""
+        },
+        {
+          "text": "身",
+          "zhuyin": ""
+        },
+        {
+          "text": "體",
+          "zhuyin": ""
+        },
+        {
+          "text": "不",
+          "zhuyin": ""
+        },
+        {
+          "text": "舒",
+          "zhuyin": ""
+        },
+        {
+          "text": "服",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "好",
+          "zhuyin": ""
+        },
+        {
+          "text": "像",
+          "zhuyin": ""
+        },
+        {
+          "text": "生",
+          "zhuyin": ""
+        },
+        {
+          "text": "病",
+          "zhuyin": ""
+        },
+        {
+          "text": "了",
+          "zhuyin": ""
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    }
+  ],
+  "id": "lesson-07",
+  "status": "published",
+  "sessions": 1,
+  "patterns": [
+    "怎麼了？",
+    "為什麼？因為……",
+    "他／她說……",
+    "好像……",
+    "陪……"
+  ],
+  "activities": {
+    "symptoms": [
+      "頭痛",
+      "喉嚨痛",
+      "肚子痛",
+      "發燒",
+      "感冒",
+      "想吐"
+    ],
+    "reasons": [
+      "吃太多冰淇淋",
+      "睡太晚",
+      "沒有吃早餐"
+    ],
+    "reported": [
+      "我的頭很痛。",
+      "我想吐。"
+    ],
+    "guesses": [
+      "他一直打噴嚏。",
+      "她肚子痛。"
+    ],
+    "accompany": [
+      "陪心美去上廁所",
+      "陪東明去看醫生"
+    ]
+  },
+  "quiz": [
+    {
+      "question": "東明怎麼了？",
+      "answer": "頭痛、喉嚨痛。"
+    }
+  ]
+}
