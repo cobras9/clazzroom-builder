@@ -1,0 +1,707 @@
+{
+  "id": "lesson-11",
+  "lesson": 11,
+  "title": "去遊樂園玩",
+  "status": "published",
+  "sessions": 3,
+  "patterns": [
+    "又（Ｖ）了一次",
+    "一會兒...,一會兒...",
+    "（V）來（Ｖ）去",
+    "更"
+  ],
+  "lines": [
+    {
+      "speaker": "心美",
+      "text": "上星期我去遊樂園玩，你們去過嗎？",
+      "characters": [
+        {
+          "text": "上",
+          "zhuyin": "ㄕㄤˋ"
+        },
+        {
+          "text": "星",
+          "zhuyin": "ㄒㄧㄥ"
+        },
+        {
+          "text": "期",
+          "zhuyin": "ㄑㄧˊ"
+        },
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "去",
+          "zhuyin": "ㄑㄩˋ"
+        },
+        {
+          "text": "遊",
+          "zhuyin": "ㄧㄡˊ"
+        },
+        {
+          "text": "樂",
+          "zhuyin": "ㄌㄜˋ"
+        },
+        {
+          "text": "園",
+          "zhuyin": "ㄩㄢˊ"
+        },
+        {
+          "text": "玩",
+          "zhuyin": "ㄨㄢˊ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": "ㄋㄧˇ"
+        },
+        {
+          "text": "們",
+          "zhuyin": "˙ㄇㄣ"
+        },
+        {
+          "text": "去",
+          "zhuyin": "ㄑㄩˋ"
+        },
+        {
+          "text": "過",
+          "zhuyin": "ㄍㄨㄛˋ"
+        },
+        {
+          "text": "嗎",
+          "zhuyin": "˙ㄇㄚ"
+        },
+        {
+          "text": "？",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "友朋",
+      "text": "我去過很多次，今年又去了一次。",
+      "characters": [
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "去",
+          "zhuyin": "ㄑㄩˋ"
+        },
+        {
+          "text": "過",
+          "zhuyin": "ㄍㄨㄛˋ"
+        },
+        {
+          "text": "很",
+          "zhuyin": "ㄏㄣˇ"
+        },
+        {
+          "text": "多",
+          "zhuyin": "ㄉㄨㄛ"
+        },
+        {
+          "text": "次",
+          "zhuyin": "ㄘˋ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "今",
+          "zhuyin": "ㄐㄧㄣ"
+        },
+        {
+          "text": "年",
+          "zhuyin": "ㄋㄧㄢˊ"
+        },
+        {
+          "text": "又",
+          "zhuyin": "ㄧㄡˋ"
+        },
+        {
+          "text": "去",
+          "zhuyin": "ㄑㄩˋ"
+        },
+        {
+          "text": "了",
+          "zhuyin": "˙ㄌㄜ"
+        },
+        {
+          "text": "一",
+          "zhuyin": "ㄧ"
+        },
+        {
+          "text": "次",
+          "zhuyin": "ㄘˋ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "心美",
+      "text": "你們覺得什麼最好玩？",
+      "characters": [
+        {
+          "text": "你",
+          "zhuyin": "ㄋㄧˇ"
+        },
+        {
+          "text": "們",
+          "zhuyin": "˙ㄇㄣ"
+        },
+        {
+          "text": "覺",
+          "zhuyin": "ㄐㄩㄝˊ"
+        },
+        {
+          "text": "得",
+          "zhuyin": "˙ㄉㄜ"
+        },
+        {
+          "text": "什",
+          "zhuyin": "ㄕㄣˊ"
+        },
+        {
+          "text": "麼",
+          "zhuyin": "˙ㄇㄜ"
+        },
+        {
+          "text": "最",
+          "zhuyin": "ㄗㄨㄟˋ"
+        },
+        {
+          "text": "好",
+          "zhuyin": "ㄏㄠˇ"
+        },
+        {
+          "text": "玩",
+          "zhuyin": "ㄨㄢˊ"
+        },
+        {
+          "text": "？",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "友朋",
+      "text": "我喜歡旋轉木馬，一會兒上，一會兒下，很好玩。",
+      "characters": [
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "喜",
+          "zhuyin": "ㄒㄧˇ"
+        },
+        {
+          "text": "歡",
+          "zhuyin": "ㄏㄨㄢ"
+        },
+        {
+          "text": "旋",
+          "zhuyin": "ㄒㄩㄢˊ"
+        },
+        {
+          "text": "轉",
+          "zhuyin": "ㄓㄨㄢˇ"
+        },
+        {
+          "text": "木",
+          "zhuyin": "ㄇㄨˋ"
+        },
+        {
+          "text": "馬",
+          "zhuyin": "ㄇㄚˇ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "一",
+          "zhuyin": "ㄧ"
+        },
+        {
+          "text": "會",
+          "zhuyin": "ㄏㄨㄟˇ"
+        },
+        {
+          "text": "兒",
+          "zhuyin": "ㄦ"
+        },
+        {
+          "text": "上",
+          "zhuyin": "ㄕㄤˋ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "一",
+          "zhuyin": "ㄧ"
+        },
+        {
+          "text": "會",
+          "zhuyin": "ㄏㄨㄟˇ"
+        },
+        {
+          "text": "兒",
+          "zhuyin": "ㄦ"
+        },
+        {
+          "text": "下",
+          "zhuyin": "ㄒㄧㄚˋ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "很",
+          "zhuyin": "ㄏㄣˇ"
+        },
+        {
+          "text": "好",
+          "zhuyin": "ㄏㄠˇ"
+        },
+        {
+          "text": "玩",
+          "zhuyin": "ㄨㄢˊ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "東明",
+      "text": "我最喜歡碰碰車，撞來撞去很有趣。",
+      "characters": [
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "最",
+          "zhuyin": "ㄗㄨㄟˋ"
+        },
+        {
+          "text": "喜",
+          "zhuyin": "ㄒㄧˇ"
+        },
+        {
+          "text": "歡",
+          "zhuyin": "ㄏㄨㄢ"
+        },
+        {
+          "text": "碰",
+          "zhuyin": "ㄆㄥˋ"
+        },
+        {
+          "text": "碰",
+          "zhuyin": "ㄆㄥˋ"
+        },
+        {
+          "text": "車",
+          "zhuyin": "ㄔㄜ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "撞",
+          "zhuyin": "ㄓㄨㄤˋ"
+        },
+        {
+          "text": "來",
+          "zhuyin": "ㄌㄞˊ"
+        },
+        {
+          "text": "撞",
+          "zhuyin": "ㄓㄨㄤˋ"
+        },
+        {
+          "text": "去",
+          "zhuyin": "ㄑㄩˋ"
+        },
+        {
+          "text": "很",
+          "zhuyin": "ㄏㄣˇ"
+        },
+        {
+          "text": "有",
+          "zhuyin": "ㄧㄡˇ"
+        },
+        {
+          "text": "趣",
+          "zhuyin": "ㄑㄩˋ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "心美",
+      "text": "我覺得摩天輪最好玩，可是到了最高的地方，有點可怕。",
+      "characters": [
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "覺",
+          "zhuyin": "ㄐㄩㄝˊ"
+        },
+        {
+          "text": "得",
+          "zhuyin": "˙ㄉㄜ"
+        },
+        {
+          "text": "摩",
+          "zhuyin": "ㄇㄛˊ"
+        },
+        {
+          "text": "天",
+          "zhuyin": "ㄊㄧㄢ"
+        },
+        {
+          "text": "輪",
+          "zhuyin": "ㄌㄨㄣˊ"
+        },
+        {
+          "text": "最",
+          "zhuyin": "ㄗㄨㄟˋ"
+        },
+        {
+          "text": "好",
+          "zhuyin": "ㄏㄠˇ"
+        },
+        {
+          "text": "玩",
+          "zhuyin": "ㄨㄢˊ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "可",
+          "zhuyin": "ㄎㄜˇ"
+        },
+        {
+          "text": "是",
+          "zhuyin": "ㄕˋ"
+        },
+        {
+          "text": "到",
+          "zhuyin": "ㄉㄠˋ"
+        },
+        {
+          "text": "了",
+          "zhuyin": "˙ㄌㄜ"
+        },
+        {
+          "text": "最",
+          "zhuyin": "ㄗㄨㄟˋ"
+        },
+        {
+          "text": "高",
+          "zhuyin": "ㄍㄠ"
+        },
+        {
+          "text": "的",
+          "zhuyin": "˙ㄉㄜ"
+        },
+        {
+          "text": "地",
+          "zhuyin": "ㄉㄧˋ"
+        },
+        {
+          "text": "方",
+          "zhuyin": "˙ㄈㄤ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "有",
+          "zhuyin": "ㄧㄡˇ"
+        },
+        {
+          "text": "點",
+          "zhuyin": "ㄉㄧㄢˇ"
+        },
+        {
+          "text": "可",
+          "zhuyin": "ㄎㄜˇ"
+        },
+        {
+          "text": "怕",
+          "zhuyin": "ㄆㄚˋ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "東明",
+      "text": "你們敢不敢坐雲霄飛車？我敢坐，可是有一點緊張！",
+      "characters": [
+        {
+          "text": "你",
+          "zhuyin": "ㄋㄧˇ"
+        },
+        {
+          "text": "們",
+          "zhuyin": "˙ㄇㄣ"
+        },
+        {
+          "text": "敢",
+          "zhuyin": "ㄍㄢˇ"
+        },
+        {
+          "text": "不",
+          "zhuyin": "ㄅㄨˋ"
+        },
+        {
+          "text": "敢",
+          "zhuyin": "ㄍㄢˇ"
+        },
+        {
+          "text": "坐",
+          "zhuyin": "ㄗㄨㄛˋ"
+        },
+        {
+          "text": "雲",
+          "zhuyin": "ㄩㄣˊ"
+        },
+        {
+          "text": "霄",
+          "zhuyin": "ㄒㄧㄠ"
+        },
+        {
+          "text": "飛",
+          "zhuyin": "ㄈㄟ"
+        },
+        {
+          "text": "車",
+          "zhuyin": "ㄔㄜ"
+        },
+        {
+          "text": "？",
+          "zhuyin": ""
+        },
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "敢",
+          "zhuyin": "ㄍㄢˇ"
+        },
+        {
+          "text": "坐",
+          "zhuyin": "ㄗㄨㄛˋ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "可",
+          "zhuyin": "ㄎㄜˇ"
+        },
+        {
+          "text": "是",
+          "zhuyin": "ㄕˋ"
+        },
+        {
+          "text": "有",
+          "zhuyin": "ㄧㄡˇ"
+        },
+        {
+          "text": "一",
+          "zhuyin": "ㄧ"
+        },
+        {
+          "text": "點",
+          "zhuyin": "ㄉㄧㄢˇ"
+        },
+        {
+          "text": "緊",
+          "zhuyin": "ㄐㄧㄣˇ"
+        },
+        {
+          "text": "張",
+          "zhuyin": "ㄓㄤ"
+        },
+        {
+          "text": "！",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "心美",
+      "text": "我不敢，它太快了，聽到別人大叫，我就更緊張。",
+      "characters": [
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "不",
+          "zhuyin": "ㄅㄨˋ"
+        },
+        {
+          "text": "敢",
+          "zhuyin": "ㄍㄢˇ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "它",
+          "zhuyin": "ㄊㄚ"
+        },
+        {
+          "text": "太",
+          "zhuyin": "ㄊㄞˋ"
+        },
+        {
+          "text": "快",
+          "zhuyin": "ㄎㄨㄞˋ"
+        },
+        {
+          "text": "了",
+          "zhuyin": "˙ㄌㄜ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "聽",
+          "zhuyin": "ㄊㄧㄥ"
+        },
+        {
+          "text": "到",
+          "zhuyin": "ㄉㄠˋ"
+        },
+        {
+          "text": "別",
+          "zhuyin": "ㄅㄧㄝˊ"
+        },
+        {
+          "text": "人",
+          "zhuyin": "ㄖㄣˊ"
+        },
+        {
+          "text": "大",
+          "zhuyin": "ㄉㄚˋ"
+        },
+        {
+          "text": "叫",
+          "zhuyin": "ㄐㄧㄠˋ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "就",
+          "zhuyin": "ㄐㄧㄡˋ"
+        },
+        {
+          "text": "更",
+          "zhuyin": "ㄍㄥˋ"
+        },
+        {
+          "text": "緊",
+          "zhuyin": "ㄐㄧㄣˇ"
+        },
+        {
+          "text": "張",
+          "zhuyin": "ㄓㄤ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    }
+  ],
+  "activities": {
+    "又（Ｖ）了一次": [
+      "去／遊樂園",
+      "坐／旋轉木馬",
+      "玩／碰碰車",
+      "看／表演"
+    ],
+    "一會兒...,一會兒...": [
+      "上／下",
+      "快／慢",
+      "笑／叫",
+      "往左／往右"
+    ],
+    "（V）來（Ｖ）去": [
+      "撞",
+      "跑",
+      "跳",
+      "走"
+    ],
+    "更": [
+      "緊張",
+      "好玩",
+      "可怕",
+      "高"
+    ]
+  },
+  "quiz": [
+    {
+      "question": "心美上星期去哪裡玩？",
+      "answer": "她去遊樂園玩。"
+    },
+    {
+      "question": "友朋今年去了幾次遊樂園？",
+      "answer": "他今年又去了一次。"
+    },
+    {
+      "question": "友朋為什麼喜歡旋轉木馬？",
+      "answer": "因為旋轉木馬一會兒上，一會兒下，很好玩。"
+    },
+    {
+      "question": "東明覺得碰碰車怎麼樣？",
+      "answer": "碰碰車撞來撞去很有趣。"
+    },
+    {
+      "question": "心美聽到別人大叫，覺得怎麼樣？",
+      "answer": "她就更緊張。"
+    }
+  ]
+}

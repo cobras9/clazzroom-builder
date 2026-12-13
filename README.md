@@ -3,7 +3,7 @@
 React + TypeScript + Vite foundation for `cobras9/clazzroom-builder`.
 
 ## Included
-- Complete Lesson 7, Lesson 8 and Lesson 9 dialogues supplied by the project user (eight lines each), with reviewed character-level Zhuyin and supplied core phrases
+- Complete Lesson 7–12 dialogues supplied by the project user, with reviewed character-level Zhuyin and supplied core phrases
 - Shared lesson schema (Zod), reusable reading and random-card UI
 - Traditional Chinese with character-level vertical Zhuyin
 - Classroom lesson sidebar (overview, reading, core patterns, sentence game, random cards, quiz) and a sentence-reordering game built from each lesson's dialogue
@@ -40,7 +40,7 @@ To deploy `studio-phase1` without merging its application changes:
 A branch deployment replaces the repository's single Pages site; it is not a separate preview URL. A later successful `main` deployment replaces it again. This workflow does not change repository settings, merge branches or publish Teacher Studio drafts automatically.
 ## Editing
 
-Edit `content/lessons/lesson-07.json`, `content/lessons/lesson-08.json` or `content/lessons/lesson-09.json`.
+Edit the files in `content/lessons/` (`lesson-07.json` to `lesson-12.json`).
 - `patterns`: core sentence patterns.
 - `activities`: random-card games.
 - `lines`: dialogue text and per-character Zhuyin (`characters`).
@@ -80,6 +80,8 @@ Lesson 9 uses `sessions: 3` as requested, following Lesson 8's three-class count
 
 The address `100` remains three digits with empty Zhuyin, and both half-width `?` marks remain exactly as supplied. Teachers can model saying 一百 without rewriting the source. Contextual choices include 還 `ㄏㄞˊ` in 還有, 沒 `ㄇㄟˊ` in 沒有人住, 棟 `ㄉㄨㄥˋ` and 隻 `ㄓ`. Education Ministry dictionary checks confirm [認識](https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E8%AA%8D%E8%AD%98&qMd=0&qCol=1) (`ㄖㄣˋ ˙ㄕ`), [鄰居](https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E9%84%B0%E5%B1%85&qMd=0&qCol=1) (`ㄌㄧㄣˊ ㄐㄩ`), [房子](https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E6%88%BF%E5%AD%90&qMd=0&qCol=1) (`ㄈㄤˊ ˙ㄗ`) and [朋友](https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E6%9C%8B%E5%8F%8B&qMd=0&qCol=1) (`ㄆㄥˊ ㄧㄡˇ`).
 
+Lessons 10–12 follow Lesson 9's structure (`sessions: 3`, one random-card deck per supplied core pattern, dialogue-derived sentence game, classroom mission, five quiz questions). Supplied wording, speakers and punctuation are preserved exactly, including Lesson 10's half-width `?` and the space in `沒關係 ，`, which is stored as its own unannotated character. Erhua 一會兒 is annotated per character as `ㄧ ㄏㄨㄟˇ ㄦ` (MOE 一會兒). Contextual readings include 教 `ㄐㄧㄠ` (teach), 回去 `ㄏㄨㄟˊ ˙ㄑㄩ`, 沒關係 `ㄇㄟˊ ㄍㄨㄢ ˙ㄒㄧ`, 地方 (place) `ㄉㄧˋ ˙ㄈㄤ`, 旋轉 `ㄒㄩㄢˊ ㄓㄨㄢˇ` and 扯鈴 `ㄔㄜˇ ㄌㄧㄥˊ`; every MOE-attested word in these dialogues was checked against the revised dictionary.
+
 ## Zhuyin and validation
 The reader uses larger Han characters (52px desktop, 44px narrow mobile) and centres one-, two- and three-symbol Zhuyin stacks vertically beside them. First tone has no visible mark; other lexical tone marks align to the final symbol in a reserved right-hand column. The neutral dot is centred directly above the first symbol and drawn independently of font metrics. All pronunciation marks share one colour. Each character, its Zhuyin and following closing punctuation stay together when wrapping; punctuation aligns with the character. The toggle hides pronunciation without removing text or punctuation. Classroom and Studio preview share this rendering.
 
@@ -88,4 +90,4 @@ Each `characters` entry must contain one Unicode character and concatenate exact
 ## Classroom
 Each lesson page has a sidebar (a horizontally scrolling bar on narrow screens) linking to its overview, reading, core patterns, sentence game, random cards, classroom task and quiz. Random cards include the instruction to say a complete sentence and avoid consecutive repeats when a deck has multiple cards. Existing `?section=reading`, `games` and `assessment` links continue to work. The sentence game (句子重組) splits each multi-clause dialogue line at punctuation, shuffles the phrases and asks students to tap them back into order; it needs no extra JSON fields, so lessons authored in Teacher Studio get it automatically and the Studio preview shows it.
 
-Browser tests exercise Lessons 7–9 at desktop and narrow-mobile widths: tone geometry and wrapping, the Zhuyin toggle, sidebar navigation, the sentence game, every card deck, and the Studio authoring/import/export flows.
+Browser tests exercise Lessons 7–12 at desktop and narrow-mobile widths: tone geometry and wrapping, the Zhuyin toggle, sidebar navigation, the sentence game, every card deck, and the Studio authoring/import/export flows.

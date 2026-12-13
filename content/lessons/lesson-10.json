@@ -1,0 +1,685 @@
+{
+  "id": "lesson-10",
+  "lesson": 10,
+  "title": "文化週",
+  "status": "published",
+  "sessions": 3,
+  "patterns": [
+    "除了...還...",
+    "怎麼辦",
+    "…就好了",
+    "什麼(N)都..."
+  ],
+  "lines": [
+    {
+      "speaker": "老師",
+      "text": "下個禮拜是文化週，你們要介紹什麼?",
+      "characters": [
+        {
+          "text": "下",
+          "zhuyin": "ㄒㄧㄚˋ"
+        },
+        {
+          "text": "個",
+          "zhuyin": "ㄍㄜˋ"
+        },
+        {
+          "text": "禮",
+          "zhuyin": "ㄌㄧˇ"
+        },
+        {
+          "text": "拜",
+          "zhuyin": "ㄅㄞˋ"
+        },
+        {
+          "text": "是",
+          "zhuyin": "ㄕˋ"
+        },
+        {
+          "text": "文",
+          "zhuyin": "ㄨㄣˊ"
+        },
+        {
+          "text": "化",
+          "zhuyin": "ㄏㄨㄚˋ"
+        },
+        {
+          "text": "週",
+          "zhuyin": "ㄓㄡ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": "ㄋㄧˇ"
+        },
+        {
+          "text": "們",
+          "zhuyin": "˙ㄇㄣ"
+        },
+        {
+          "text": "要",
+          "zhuyin": "ㄧㄠˋ"
+        },
+        {
+          "text": "介",
+          "zhuyin": "ㄐㄧㄝˋ"
+        },
+        {
+          "text": "紹",
+          "zhuyin": "ㄕㄠˋ"
+        },
+        {
+          "text": "什",
+          "zhuyin": "ㄕㄣˊ"
+        },
+        {
+          "text": "麼",
+          "zhuyin": "˙ㄇㄜ"
+        },
+        {
+          "text": "?",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "張莉",
+      "text": "我可以帶毛筆來，教大家寫書法。",
+      "characters": [
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "可",
+          "zhuyin": "ㄎㄜˇ"
+        },
+        {
+          "text": "以",
+          "zhuyin": "ㄧˇ"
+        },
+        {
+          "text": "帶",
+          "zhuyin": "ㄉㄞˋ"
+        },
+        {
+          "text": "毛",
+          "zhuyin": "ㄇㄠˊ"
+        },
+        {
+          "text": "筆",
+          "zhuyin": "ㄅㄧˇ"
+        },
+        {
+          "text": "來",
+          "zhuyin": "ㄌㄞˊ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "教",
+          "zhuyin": "ㄐㄧㄠ"
+        },
+        {
+          "text": "大",
+          "zhuyin": "ㄉㄚˋ"
+        },
+        {
+          "text": "家",
+          "zhuyin": "ㄐㄧㄚ"
+        },
+        {
+          "text": "寫",
+          "zhuyin": "ㄒㄧㄝˇ"
+        },
+        {
+          "text": "書",
+          "zhuyin": "ㄕㄨ"
+        },
+        {
+          "text": "法",
+          "zhuyin": "ㄈㄚˇ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "東明",
+      "text": "我想介紹臺灣小吃，請媽媽幫我做炒米粉。",
+      "characters": [
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "想",
+          "zhuyin": "ㄒㄧㄤˇ"
+        },
+        {
+          "text": "介",
+          "zhuyin": "ㄐㄧㄝˋ"
+        },
+        {
+          "text": "紹",
+          "zhuyin": "ㄕㄠˋ"
+        },
+        {
+          "text": "臺",
+          "zhuyin": "ㄊㄞˊ"
+        },
+        {
+          "text": "灣",
+          "zhuyin": "ㄨㄢ"
+        },
+        {
+          "text": "小",
+          "zhuyin": "ㄒㄧㄠˇ"
+        },
+        {
+          "text": "吃",
+          "zhuyin": "ㄔ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "請",
+          "zhuyin": "ㄑㄧㄥˇ"
+        },
+        {
+          "text": "媽",
+          "zhuyin": "ㄇㄚ"
+        },
+        {
+          "text": "媽",
+          "zhuyin": "˙ㄇㄚ"
+        },
+        {
+          "text": "幫",
+          "zhuyin": "ㄅㄤ"
+        },
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "做",
+          "zhuyin": "ㄗㄨㄛˋ"
+        },
+        {
+          "text": "炒",
+          "zhuyin": "ㄔㄠˇ"
+        },
+        {
+          "text": "米",
+          "zhuyin": "ㄇㄧˇ"
+        },
+        {
+          "text": "粉",
+          "zhuyin": "ㄈㄣˇ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "大文",
+      "text": "我很會扯鈴，我要表演扯鈴。",
+      "characters": [
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "很",
+          "zhuyin": "ㄏㄣˇ"
+        },
+        {
+          "text": "會",
+          "zhuyin": "ㄏㄨㄟˋ"
+        },
+        {
+          "text": "扯",
+          "zhuyin": "ㄔㄜˇ"
+        },
+        {
+          "text": "鈴",
+          "zhuyin": "ㄌㄧㄥˊ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "要",
+          "zhuyin": "ㄧㄠˋ"
+        },
+        {
+          "text": "表",
+          "zhuyin": "ㄅㄧㄠˇ"
+        },
+        {
+          "text": "演",
+          "zhuyin": "ㄧㄢˇ"
+        },
+        {
+          "text": "扯",
+          "zhuyin": "ㄔㄜˇ"
+        },
+        {
+          "text": "鈴",
+          "zhuyin": "ㄌㄧㄥˊ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "心美",
+      "text": "我要教大家怎麼用筷子夾豆子。",
+      "characters": [
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "要",
+          "zhuyin": "ㄧㄠˋ"
+        },
+        {
+          "text": "教",
+          "zhuyin": "ㄐㄧㄠ"
+        },
+        {
+          "text": "大",
+          "zhuyin": "ㄉㄚˋ"
+        },
+        {
+          "text": "家",
+          "zhuyin": "ㄐㄧㄚ"
+        },
+        {
+          "text": "怎",
+          "zhuyin": "ㄗㄣˇ"
+        },
+        {
+          "text": "麼",
+          "zhuyin": "˙ㄇㄜ"
+        },
+        {
+          "text": "用",
+          "zhuyin": "ㄩㄥˋ"
+        },
+        {
+          "text": "筷",
+          "zhuyin": "ㄎㄨㄞˋ"
+        },
+        {
+          "text": "子",
+          "zhuyin": "˙ㄗ"
+        },
+        {
+          "text": "夾",
+          "zhuyin": "ㄐㄧㄚˊ"
+        },
+        {
+          "text": "豆",
+          "zhuyin": "ㄉㄡˋ"
+        },
+        {
+          "text": "子",
+          "zhuyin": "˙ㄗ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "大文",
+      "text": "除了扯鈴，我還可以踢毽子，我踢毽子也很厲害。",
+      "characters": [
+        {
+          "text": "除",
+          "zhuyin": "ㄔㄨˊ"
+        },
+        {
+          "text": "了",
+          "zhuyin": "˙ㄌㄜ"
+        },
+        {
+          "text": "扯",
+          "zhuyin": "ㄔㄜˇ"
+        },
+        {
+          "text": "鈴",
+          "zhuyin": "ㄌㄧㄥˊ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "還",
+          "zhuyin": "ㄏㄞˊ"
+        },
+        {
+          "text": "可",
+          "zhuyin": "ㄎㄜˇ"
+        },
+        {
+          "text": "以",
+          "zhuyin": "ㄧˇ"
+        },
+        {
+          "text": "踢",
+          "zhuyin": "ㄊㄧ"
+        },
+        {
+          "text": "毽",
+          "zhuyin": "ㄐㄧㄢˋ"
+        },
+        {
+          "text": "子",
+          "zhuyin": "˙ㄗ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "踢",
+          "zhuyin": "ㄊㄧ"
+        },
+        {
+          "text": "毽",
+          "zhuyin": "ㄐㄧㄢˋ"
+        },
+        {
+          "text": "子",
+          "zhuyin": "˙ㄗ"
+        },
+        {
+          "text": "也",
+          "zhuyin": "ㄧㄝˇ"
+        },
+        {
+          "text": "很",
+          "zhuyin": "ㄏㄣˇ"
+        },
+        {
+          "text": "厲",
+          "zhuyin": "ㄌㄧˋ"
+        },
+        {
+          "text": "害",
+          "zhuyin": "ㄏㄞˋ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "老師",
+      "text": "非常好！大家回去好好準備吧！",
+      "characters": [
+        {
+          "text": "非",
+          "zhuyin": "ㄈㄟ"
+        },
+        {
+          "text": "常",
+          "zhuyin": "ㄔㄤˊ"
+        },
+        {
+          "text": "好",
+          "zhuyin": "ㄏㄠˇ"
+        },
+        {
+          "text": "！",
+          "zhuyin": ""
+        },
+        {
+          "text": "大",
+          "zhuyin": "ㄉㄚˋ"
+        },
+        {
+          "text": "家",
+          "zhuyin": "ㄐㄧㄚ"
+        },
+        {
+          "text": "回",
+          "zhuyin": "ㄏㄨㄟˊ"
+        },
+        {
+          "text": "去",
+          "zhuyin": "˙ㄑㄩ"
+        },
+        {
+          "text": "好",
+          "zhuyin": "ㄏㄠˇ"
+        },
+        {
+          "text": "好",
+          "zhuyin": "ㄏㄠˇ"
+        },
+        {
+          "text": "準",
+          "zhuyin": "ㄓㄨㄣˇ"
+        },
+        {
+          "text": "備",
+          "zhuyin": "ㄅㄟˋ"
+        },
+        {
+          "text": "吧",
+          "zhuyin": "˙ㄅㄚ"
+        },
+        {
+          "text": "！",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "友朋",
+      "text": "我什麼都不會，怎麼辦？",
+      "characters": [
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "什",
+          "zhuyin": "ㄕㄣˊ"
+        },
+        {
+          "text": "麼",
+          "zhuyin": "˙ㄇㄜ"
+        },
+        {
+          "text": "都",
+          "zhuyin": "ㄉㄡ"
+        },
+        {
+          "text": "不",
+          "zhuyin": "ㄅㄨˋ"
+        },
+        {
+          "text": "會",
+          "zhuyin": "ㄏㄨㄟˋ"
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "怎",
+          "zhuyin": "ㄗㄣˇ"
+        },
+        {
+          "text": "麼",
+          "zhuyin": "˙ㄇㄜ"
+        },
+        {
+          "text": "辦",
+          "zhuyin": "ㄅㄢˋ"
+        },
+        {
+          "text": "？",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "心美",
+      "text": "沒關係 ，你跟我一起夾豆子就好了。",
+      "characters": [
+        {
+          "text": "沒",
+          "zhuyin": "ㄇㄟˊ"
+        },
+        {
+          "text": "關",
+          "zhuyin": "ㄍㄨㄢ"
+        },
+        {
+          "text": "係",
+          "zhuyin": "˙ㄒㄧ"
+        },
+        {
+          "text": " ",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": "ㄋㄧˇ"
+        },
+        {
+          "text": "跟",
+          "zhuyin": "ㄍㄣ"
+        },
+        {
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "text": "一",
+          "zhuyin": "ㄧ"
+        },
+        {
+          "text": "起",
+          "zhuyin": "ㄑㄧˇ"
+        },
+        {
+          "text": "夾",
+          "zhuyin": "ㄐㄧㄚˊ"
+        },
+        {
+          "text": "豆",
+          "zhuyin": "ㄉㄡˋ"
+        },
+        {
+          "text": "子",
+          "zhuyin": "˙ㄗ"
+        },
+        {
+          "text": "就",
+          "zhuyin": "ㄐㄧㄡˋ"
+        },
+        {
+          "text": "好",
+          "zhuyin": "ㄏㄠˇ"
+        },
+        {
+          "text": "了",
+          "zhuyin": "˙ㄌㄜ"
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    }
+  ],
+  "activities": {
+    "除了...還...": [
+      "扯鈴／踢毽子",
+      "寫書法／畫畫",
+      "夾豆子／用筷子吃麵",
+      "唱歌／跳舞"
+    ],
+    "怎麼辦": [
+      "我什麼都不會",
+      "毛筆忘了帶",
+      "豆子掉到地上",
+      "扯鈴的線打結了"
+    ],
+    "…就好了": [
+      "跟我一起夾豆子",
+      "多練習幾次",
+      "問問老師",
+      "慢慢來"
+    ],
+    "什麼(N)都...": [
+      "什麼都不會",
+      "什麼小吃都喜歡",
+      "什麼遊戲都想玩",
+      "什麼都不怕"
+    ]
+  },
+  "quiz": [
+    {
+      "question": "下個禮拜是什麼活動？",
+      "answer": "下個禮拜是文化週。"
+    },
+    {
+      "question": "張莉要教大家做什麼？",
+      "answer": "她要帶毛筆來，教大家寫書法。"
+    },
+    {
+      "question": "東明想介紹什麼？",
+      "answer": "他想介紹臺灣小吃，請媽媽幫他做炒米粉。"
+    },
+    {
+      "question": "除了扯鈴，大文還會什麼？",
+      "answer": "除了扯鈴，他還會踢毽子。"
+    },
+    {
+      "question": "友朋什麼都不會，心美說怎麼辦？",
+      "answer": "他跟心美一起夾豆子就好了。"
+    }
+  ]
+}
