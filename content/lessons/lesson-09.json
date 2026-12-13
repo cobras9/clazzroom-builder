@@ -1,0 +1,233 @@
+{
+  "id": "lesson-09",
+  "lesson": 9,
+  "title": "我的鄰居",
+  "status": "published",
+  "sessions": 3,
+  "patterns": [
+    "聽說",
+    "A離B遠/近",
+    "搬家搬到",
+    "就在",
+    "新舊/大小/冷熱/胖瘦/長短"
+  ],
+  "lines": [
+    {
+      "speaker": "張莉",
+      "text": "聽說你搬家了。新家離學校遠不遠？",
+      "characters": [
+        {"text": "聽", "zhuyin": "ㄊㄧㄥ"},
+        {"text": "說", "zhuyin": "ㄕㄨㄛ"},
+        {"text": "你", "zhuyin": "ㄋㄧˇ"},
+        {"text": "搬", "zhuyin": "ㄅㄢ"},
+        {"text": "家", "zhuyin": "ㄐㄧㄚ"},
+        {"text": "了", "zhuyin": "˙ㄌㄜ"},
+        {"text": "。", "zhuyin": ""},
+        {"text": "新", "zhuyin": "ㄒㄧㄣ"},
+        {"text": "家", "zhuyin": "ㄐㄧㄚ"},
+        {"text": "離", "zhuyin": "ㄌㄧˊ"},
+        {"text": "學", "zhuyin": "ㄒㄩㄝˊ"},
+        {"text": "校", "zhuyin": "ㄒㄧㄠˋ"},
+        {"text": "遠", "zhuyin": "ㄩㄢˇ"},
+        {"text": "不", "zhuyin": "ㄅㄨˋ"},
+        {"text": "遠", "zhuyin": "ㄩㄢˇ"},
+        {"text": "？", "zhuyin": ""}
+      ]
+    },
+    {
+      "speaker": "心美",
+      "text": "離學校有一點遠，我搬到公園路100號。",
+      "characters": [
+        {"text": "離", "zhuyin": "ㄌㄧˊ"},
+        {"text": "學", "zhuyin": "ㄒㄩㄝˊ"},
+        {"text": "校", "zhuyin": "ㄒㄧㄠˋ"},
+        {"text": "有", "zhuyin": "ㄧㄡˇ"},
+        {"text": "一", "zhuyin": "ㄧ"},
+        {"text": "點", "zhuyin": "ㄉㄧㄢˇ"},
+        {"text": "遠", "zhuyin": "ㄩㄢˇ"},
+        {"text": "，", "zhuyin": ""},
+        {"text": "我", "zhuyin": "ㄨㄛˇ"},
+        {"text": "搬", "zhuyin": "ㄅㄢ"},
+        {"text": "到", "zhuyin": "ㄉㄠˋ"},
+        {"text": "公", "zhuyin": "ㄍㄨㄥ"},
+        {"text": "園", "zhuyin": "ㄩㄢˊ"},
+        {"text": "路", "zhuyin": "ㄌㄨˋ"},
+        {"text": "1", "zhuyin": ""},
+        {"text": "0", "zhuyin": ""},
+        {"text": "0", "zhuyin": ""},
+        {"text": "號", "zhuyin": "ㄏㄠˋ"},
+        {"text": "。", "zhuyin": ""}
+      ]
+    },
+    {
+      "speaker": "東明",
+      "text": "你家附近有公園嗎?",
+      "characters": [
+        {"text": "你", "zhuyin": "ㄋㄧˇ"},
+        {"text": "家", "zhuyin": "ㄐㄧㄚ"},
+        {"text": "附", "zhuyin": "ㄈㄨˋ"},
+        {"text": "近", "zhuyin": "ㄐㄧㄣˋ"},
+        {"text": "有", "zhuyin": "ㄧㄡˇ"},
+        {"text": "公", "zhuyin": "ㄍㄨㄥ"},
+        {"text": "園", "zhuyin": "ㄩㄢˊ"},
+        {"text": "嗎", "zhuyin": "˙ㄇㄚ"},
+        {"text": "?", "zhuyin": ""}
+      ]
+    },
+    {
+      "speaker": "心美",
+      "text": "有一個大公園，就在我家前面。我家旁邊都是房子。",
+      "characters": [
+        {"text": "有", "zhuyin": "ㄧㄡˇ"},
+        {"text": "一", "zhuyin": "ㄧ"},
+        {"text": "個", "zhuyin": "ㄍㄜˋ"},
+        {"text": "大", "zhuyin": "ㄉㄚˋ"},
+        {"text": "公", "zhuyin": "ㄍㄨㄥ"},
+        {"text": "園", "zhuyin": "ㄩㄢˊ"},
+        {"text": "，", "zhuyin": ""},
+        {"text": "就", "zhuyin": "ㄐㄧㄡˋ"},
+        {"text": "在", "zhuyin": "ㄗㄞˋ"},
+        {"text": "我", "zhuyin": "ㄨㄛˇ"},
+        {"text": "家", "zhuyin": "ㄐㄧㄚ"},
+        {"text": "前", "zhuyin": "ㄑㄧㄢˊ"},
+        {"text": "面", "zhuyin": "ㄇㄧㄢˋ"},
+        {"text": "。", "zhuyin": ""},
+        {"text": "我", "zhuyin": "ㄨㄛˇ"},
+        {"text": "家", "zhuyin": "ㄐㄧㄚ"},
+        {"text": "旁", "zhuyin": "ㄆㄤˊ"},
+        {"text": "邊", "zhuyin": "ㄅㄧㄢ"},
+        {"text": "都", "zhuyin": "ㄉㄡ"},
+        {"text": "是", "zhuyin": "ㄕˋ"},
+        {"text": "房", "zhuyin": "ㄈㄤˊ"},
+        {"text": "子", "zhuyin": "˙ㄗ"},
+        {"text": "。", "zhuyin": ""}
+      ]
+    },
+    {
+      "speaker": "張莉",
+      "text": "你認識你的鄰居嗎?",
+      "characters": [
+        {"text": "你", "zhuyin": "ㄋㄧˇ"},
+        {"text": "認", "zhuyin": "ㄖㄣˋ"},
+        {"text": "識", "zhuyin": "˙ㄕ"},
+        {"text": "你", "zhuyin": "ㄋㄧˇ"},
+        {"text": "的", "zhuyin": "˙ㄉㄜ"},
+        {"text": "鄰", "zhuyin": "ㄌㄧㄣˊ"},
+        {"text": "居", "zhuyin": "ㄐㄩ"},
+        {"text": "嗎", "zhuyin": "˙ㄇㄚ"},
+        {"text": "?", "zhuyin": ""}
+      ]
+    },
+    {
+      "speaker": "心美",
+      "text": "我認識右邊的鄰居，他家有兩個小朋友，還有一隻鳥。",
+      "characters": [
+        {"text": "我", "zhuyin": "ㄨㄛˇ"},
+        {"text": "認", "zhuyin": "ㄖㄣˋ"},
+        {"text": "識", "zhuyin": "˙ㄕ"},
+        {"text": "右", "zhuyin": "ㄧㄡˋ"},
+        {"text": "邊", "zhuyin": "ㄅㄧㄢ"},
+        {"text": "的", "zhuyin": "˙ㄉㄜ"},
+        {"text": "鄰", "zhuyin": "ㄌㄧㄣˊ"},
+        {"text": "居", "zhuyin": "ㄐㄩ"},
+        {"text": "，", "zhuyin": ""},
+        {"text": "他", "zhuyin": "ㄊㄚ"},
+        {"text": "家", "zhuyin": "ㄐㄧㄚ"},
+        {"text": "有", "zhuyin": "ㄧㄡˇ"},
+        {"text": "兩", "zhuyin": "ㄌㄧㄤˇ"},
+        {"text": "個", "zhuyin": "ㄍㄜˋ"},
+        {"text": "小", "zhuyin": "ㄒㄧㄠˇ"},
+        {"text": "朋", "zhuyin": "ㄆㄥˊ"},
+        {"text": "友", "zhuyin": "ㄧㄡˇ"},
+        {"text": "，", "zhuyin": ""},
+        {"text": "還", "zhuyin": "ㄏㄞˊ"},
+        {"text": "有", "zhuyin": "ㄧㄡˇ"},
+        {"text": "一", "zhuyin": "ㄧ"},
+        {"text": "隻", "zhuyin": "ㄓ"},
+        {"text": "鳥", "zhuyin": "ㄋㄧㄠˇ"},
+        {"text": "。", "zhuyin": ""}
+      ]
+    },
+    {
+      "speaker": "東明",
+      "text": "那麼，你認識左邊的鄰居嗎？",
+      "characters": [
+        {"text": "那", "zhuyin": "ㄋㄚˋ"},
+        {"text": "麼", "zhuyin": "˙ㄇㄜ"},
+        {"text": "，", "zhuyin": ""},
+        {"text": "你", "zhuyin": "ㄋㄧˇ"},
+        {"text": "認", "zhuyin": "ㄖㄣˋ"},
+        {"text": "識", "zhuyin": "˙ㄕ"},
+        {"text": "左", "zhuyin": "ㄗㄨㄛˇ"},
+        {"text": "邊", "zhuyin": "ㄅㄧㄢ"},
+        {"text": "的", "zhuyin": "˙ㄉㄜ"},
+        {"text": "鄰", "zhuyin": "ㄌㄧㄣˊ"},
+        {"text": "居", "zhuyin": "ㄐㄩ"},
+        {"text": "嗎", "zhuyin": "˙ㄇㄚ"},
+        {"text": "？", "zhuyin": ""}
+      ]
+    },
+    {
+      "speaker": "心美",
+      "text": "我家左邊是一棟很舊的房子，現在沒有人住。",
+      "characters": [
+        {"text": "我", "zhuyin": "ㄨㄛˇ"},
+        {"text": "家", "zhuyin": "ㄐㄧㄚ"},
+        {"text": "左", "zhuyin": "ㄗㄨㄛˇ"},
+        {"text": "邊", "zhuyin": "ㄅㄧㄢ"},
+        {"text": "是", "zhuyin": "ㄕˋ"},
+        {"text": "一", "zhuyin": "ㄧ"},
+        {"text": "棟", "zhuyin": "ㄉㄨㄥˋ"},
+        {"text": "很", "zhuyin": "ㄏㄣˇ"},
+        {"text": "舊", "zhuyin": "ㄐㄧㄡˋ"},
+        {"text": "的", "zhuyin": "˙ㄉㄜ"},
+        {"text": "房", "zhuyin": "ㄈㄤˊ"},
+        {"text": "子", "zhuyin": "˙ㄗ"},
+        {"text": "，", "zhuyin": ""},
+        {"text": "現", "zhuyin": "ㄒㄧㄢˋ"},
+        {"text": "在", "zhuyin": "ㄗㄞˋ"},
+        {"text": "沒", "zhuyin": "ㄇㄟˊ"},
+        {"text": "有", "zhuyin": "ㄧㄡˇ"},
+        {"text": "人", "zhuyin": "ㄖㄣˊ"},
+        {"text": "住", "zhuyin": "ㄓㄨˋ"},
+        {"text": "。", "zhuyin": ""}
+      ]
+    }
+  ],
+  "activities": {
+    "聽說": [
+      "心美搬家了",
+      "新家附近有公園",
+      "右邊的鄰居養了一隻鳥"
+    ],
+    "A離B遠/近": [
+      "我家／學校／遠",
+      "公園／我家／近",
+      "新家／學校／遠"
+    ],
+    "搬家搬到": [
+      "公園路100號",
+      "學校附近",
+      "公園旁邊"
+    ],
+    "就在": [
+      "公園／我家前面",
+      "鄰居的家／我家右邊",
+      "舊房子／我家左邊"
+    ],
+    "新舊/大小/冷熱/胖瘦/長短": [
+      "房子／新／舊",
+      "公園／大／小",
+      "飲料／冷／熱",
+      "玩具熊／胖／瘦",
+      "鉛筆／長／短"
+    ]
+  },
+  "quiz": [
+    {"question": "心美搬到哪裡？", "answer": "她搬到公園路100號。"},
+    {"question": "心美的新家離學校遠不遠？", "answer": "離學校有一點遠。"},
+    {"question": "大公園在哪裡？", "answer": "就在心美家前面。"},
+    {"question": "右邊的鄰居家有誰？", "answer": "有兩個小朋友，還有一隻鳥。"},
+    {"question": "心美家左邊的房子現在有人住嗎？", "answer": "沒有，現在沒有人住。"}
+  ]
+}

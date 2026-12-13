@@ -17,7 +17,8 @@ it('creates independent local drafts without mutating classroom lessons',()=>{
 it('creates and duplicates lessons with a fresh identity and independent nested content',()=>{
   const number=nextLessonNumber(lessons);
   const copy=duplicateLesson(lessons[0],number);
-  expect(copy.id).toBe('lesson-09');
+  expect(lessons.map(lesson=>lesson.id)).not.toContain(copy.id);
+  expect(copy.id).toBe(`lesson-${String(number).padStart(2,'0')}`);
   expect(copy.status).toBe('draft');
   copy.activities.symptoms[0]='新卡片';
   expect(lessons[0].activities.symptoms[0]).toBe('頭痛');
@@ -28,14 +29,16 @@ it('creates and duplicates lessons with a fresh identity and independent nested 
 });
 
 it('avoids IDs already used even when an author edits lesson numbers independently',()=>{
-  expect(nextLessonNumber([...lessons,{...lessons[0],id:'lesson-09'}])).toBe(10);
+  const occupied=Math.max(...lessons.map(lesson=>lesson.lesson))+1;
+  const id=`lesson-${String(occupied).padStart(2,'0')}`;
+  expect(nextLessonNumber([...lessons,{...lessons[0],id}])).toBe(occupied+1);
 });
 
 it('adds independent draft versions and rejects duplicate internal keys',()=>{
   const original=createWorkspace(lessons);
-  const added=addDraft(original,duplicateLesson(lessons[0],9),'copy');
+  const added=addDraft(original,duplicateLesson(lessons[0],nextLessonNumber(lessons)),'copy');
   expect(added.selected).toBe('copy');
-  expect(original.drafts).toHaveLength(2);
+  expect(original.drafts).toHaveLength(lessons.length);
   expect(()=>addDraft(added,lessons[0],'copy')).toThrow(/Duplicate/);
 });
 
@@ -64,14 +67,14 @@ it('reorders patterns, dialogues or cards without mutating their source list',()
 });
 
 it('restores incomplete forms and unapplied JSON without pretending they are exportable',()=>{
-  const workspace=addDraft(createWorkspace(lessons),newLesson(9),'new');
-  workspace.drafts[2].rawJson='{unfinished';
+  const workspace=addDraft(createWorkspace(lessons),newLesson(nextLessonNumber(lessons)),'new');
+  workspace.drafts.find(draft=>draft.key==='new')!.rawJson='{unfinished';
   let saved='';
   saveWorkspace({setItem:(key,value)=>{expect(key).toBe(STUDIO_STORAGE_KEY);saved=value;}},workspace);
   const loaded=readWorkspace({getItem:()=>saved},lessons);
   expect(loaded.workspace).toEqual(workspace);
   expect(loaded.canSave).toBe(true);
-  expect(()=>validateLesson(loaded.workspace.drafts[2].lesson)).toThrow();
+  expect(()=>validateLesson(loaded.workspace.drafts.find(draft=>draft.key==='new')!.lesson)).toThrow();
 });
 
 it.each(['{broken',JSON.stringify({version:2}),JSON.stringify({

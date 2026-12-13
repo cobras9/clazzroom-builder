@@ -5,6 +5,31 @@ import {STUDIO_STORAGE_KEY} from '../../src/studioState';
 
 const lesson7=validateLesson(JSON.parse(readFileSync('content/lessons/lesson-07.json','utf8')));
 const lesson8=validateLesson(JSON.parse(readFileSync('content/lessons/lesson-08.json','utf8')));
+const lesson9=validateLesson(JSON.parse(readFileSync('content/lessons/lesson-09.json','utf8')));
+const lessons=[lesson7,lesson8,lesson9];
+const nextNumber=Math.max(...lessons.map(lesson=>lesson.lesson))+1;
+const nextId=`lesson-${String(nextNumber).padStart(2,'0')}`;
+const followingId=`lesson-${String(nextNumber+1).padStart(2,'0')}`;
+
+test('imports and exports Lesson 9 unchanged with three classes and readable preview',async({page})=>{
+  await page.goto('#/studio');
+  await page.getByLabel('匯入 JSON 為新草稿',{exact:true}).setInputFiles({
+    name:'lesson-09.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(lesson9))
+  });
+  await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue('lesson-09');
+  await expect(page.getByLabel('堂數',{exact:true})).toHaveValue('3');
+  const preview=page.getByRole('region',{name:'Classroom 即時預覽'});
+  for (const line of lesson9.lines) {
+    await expect(preview.getByRole('group',{name:line.text,exact:true})).toBeVisible();
+  }
+  expect(await exportedLesson(page)).toEqual(lesson9);
+  await page.reload();
+  expect(await exportedLesson(page)).toEqual(lesson9);
+  await page.goto('#/lessons/lesson-09');
+  await page.getByRole('link',{name:'✏️ 編輯內容',exact:true}).click();
+  await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue('lesson-09');
+  await expect(page.getByRole('textbox',{name:'第 1 句課文',exact:true})).toHaveValue(lesson9.lines[0].text);
+});
 
 async function exportedLesson(page:Page) {
   const pending=page.waitForEvent('download');
@@ -99,7 +124,7 @@ test('adds, edits, removes and reorders sentence patterns and game cards in live
 test('creates/duplicates independent lessons and adds, reorders and deletes dialogue lines',async({page})=>{
   await page.goto('#/studio');
   await page.getByRole('button',{name:'複製課程',exact:true}).click();
-  await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue('lesson-09');
+  await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue(nextId);
   await page.getByLabel('課程標題',{exact:true}).fill('複製課程測試');
   await page.getByRole('button',{name:'新增對話',exact:true}).click();
   await page.locator('.studio-line').nth(8).locator('summary').click();
@@ -113,7 +138,7 @@ test('creates/duplicates independent lessons and adds, reorders and deletes dial
   await page.getByRole('combobox',{name:'編輯課程',exact:true}).selectOption({label:`1. 第 7 課 · ${lesson7.title} · lesson-07`});
   await expect(page.getByRole('textbox',{name:'第 1 句課文',exact:true})).toHaveValue(lesson7.lines[0].text);
   await page.getByRole('button',{name:'新增課程',exact:true}).click();
-  await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue('lesson-10');
+  await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue(followingId);
   await page.getByRole('button',{name:'下載 JSON',exact:true}).click();
   await expect(page.getByRole('alert').first()).toContainText('lines.0.text');
   await page.getByLabel('課程標題',{exact:true}).fill('打招呼');
@@ -121,7 +146,7 @@ test('creates/duplicates independent lessons and adds, reorders and deletes dial
   await page.getByLabel('第 1 句第 1 字「你」注音',{exact:true}).fill('ㄋㄧˇ');
   await page.getByRole('combobox',{name:'內容狀態',exact:true}).selectOption('published');
   await page.reload();
-  await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue('lesson-10');
+  await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue(followingId);
   const exported=await exportedLesson(page);
   expect(exported.title).toBe('打招呼');
   expect(exported.lines).toHaveLength(1);
@@ -157,7 +182,7 @@ test('imports validated JSON and preserves unapplied/invalid advanced JSON acros
   });
 
   await expect(page.getByRole('alert')).toBeVisible();
-  await expect(page.getByRole('combobox',{name:'編輯課程',exact:true}).locator('option')).toHaveCount(3);
+  await expect(page.getByRole('combobox',{name:'編輯課程',exact:true}).locator('option')).toHaveCount(lessons.length+1);
 });
 
 test('Classroom edit navigation selects its lesson once without overriding later saved selections',async({page})=>{
@@ -165,9 +190,9 @@ test('Classroom edit navigation selects its lesson once without overriding later
   await page.getByRole('link',{name:'✏️ 編輯內容',exact:true}).click();
   await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue('lesson-08');
   await page.getByRole('button',{name:'複製課程',exact:true}).click();
-  await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue('lesson-09');
+  await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue(nextId);
   await page.reload();
-  await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue('lesson-09');
+  await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue(nextId);
   await expect(page.getByRole('textbox',{name:'第 1 句課文',exact:true})).toHaveValue(lesson8.lines[0].text);
 });
 

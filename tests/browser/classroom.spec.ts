@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import {validateLesson} from '../../src/schema';
 import {sentencePuzzles} from '../../src/sentenceGame';
 
-const lessons=[7,8].map(number=>validateLesson(JSON.parse(
+const lessons=[7,8,9].map(number=>validateLesson(JSON.parse(
   readFileSync(`content/lessons/lesson-0${number}.json`,'utf8')
 )));
 
@@ -30,7 +30,8 @@ for (const lesson of lessons) {
     await expect(page.locator('details.card')).toHaveCount(lesson.quiz.length);
 
     await nav.getByRole('link',{name:'課堂任務'}).click();
-    await expect(page.getByRole('heading',{name:lesson.lesson===7?'🏥 小小中文診所':'🎪 遊戲嘉年華'})).toBeVisible();
+    const missionTitles = ['🏥 小小中文診所','🎪 遊戲嘉年華','🏘️ 我的鄰居小地圖'];
+    await expect(page.getByRole('heading',{name:missionTitles[lessons.indexOf(lesson)]})).toBeVisible();
 
     await nav.getByRole('link',{name:'課文閱讀'}).click();
     await expect(nav.getByRole('link',{name:'課文閱讀'})).toHaveAttribute('aria-current','page');
