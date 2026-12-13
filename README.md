@@ -21,7 +21,17 @@ npm run test:e2e
 ```
 
 ## Publish
-Push to `main`; in GitHub Settings → Pages choose **GitHub Actions** as source.
+In the repository's **Settings → Pages → Build and deployment → Source**, choose **GitHub Actions** instead of **Deploy from a branch**. The legacy `main` root contains Vite source files, not a production site; serving `/src/main.tsx` directly cannot run the app.
+
+`.github/workflows/deploy-pages.yml` installs the locked dependencies with `npm ci`, runs `npm run build` (including content validation and TypeScript), uploads `dist` and deploys it using the official Pages actions. Pushes to `main` trigger deployment; pushes to `studio-phase1` do not. The Vite base is already `/clazzroom-builder/`.
+
+To deploy `studio-phase1` without merging its application changes:
+1. Register this same workflow file on the default branch (`main`). GitHub requires the workflow to exist there before manual dispatch is available. Adding **only the workflow file** to `main` does not merge the Studio application changes; this step is not performed automatically.
+2. Under **Settings → Environments → github-pages**, ensure any deployment branch restrictions allow `studio-phase1`. Preserve any required reviewer approvals.
+3. Open **Actions → Deploy to GitHub Pages → Run workflow**, select **Branch: studio-phase1**, then click **Run workflow**. If the button is missing, check the default-branch prerequisite and your repository write access.
+4. Wait for both **build** and **deploy** to succeed, then use the deployment URL reported by the workflow. A pushed workflow is not evidence of a deployed site.
+
+A branch deployment replaces the repository's single Pages site; it is not a separate preview URL. A later successful `main` deployment replaces it again. This workflow does not change repository settings, merge branches or publish Teacher Studio drafts automatically.
 
 ## Content workflow
 Edit `content/lessons/lesson-07.json` or `lesson-08.json`. Teacher Studio currently exports a JSON file for manual commit; it **does not publish directly**. For a new lesson, duplicate a JSON file, update its `id`, `lesson`, `title`, and data, then register it in `src/data.ts`. Automatic discovery and one-click publishing are future milestones.
