@@ -1,15 +1,17 @@
 # 小光頭華語教室 · Clazzroom Builder
 
-React + TypeScript + Vite prototype for [cobras9/clazzroom-builder](https://github.com/cobras9/clazzroom-builder).
+React + TypeScript + Vite foundation for `cobras9/clazzroom-builder`.
 
-## Included
-- Lesson 7 and Lesson 8 starter excerpts only; full dialogue and Zhuyin must be imported from your authoritative content
-- Shared lesson schema (Zod), reusable reading and random-card UI
-- Traditional Chinese with character-level vertical Zhuyin
-- Teacher Studio Phase 1: import, validate, preview and export JSON
-- Hash routing and GitHub Pages Actions deployment
+## Delivered in milestone 1
+- Reusable per-lesson **sidebar navigation**, driven by `sections` in JSON.
+- Lesson 7 and Lesson 8 complete dialogue text and core sentence patterns.
+- Reusable **random card** games, based on lesson `activities`.
+- Reading mode, line focus, print control and vertical Zhuyin renderer (pronunciation data awaiting verification).
+- Teacher Studio Phase 1: JSON import, validation and download.
+- GitHub Pages workflow and hash-based routes.
 
-## Run
+## Run locally
+
 ```bash
 npm install
 npm run dev
@@ -17,14 +19,24 @@ npm run build
 ```
 
 ## Publish
-Push to `main`; in GitHub Settings → Pages choose **GitHub Actions** as source.
 
-## Content workflow
-Edit `content/lessons/lesson-07.json` or `lesson-08.json`. Teacher Studio currently exports a JSON file for manual commit; it **does not publish directly**. For a new lesson, duplicate a JSON file, update its `id`, `lesson`, `title`, and data, then register it in `src/data.ts`. Automatic discovery and one-click publishing are future milestones.
+Push to `main` and set GitHub **Settings > Pages > Build and deployment > Source: GitHub Actions**.
+The Vite base path is `/clazzroom-builder/`.
+
+## Editing
+
+Edit `content/lesson-07.json` or `content/lesson-08.json`.
+- `sections`: sidebar items and ordering.
+- `patterns`: core sentence patterns.
+- `activities`: random-card games.
+- `dialogue`: text and per-character Zhuyin (`tokens`).
+
+The editor currently exports JSON for manual commit. It does **not** save to GitHub or offer authentication. To register a newly created lesson, add its import to `src/data.ts`.
 
 ## Known limitations
-- Starter excerpts have blank Zhuyin; import authoritative character-level pronunciation before teaching.
-- The editor is a JSON-based Phase 1 prototype, not yet a full form-driven authoring UI.
-- No audio service, accounts, or backend.
-- Vite base is set to `/clazzroom-builder/`; adjust if repository name changes.
-- This package was generated separately and has **not** been pushed to GitHub.
+
+- **Zhuyin tokens are deliberately blank** until reviewed. This avoids publishing unverified readings. The component renders vertical Zhuyin as soon as values are supplied.
+- Lesson 7 and 8 have lesson-level activities, not yet a full timed three-session curriculum UI.
+- `npm install` and `npm run build` completed successfully in the build environment.
+- No speech service or external API is required.
+- Files are supplied as a ZIP; nothing has been pushed to GitHub.

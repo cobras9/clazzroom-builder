@@ -1,0 +1,838 @@
+{
+  "id": "lesson-07",
+  "number": 7,
+  "title": "東明生病了",
+  "sessions": 1,
+  "patterns": [
+    "怎麼了？",
+    "為什麼？因為……",
+    "他／她說……",
+    "好像……",
+    "陪……"
+  ],
+  "dialogue": [
+    {
+      "speaker": "老師",
+      "tokens": [
+        {
+          "text": "東",
+          "zhuyin": ""
+        },
+        {
+          "text": "明",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": ""
+        },
+        {
+          "text": "怎",
+          "zhuyin": ""
+        },
+        {
+          "text": "麼",
+          "zhuyin": ""
+        },
+        {
+          "text": "了",
+          "zhuyin": ""
+        },
+        {
+          "text": "？",
+          "zhuyin": ""
+        },
+        {
+          "text": "為",
+          "zhuyin": ""
+        },
+        {
+          "text": "什",
+          "zhuyin": ""
+        },
+        {
+          "text": "麼",
+          "zhuyin": ""
+        },
+        {
+          "text": "趴",
+          "zhuyin": ""
+        },
+        {
+          "text": "在",
+          "zhuyin": ""
+        },
+        {
+          "text": "桌",
+          "zhuyin": ""
+        },
+        {
+          "text": "子",
+          "zhuyin": ""
+        },
+        {
+          "text": "上",
+          "zhuyin": ""
+        },
+        {
+          "text": "？",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "張莉",
+      "tokens": [
+        {
+          "text": "老",
+          "zhuyin": ""
+        },
+        {
+          "text": "師",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "東",
+          "zhuyin": ""
+        },
+        {
+          "text": "明",
+          "zhuyin": ""
+        },
+        {
+          "text": "說",
+          "zhuyin": ""
+        },
+        {
+          "text": "他",
+          "zhuyin": ""
+        },
+        {
+          "text": "身",
+          "zhuyin": ""
+        },
+        {
+          "text": "體",
+          "zhuyin": ""
+        },
+        {
+          "text": "不",
+          "zhuyin": ""
+        },
+        {
+          "text": "舒",
+          "zhuyin": ""
+        },
+        {
+          "text": "服",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "好",
+          "zhuyin": ""
+        },
+        {
+          "text": "像",
+          "zhuyin": ""
+        },
+        {
+          "text": "生",
+          "zhuyin": ""
+        },
+        {
+          "text": "病",
+          "zhuyin": ""
+        },
+        {
+          "text": "了",
+          "zhuyin": ""
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "老師",
+      "tokens": [
+        {
+          "text": "東",
+          "zhuyin": ""
+        },
+        {
+          "text": "明",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": ""
+        },
+        {
+          "text": "的",
+          "zhuyin": ""
+        },
+        {
+          "text": "臉",
+          "zhuyin": ""
+        },
+        {
+          "text": "有",
+          "zhuyin": ""
+        },
+        {
+          "text": "點",
+          "zhuyin": ""
+        },
+        {
+          "text": "紅",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "可",
+          "zhuyin": ""
+        },
+        {
+          "text": "能",
+          "zhuyin": ""
+        },
+        {
+          "text": "是",
+          "zhuyin": ""
+        },
+        {
+          "text": "發",
+          "zhuyin": ""
+        },
+        {
+          "text": "燒",
+          "zhuyin": ""
+        },
+        {
+          "text": "了",
+          "zhuyin": ""
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": ""
+        },
+        {
+          "text": "什",
+          "zhuyin": ""
+        },
+        {
+          "text": "麼",
+          "zhuyin": ""
+        },
+        {
+          "text": "時",
+          "zhuyin": ""
+        },
+        {
+          "text": "候",
+          "zhuyin": ""
+        },
+        {
+          "text": "開",
+          "zhuyin": ""
+        },
+        {
+          "text": "始",
+          "zhuyin": ""
+        },
+        {
+          "text": "覺",
+          "zhuyin": ""
+        },
+        {
+          "text": "得",
+          "zhuyin": ""
+        },
+        {
+          "text": "不",
+          "zhuyin": ""
+        },
+        {
+          "text": "舒",
+          "zhuyin": ""
+        },
+        {
+          "text": "服",
+          "zhuyin": ""
+        },
+        {
+          "text": "？",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "東明",
+      "tokens": [
+        {
+          "text": "早",
+          "zhuyin": ""
+        },
+        {
+          "text": "上",
+          "zhuyin": ""
+        },
+        {
+          "text": "的",
+          "zhuyin": ""
+        },
+        {
+          "text": "時",
+          "zhuyin": ""
+        },
+        {
+          "text": "候",
+          "zhuyin": ""
+        },
+        {
+          "text": "就",
+          "zhuyin": ""
+        },
+        {
+          "text": "有",
+          "zhuyin": ""
+        },
+        {
+          "text": "點",
+          "zhuyin": ""
+        },
+        {
+          "text": "不",
+          "zhuyin": ""
+        },
+        {
+          "text": "舒",
+          "zhuyin": ""
+        },
+        {
+          "text": "服",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "現",
+          "zhuyin": ""
+        },
+        {
+          "text": "在",
+          "zhuyin": ""
+        },
+        {
+          "text": "喉",
+          "zhuyin": ""
+        },
+        {
+          "text": "嚨",
+          "zhuyin": ""
+        },
+        {
+          "text": "痛",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "頭",
+          "zhuyin": ""
+        },
+        {
+          "text": "也",
+          "zhuyin": ""
+        },
+        {
+          "text": "很",
+          "zhuyin": ""
+        },
+        {
+          "text": "痛",
+          "zhuyin": ""
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "老師",
+      "tokens": [
+        {
+          "text": "我",
+          "zhuyin": ""
+        },
+        {
+          "text": "想",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": ""
+        },
+        {
+          "text": "是",
+          "zhuyin": ""
+        },
+        {
+          "text": "感",
+          "zhuyin": ""
+        },
+        {
+          "text": "冒",
+          "zhuyin": ""
+        },
+        {
+          "text": "了",
+          "zhuyin": ""
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": ""
+        },
+        {
+          "text": "先",
+          "zhuyin": ""
+        },
+        {
+          "text": "休",
+          "zhuyin": ""
+        },
+        {
+          "text": "息",
+          "zhuyin": ""
+        },
+        {
+          "text": "一",
+          "zhuyin": ""
+        },
+        {
+          "text": "下",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "我",
+          "zhuyin": ""
+        },
+        {
+          "text": "給",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": ""
+        },
+        {
+          "text": "媽",
+          "zhuyin": ""
+        },
+        {
+          "text": "媽",
+          "zhuyin": ""
+        },
+        {
+          "text": "打",
+          "zhuyin": ""
+        },
+        {
+          "text": "電",
+          "zhuyin": ""
+        },
+        {
+          "text": "話",
+          "zhuyin": ""
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "心美",
+      "tokens": [
+        {
+          "text": "老",
+          "zhuyin": ""
+        },
+        {
+          "text": "師",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "我",
+          "zhuyin": ""
+        },
+        {
+          "text": "的",
+          "zhuyin": ""
+        },
+        {
+          "text": "肚",
+          "zhuyin": ""
+        },
+        {
+          "text": "子",
+          "zhuyin": ""
+        },
+        {
+          "text": "很",
+          "zhuyin": ""
+        },
+        {
+          "text": "痛",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "很",
+          "zhuyin": ""
+        },
+        {
+          "text": "想",
+          "zhuyin": ""
+        },
+        {
+          "text": "吐",
+          "zhuyin": ""
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        },
+        {
+          "text": "我",
+          "zhuyin": ""
+        },
+        {
+          "text": "想",
+          "zhuyin": ""
+        },
+        {
+          "text": "去",
+          "zhuyin": ""
+        },
+        {
+          "text": "上",
+          "zhuyin": ""
+        },
+        {
+          "text": "廁",
+          "zhuyin": ""
+        },
+        {
+          "text": "所",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "可",
+          "zhuyin": ""
+        },
+        {
+          "text": "以",
+          "zhuyin": ""
+        },
+        {
+          "text": "嗎",
+          "zhuyin": ""
+        },
+        {
+          "text": "？",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "張莉",
+      "tokens": [
+        {
+          "text": "老",
+          "zhuyin": ""
+        },
+        {
+          "text": "師",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "我",
+          "zhuyin": ""
+        },
+        {
+          "text": "陪",
+          "zhuyin": ""
+        },
+        {
+          "text": "心",
+          "zhuyin": ""
+        },
+        {
+          "text": "美",
+          "zhuyin": ""
+        },
+        {
+          "text": "去",
+          "zhuyin": ""
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    },
+    {
+      "speaker": "老師",
+      "tokens": [
+        {
+          "text": "東",
+          "zhuyin": ""
+        },
+        {
+          "text": "明",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "等",
+          "zhuyin": ""
+        },
+        {
+          "text": "一",
+          "zhuyin": ""
+        },
+        {
+          "text": "下",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": ""
+        },
+        {
+          "text": "媽",
+          "zhuyin": ""
+        },
+        {
+          "text": "媽",
+          "zhuyin": ""
+        },
+        {
+          "text": "會",
+          "zhuyin": ""
+        },
+        {
+          "text": "來",
+          "zhuyin": ""
+        },
+        {
+          "text": "接",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": ""
+        },
+        {
+          "text": "，",
+          "zhuyin": ""
+        },
+        {
+          "text": "帶",
+          "zhuyin": ""
+        },
+        {
+          "text": "你",
+          "zhuyin": ""
+        },
+        {
+          "text": "去",
+          "zhuyin": ""
+        },
+        {
+          "text": "看",
+          "zhuyin": ""
+        },
+        {
+          "text": "醫",
+          "zhuyin": ""
+        },
+        {
+          "text": "生",
+          "zhuyin": ""
+        },
+        {
+          "text": "。",
+          "zhuyin": ""
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "symptom",
+      "title": "怎麼了？抽症狀卡",
+      "type": "random-card",
+      "cards": [
+        "頭痛",
+        "喉嚨痛",
+        "肚子痛",
+        "想吐",
+        "發燒",
+        "感冒"
+      ],
+      "instruction": "先抽牌，再用中文說一句完整的話。"
+    },
+    {
+      "id": "reason",
+      "title": "為什麼？因為……",
+      "type": "random-card",
+      "cards": [
+        "吃太多冰淇淋",
+        "昨天睡太晚",
+        "沒有吃早餐",
+        "一直玩遊戲"
+      ],
+      "instruction": "先抽牌，再用中文說一句完整的話。"
+    },
+    {
+      "id": "reported",
+      "title": "他／她說……",
+      "type": "random-card",
+      "cards": [
+        "東明：我的頭很痛。",
+        "心美：我想吐。",
+        "張莉：我喉嚨痛。"
+      ],
+      "instruction": "先抽牌，再用中文說一句完整的話。"
+    },
+    {
+      "id": "guess",
+      "title": "好像……偵探",
+      "type": "random-card",
+      "cards": [
+        "一直打噴嚏",
+        "臉紅、沒有精神",
+        "摸著肚子、想吐"
+      ],
+      "instruction": "先抽牌，再用中文說一句完整的話。"
+    },
+    {
+      "id": "company",
+      "title": "陪……",
+      "type": "random-card",
+      "cards": [
+        "心美要去上廁所",
+        "東明要去看醫生",
+        "朋友想去找老師"
+      ],
+      "instruction": "先抽牌，再用中文說一句完整的話。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "🏠 課程首頁",
+      "kind": "overview",
+      "activityIds": []
+    },
+    {
+      "id": "reading",
+      "title": "📖 課文閱讀",
+      "kind": "reading",
+      "activityIds": []
+    },
+    {
+      "id": "patterns",
+      "title": "🗣️ 核心句型",
+      "kind": "patterns",
+      "activityIds": []
+    },
+    {
+      "id": "games",
+      "title": "🎴 句子遊戲",
+      "kind": "games",
+      "activityIds": [
+        "symptom",
+        "reason",
+        "reported",
+        "guess",
+        "company"
+      ]
+    },
+    {
+      "id": "mission",
+      "title": "🎭 課堂任務",
+      "kind": "mission",
+      "activityIds": []
+    },
+    {
+      "id": "assessment",
+      "title": "📝 學習評量",
+      "kind": "assessment",
+      "activityIds": []
+    }
+  ],
+  "assessment": [
+    {
+      "question": "東明哪裡不舒服？",
+      "answer": "他的頭和喉嚨很痛。"
+    }
+  ]
+}
