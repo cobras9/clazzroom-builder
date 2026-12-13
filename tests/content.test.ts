@@ -76,4 +76,11 @@ describe('lesson content structure (not linguistic review)', () => {
     expect(() => validateLesson({...lesson7, lines: []})).toThrow();
     expect(() => validateLesson({...lesson7, activities: {symptoms: []}})).toThrow();
   });
+  it('rejects incomplete metadata and blank pattern/card entries when exporting',()=>{
+    expect(()=>validateLesson({...lesson7,id:'../lesson'})).toThrow(/lesson ID/);
+    expect(()=>validateLesson({...lesson7,title:'  '})).toThrow();
+    expect(()=>validateLesson({...lesson7,lesson:0})).toThrow();
+    expect(()=>validateLesson({...lesson7,patterns:['']})).toThrow();
+    expect(()=>validateLesson({...lesson7,activities:{symptoms:['  ']}})).toThrow();
+  });
 });

@@ -10,9 +10,38 @@
 .shell,main,.reading,.card{min-width:0}
 .brand,.lead,.card,h1,footer{overflow-wrap:anywhere}
 button,.button{min-height:44px}
-button,.button:not(.secondary){background:#2376b8}
+button:not(.secondary),.button:not(.secondary){background:#2376b8}
 .tone,.reading strong{color:#a63c43}
 .reading.dim{opacity:1;background:#f5f7fa;border-color:#cad6e4}
 textarea:focus-visible,input:focus-visible{outline:3px solid orange;outline-offset:2px}
 input[type=file]{max-width:100%}
 @media(max-width:480px){main{margin-top:24px;padding-inline:12px}.reading{padding:12px}.hanzi{font-size:32px}.card{padding:18px}header{padding:16px 12px}}
+.studio-toolbar,.studio-editor fieldset,.studio-json,.studio-preview{background:white;border:1px solid #cad6e4;border-radius:16px;padding:18px;margin:16px 0;min-width:0}
+.studio-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:start}
+.studio-editor{min-width:0}
+.studio-editor legend{font-size:20px;font-weight:700;padding:0 8px}
+.studio-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.studio-toolbar label,.studio-editor label,.studio-preview label{display:flex;flex-direction:column;gap:6px;margin:10px 0;font-weight:600;min-width:0}
+.studio-toolbar input,.studio-toolbar select,.studio-editor input,.studio-editor select,.studio-preview select{font:inherit;width:100%;min-width:0;min-height:44px;padding:8px;border:1px solid #8793a5;border-radius:8px;color:#25364b;background:white}
+.studio-editor textarea{min-height:96px;font:inherit;padding:10px}
+.studio-json textarea{min-height:320px;font:13px/1.6 ui-monospace,monospace}
+.studio-line,.studio-deck{border-top:1px solid #e4eaf1;padding:14px 0}
+.studio-editor summary{cursor:pointer;min-height:44px;overflow-wrap:anywhere}
+.studio-characters{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:8px;margin-bottom:12px}
+.studio-characters label{text-align:center;margin:0}
+.studio-characters label span{font-size:26px}
+.studio-characters input{text-align:center;padding:6px 2px}
+.studio-punctuation{font-size:26px;align-self:center;text-align:center;white-space:pre}
+.studio-list-row{display:flex;align-items:center;gap:10px;border-bottom:1px solid #e4eaf1}
+.studio-list-row label{flex:1}
+.studio-reorder{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.studio-reorder button{padding:8px 12px}
+.studio-notice{background:#eaf3ff;color:#25364b;padding:12px;border-radius:10px;overflow-wrap:anywhere}
+.studio-error{white-space:pre-wrap;overflow-wrap:anywhere}
+.studio-preview h2{margin-top:0}
+.studio-preview{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
+.studio-preview:focus-visible,.studio-editor:focus-visible{outline:3px solid orange;outline-offset:2px}
+button:disabled{background:#e4eaf1;color:#62758a;cursor:not-allowed}
+select:focus-visible,summary:focus-visible{outline:3px solid orange;outline-offset:2px}
+@media(max-width:860px){.studio-layout{grid-template-columns:minmax(0,1fr)}.studio-preview{position:static;max-height:none;overflow:visible}}
+@media(max-width:480px){.studio-fields{grid-template-columns:minmax(0,1fr)}.studio-toolbar,.studio-editor fieldset,.studio-json,.studio-preview{padding:12px}.studio-list-row{flex-wrap:wrap}.studio-list-row label{flex-basis:100%}}

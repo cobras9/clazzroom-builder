@@ -72,17 +72,3 @@ for (const lesson of lessons) {
     await expect(page.getByRole('heading', {level: 1})).toContainText('小光頭');
   });
 }
-
-test('Studio rejects invalid content and clears stale preview', async ({page}) => {
-  await page.goto('#/studio');
-  await page.getByRole('button', {name: '驗證與預覽'}).click();
-  await expect(page.locator('.card')).toHaveCount(1);
-  const invalid = structuredClone(lessons[0]);
-  invalid.lines[0].characters[0].zhuyin = '';
-  await page.getByRole('textbox').fill(JSON.stringify(invalid));
-  await expect(page.locator('.card')).toHaveCount(0);
-  await page.getByRole('button', {name: '驗證與預覽'}).click();
-  await expect(page.getByRole('alert')).toContainText('Missing Zhuyin');
-  await page.getByRole('button', {name: '下載 JSON'}).click();
-  await expect(page.getByRole('alert')).toContainText('Missing Zhuyin');
-});

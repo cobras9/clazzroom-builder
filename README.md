@@ -6,7 +6,7 @@ React + TypeScript + Vite prototype for [cobras9/clazzroom-builder](https://gith
 - Complete Lesson 7 and Lesson 8 dialogues supplied by the project user (eight lines each), with reviewed character-level Zhuyin and supplied core phrases
 - Shared lesson schema (Zod), reusable reading and random-card UI
 - Traditional Chinese with character-level vertical Zhuyin
-- Teacher Studio Phase 1: import, validate, preview and export JSON
+- Teacher Studio Phase 1: form-based local authoring, persistent drafts, live classroom preview and validated JSON import/export
 - Hash routing and GitHub Pages Actions deployment
 
 ## Run
@@ -25,9 +25,22 @@ Push to `main`; in GitHub Settings → Pages choose **GitHub Actions** as source
 ## Content workflow
 Edit `content/lessons/lesson-07.json` or `lesson-08.json`. Teacher Studio currently exports a JSON file for manual commit; it **does not publish directly**. For a new lesson, duplicate a JSON file, update its `id`, `lesson`, `title`, and data, then register it in `src/data.ts`. Automatic discovery and one-click publishing are future milestones.
 
+## Teacher Studio local authoring
+Open **Teacher Studio** from the header, or **編輯內容** from a classroom lesson to select that lesson's local draft. Classroom continues to use the checked-in lessons; editing a Studio draft never changes the student pages automatically.
+
+Use the form to edit metadata, speakers, dialogue text and character-level Zhuyin. Add/delete/reorder dialogues and core sentence patterns; edit/reorder/add/delete cards and add/delete game decks. **新增課程** starts a blank lesson; **複製課程** deep-copies the selected lesson with a fresh ID and lesson number. Initial classroom copies and new/duplicated lessons start as drafts; marking content formal requires complete Zhuyin.
+
+The live preview reuses the classroom reading and random-card components. Invalid content shows explicit errors rather than crashing or displaying a stale validated preview. When dialogue text changes, unchanged prefix/suffix readings are retained; the edited region starts with blank readings for teacher review. Drafts can omit Zhuyin, but malformed readings are always rejected.
+
+Draft versions, selection and unapplied advanced JSON edits are stored in browser `localStorage` under `clazzroom.studio.v1`. Incomplete forms survive reload, but cannot be exported until shared validation passes. Storage failures are visible; corrupted stored data is not overwritten unless you explicitly choose recovery. Storage is local to this browser/origin, not cloud storage or a backup: export regularly, and do not edit the same workspace in multiple tabs.
+
+JSON import validates before adding a new draft and never overwrites another draft. Advanced JSON changes must be applied or explicitly discarded before using the form; export validates pending JSON too. Existing quizzes remain intact and can be edited in advanced JSON.
+
+To use an export in Classroom, save the downloaded `<id>.json` in `content/lessons/`, register a new lesson in `src/data.ts` (or replace the existing file), run the build and tests, then commit manually. There is no login, backend, remote publishing or automatic Git operation in this milestone.
+
 ## Known limitations
 - Pronunciation follows the documented dictionary/lexical-tone convention below, not an audio model of connected speech. Teachers may adapt regional variants; automated validation is not proof of linguistic correctness.
-- The editor is a JSON-based Phase 1 prototype, not yet a full form-driven authoring UI.
+- Browser-local drafts are not synchronized across devices or tabs. Clearing browser storage removes them; exported JSON is the portable backup.
 - No audio service, accounts, or backend.
 - Vite base is set to `/clazzroom-builder/`; adjust if repository name changes.
 
