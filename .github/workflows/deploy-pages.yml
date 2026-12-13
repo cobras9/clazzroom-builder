@@ -35,6 +35,8 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - name: Validate native platform lock entries
+        run: npm run validate:lockfile
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Install dependencies
