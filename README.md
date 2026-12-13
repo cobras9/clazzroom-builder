@@ -6,6 +6,7 @@ React + TypeScript + Vite prototype for [cobras9/clazzroom-builder](https://gith
 - Complete Lesson 7 and Lesson 8 dialogues supplied by the project user (eight lines each), with reviewed character-level Zhuyin and supplied core phrases
 - Shared lesson schema (Zod), reusable reading and random-card UI
 - Traditional Chinese with character-level vertical Zhuyin
+- Classroom lesson sidebar (overview, reading, core patterns, sentence game, random cards, quiz) and a sentence-reordering game built from each lesson's dialogue
 - Teacher Studio Phase 1: form-based local authoring, persistent drafts, live classroom preview and validated JSON import/export
 - Hash routing and GitHub Pages Actions deployment
 
@@ -56,4 +57,7 @@ The reader keeps each Han character and its right-hand vertical Zhuyin in one no
 
 Each `characters` entry must contain one Unicode character and concatenate exactly to the dialogue `text`. Published content requires Zhuyin on every Han character, non-Han text must have none, and game decks must not be empty. Draft lessons may leave readings blank. The structural parser accepts one to three ordered Bopomofo symbols, an optional trailing tone (including explicit first-tone `ˉ`), and a neutral `˙` at either end. Build and Teacher Studio preview/export enforce these checks. Neither validation nor a `published` status establishes source authorization, full-dialogue completeness, or context-sensitive reading accuracy.
 
-Browser tests exercise both lessons at desktop and narrow-mobile widths, tone geometry and wrapping, the toggle, navigation, card decks, and Studio validation. The current navigation is a header, not a sidebar; its existing links are preserved.
+## Classroom
+Each lesson page has a sidebar (a horizontally scrolling bar on narrow screens) linking to its overview, reading, core patterns, sentence game, random cards and quiz. The sentence game (句子重組) splits each multi-clause dialogue line at punctuation, shuffles the phrases and asks students to tap them back into order; it needs no extra JSON fields, so lessons authored in Teacher Studio get it automatically and the Studio preview shows it.
+
+Browser tests exercise both lessons at desktop and narrow-mobile widths: tone geometry and wrapping, the Zhuyin toggle, sidebar navigation, the sentence game, every card deck, and the Studio authoring flows.

@@ -44,4 +44,19 @@ input[type=file]{max-width:100%}
 button:disabled{background:#e4eaf1;color:#62758a;cursor:not-allowed}
 select:focus-visible,summary:focus-visible{outline:3px solid orange;outline-offset:2px}
 @media(max-width:860px){.studio-layout{grid-template-columns:minmax(0,1fr)}.studio-preview{position:static;max-height:none;overflow:visible}}
-@media(max-width:480px){.studio-fields{grid-template-columns:minmax(0,1fr)}.studio-toolbar,.studio-editor fieldset,.studio-json,.studio-preview{padding:12px}.studio-list-row{flex-wrap:wrap}.studio-list-row label{flex-basis:100%}}
+@media(max-width:480px){.studio-fields{grid-template-columns:minmax(0,1fr)}.studio-toolbar,.studio-editor fieldset,.studio-json,.studio-preview{padding:12px}.studio-list-row{flex-wrap:wrap}.studio-list-row label{flex-basis:100%}}.lesson-shell{display:grid;grid-template-columns:230px minmax(0,1fr);gap:24px;align-items:start}
+.lesson-main{min-width:0}
+.lesson-main h1{margin-top:8px}
+.lesson-nav{background:#26374c;color:white;border-radius:18px;padding:18px;position:sticky;top:16px}
+.lesson-nav a{color:#dceaff;display:block;min-height:44px;padding:11px 12px;border-radius:10px;text-decoration:none}
+.lesson-nav a:hover{background:#34495f}
+.lesson-nav a[aria-current=page]{background:#2376b8;color:white;font-weight:700}
+.lesson-nav-title{margin:8px 12px 12px;color:#e4ecf6;font-weight:700}
+.lesson-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.sentence-answer{font-size:26px;min-height:56px;padding:10px;border-bottom:2px dashed #cad6e4;overflow-wrap:anywhere}
+.sentence-pieces{display:flex;flex-wrap:wrap;gap:8px}
+.sentence-pieces button{font-size:22px;color:#25364b;background:#eaf3ff;border:1px solid #8fb6db}
+.sentence-pieces button:disabled{opacity:.45}
+.sentence-result{min-height:28px;font-weight:700}
+@media(max-width:780px){.lesson-shell{display:block}.lesson-nav{position:static;margin-bottom:16px;padding:10px}.lesson-nav-title{display:none}.lesson-nav ul{flex-direction:row;overflow-x:auto;gap:6px}.lesson-nav li{flex:none}.lesson-nav>a{display:inline-block}.lesson-nav ul a{white-space:nowrap}}
+@media print{.lesson-nav{display:none}.lesson-shell{display:block}}
