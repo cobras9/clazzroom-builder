@@ -10,6 +10,7 @@ export const CLASSROOM_SECTIONS = [
   {id:'patterns',title:'核心句型'},
   {id:'sentences',title:'句子遊戲'},
   {id:'cards',title:'抽牌遊戲'},
+  {id:'mission',title:'課堂任務'},
   {id:'quiz',title:'課堂小測驗'}
 ] as const;
 export type ClassroomSection = typeof CLASSROOM_SECTIONS[number]['id'];
@@ -66,6 +67,13 @@ export function SentenceGame({lesson}:{lesson:Lesson}) {
 export function LessonContent({lesson,section='overview'}:{lesson:Lesson,section?:ClassroomSection}) {
   const [card,setCard] = useState('');
   const show = (id:ClassroomSection)=>section==='overview'||section===id;
+  function draw(key:string,items:string[]) {
+    setCard(previous=>{
+      let next=Math.floor(Math.random()*items.length);
+      if (items.length>1&&previous===key+':'+items[next]) next=(next+1)%items.length;
+      return key+':'+items[next];
+    });
+  }
   return <>
     {show('patterns')&&<>
       <h2>核心句型</h2>
@@ -81,10 +89,16 @@ export function LessonContent({lesson,section='overview'}:{lesson:Lesson,section
       <div className="grid">{Object.entries(lesson.activities).map(([key,items])=>
         <div className="card" key={key}>
           <h3>{key}</h3>
+          <p>先抽牌，再用中文說一句完整的話。</p>
           <p className="big" aria-live="polite">{card.startsWith(key+':')&&items.includes(card.slice(key.length+1))?card.slice(key.length+1):'準備抽卡'}</p>
-          <button onClick={()=>setCard(key+':'+items[Math.floor(Math.random()*items.length)])}>抽一張 🎴</button>
+          <button onClick={()=>draw(key,items)}>抽一張 🎴</button>
         </div>)}</div>
     </>}
+    {show('mission')&&(lesson.lesson===7||lesson.lesson===8)&&<section className="card">
+      <h2>{lesson.lesson===7?'🏥 小小中文診所':'🎪 遊戲嘉年華'}</h2>
+      <p>{lesson.lesson===7?'四人輪流當醫生、病人、護士與朋友，練習五個核心句型。':
+        '四個活動站：尋寶、勇氣、動作挑戰、時間句型。第三堂綜合運用。'}</p>
+    </section>}
     {show('quiz')&&<>
       <h2>課堂小測驗</h2>
       {lesson.quiz.map((quiz,index)=><details className="card" key={index}>

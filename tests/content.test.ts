@@ -1,9 +1,26 @@
 import {describe, expect, it} from 'vitest';
 import lesson7 from '../content/lessons/lesson-07.json';
 import lesson8 from '../content/lessons/lesson-08.json';
+import legacy7 from '../content/lesson-07.json';
+import legacy8 from '../content/lesson-08.json';
+import {lessons} from '../src/data';
 import {validateLesson} from '../src/schema';
 
 describe('lesson content structure (not linguistic review)', () => {
+  it('loads the reviewed unified lessons, not legacy blank-token content', () => {
+    expect(lessons).toEqual([lesson7, lesson8]);
+  });
+  it.each([
+    [lesson7, legacy7, {symptom:'symptoms',reason:'reasons',reported:'reported',guess:'guesses',company:'accompany'}],
+    [lesson8, legacy8, {find:'games',dare:'dare',challenge:'challenge',time:'time'}]
+  ] as const)('preserves main-side cards and assessments in the unified model', (lesson, legacy, deckNames) => {
+    const activities: Record<string, string[]> = lesson.activities;
+    const mappedNames: Record<string, string> = deckNames;
+    for (const deck of legacy.activities) {
+      for (const card of deck.cards) expect(activities[mappedNames[deck.id]]).toContain(card);
+    }
+    for (const assessment of legacy.assessment) expect(lesson.quiz).toContainEqual(assessment);
+  });
   it.each([
     [lesson7, [
       ['老師', '東明，你怎麼了？為什麼趴在桌子上？'],
