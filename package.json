@@ -5,7 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "npm run validate:content && tsc -b && vite build",
+    "validate:content": "vitest run tests/content.test.ts",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
     "preview": "vite preview",
     "check": "tsc --noEmit"
   },
@@ -16,6 +19,8 @@
     "zod": "^4.0.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "vitest": "^3.2.0",
     "@vitejs/plugin-react": "^5.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
