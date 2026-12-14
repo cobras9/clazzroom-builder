@@ -11,6 +11,9 @@ import {lessons} from '../src/data';
 import {validateLesson} from '../src/schema';
 
 describe('lesson content structure (not linguistic review)', () => {
+  it('schedules each registered lesson as three weekly classes', () => {
+    for (const lesson of lessons) expect(lesson.sessions).toBe(3);
+  });
   it('loads the reviewed unified lessons, not legacy blank-token content', () => {
     expect(lessons).toEqual([lesson7, lesson8, lesson9, lesson10, lesson11, lesson12]);
   });

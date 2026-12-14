@@ -32,7 +32,7 @@ test('imports and exports Lesson 9 unchanged with three classes and readable pre
   await expect(page.getByRole('textbox',{name:'第 1 句課文',exact:true})).toHaveValue(lesson9.lines[0].text);
 });
 
-for (const lesson of laterLessons) {
+for (const lesson of [lesson7,lesson8,...laterLessons]) {
   test(`imports and exports ${lesson.id} unchanged for three classes`,async({page})=>{
     await page.goto('#/studio');
     await page.getByLabel('匯入 JSON 為新草稿',{exact:true}).setInputFiles({

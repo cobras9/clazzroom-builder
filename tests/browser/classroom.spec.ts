@@ -43,6 +43,8 @@ for (const lesson of lessons) {
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true);
     await nav.getByRole('link',{name:'← 所有課程'}).click();
     await expect(page.getByRole('heading',{level:1})).toContainText('小光頭');
+    const course = page.getByRole('article').filter({has:page.getByRole('heading',{name:lesson.title,exact:true})});
+    await expect(course).toContainText(`第 ${lesson.lesson} 課 · 3 堂`);
   });
 
   test(`${lesson.id} sentence game checks right and wrong orders`,async({page})=>{
