@@ -1,6 +1,6 @@
 import {useState} from 'react';
 import {Link} from 'react-router-dom';
-import type {Lesson} from './schema';
+import {hasScenarioGame,scenarioGameTitle,type Lesson} from './schema';
 import {ZhuyinText} from './ZhuyinText';
 import {sentencePuzzles,shuffledOrder} from './sentenceGame';
 import {MysteryGame,PhysicalMission} from './PlayGames';
@@ -39,12 +39,14 @@ export function ClassroomSidebar({lesson,active}:{lesson:Lesson,active:Classroom
     <Link to="/">← 所有課程</Link>
     <p className="lesson-nav-title">第 {lesson.lesson} 課 · {lesson.title}</p>
     <ul>{CLASSROOM_SECTIONS.filter(section=>
-      (!['mystery','physical'].includes(section.id)||lesson.playGames)&&
+      (section.id!=='mystery'||hasScenarioGame(lesson,'mystery'))&&
+      (section.id!=='physical'||hasScenarioGame(lesson,'physical'))&&
       (section.id!=='board'||lesson.boardGame)).map(section=><li key={section.id}>
       <Link aria-current={active===section.id?'page':undefined}
         to={section.id==='reading'?`/lessons/${lesson.id}/reading`:
           section.id==='overview'?`/lessons/${lesson.id}`:`/lessons/${lesson.id}?section=${section.id}`}>
-        {section.title}
+        {section.id==='mystery'||section.id==='physical'?scenarioGameTitle(lesson,section.id):
+          section.id==='board'?lesson.boardGame?.title?.text??section.title:section.title}
       </Link>
     </li>)}</ul>
   </nav>;
@@ -93,17 +95,17 @@ export function LessonContent({lesson,section='overview'}:{lesson:Lesson,section
   }
   return <>
     {lesson.boardGame&&section==='overview'&&<section className="card">
-      <h2>棋盤闖關遊戲</h2><Link className="button" to={`/lessons/${lesson.id}?section=board`}>🎲 遊戲大富翁</Link>
+      <h2>棋盤闖關遊戲</h2><Link className="button" to={`/lessons/${lesson.id}?section=board`}>{lesson.boardGame.title?.text??'🎲 遊戲大富翁'}</Link>
     </section>}
     {section==='board'&&(lesson.boardGame?<PlaygroundBoard key={JSON.stringify(lesson.boardGame)} game={lesson.boardGame}/>:<p>這一課尚未設定棋盤遊戲。</p>)}
     {lesson.playGames&&section==='overview'&&<section className="card">
       <h2>合作闖關遊戲</h2><div className="actions">
-        <Link className="button" to={`/lessons/${lesson.id}?section=mystery`}>🕵️ 誰是神秘病人？</Link>
-        <Link className="button secondary" to={`/lessons/${lesson.id}?section=physical`}>🚑 醫院緊急任務</Link>
+        {hasScenarioGame(lesson,'mystery')&&<Link className="button" to={`/lessons/${lesson.id}?section=mystery`}>{scenarioGameTitle(lesson,'mystery')}</Link>}
+        {hasScenarioGame(lesson,'physical')&&<Link className="button secondary" to={`/lessons/${lesson.id}?section=physical`}>{scenarioGameTitle(lesson,'physical')}</Link>}
       </div>
     </section>}
-    {section==='mystery'&&(lesson.playGames?<MysteryGame key={JSON.stringify(lesson.playGames)} games={lesson.playGames}/>:<p>這一課尚未設定神秘病人遊戲。</p>)}
-    {section==='physical'&&(lesson.playGames?<PhysicalMission key={JSON.stringify(lesson.playGames)} games={lesson.playGames}/>:<p>這一課尚未設定實體任務遊戲。</p>)}
+    {section==='mystery'&&(hasScenarioGame(lesson,'mystery')&&lesson.playGames?<MysteryGame key={JSON.stringify(lesson.playGames)} games={lesson.playGames}/>:<p>這一課尚未設定神秘任務遊戲。</p>)}
+    {section==='physical'&&(hasScenarioGame(lesson,'physical')&&lesson.playGames?<PhysicalMission key={JSON.stringify(lesson.playGames)} games={lesson.playGames}/>:<p>這一課尚未設定實體任務遊戲。</p>)}
     {show('patterns')&&<>
       <h2>核心句型</h2>
       <div className="grid">{lesson.patterns.map((pattern,index)=>

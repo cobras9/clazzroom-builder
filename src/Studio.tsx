@@ -3,7 +3,7 @@ import {Link,useSearchParams} from 'react-router-dom';
 import {ZodError} from 'zod';
 import {lessons} from './data';
 import {LessonContent,ReadingContent} from './Classroom';
-import {validateLesson,type Lesson} from './schema';
+import {validateLesson,hasScenarioGame,scenarioGameTitle,type Lesson} from './schema';
 import {isHanzi} from './zhuyin';
 import {
   addDraft,createWorkspace,duplicateLesson,moveItem,newLesson,nextLessonNumber,
@@ -50,7 +50,8 @@ export default function Studio() {
   const editorRef = useRef<HTMLFormElement>(null);
   const active = workspace.drafts.find(draft=>draft.key===workspace.selected)!;
   const lesson = active.lesson;
-  const activePreviewMode=(!lesson.playGames&&['mystery','physical'].includes(previewMode))||
+  const activePreviewMode=(previewMode==='mystery'&&!hasScenarioGame(lesson,'mystery'))||
+    (previewMode==='physical'&&!hasScenarioGame(lesson,'physical'))||
     (!lesson.boardGame&&previewMode==='board')?'reading':previewMode;
   const validation = useMemo(()=>{
     try {return {lesson:validateLesson(lesson),error:''};}
@@ -261,8 +262,9 @@ export default function Studio() {
         {validation.error?<p role="alert" className="error studio-error">{validation.error}</p>:<>
           <label>預覽模式<select value={activePreviewMode} onChange={event=>setPreviewMode(event.target.value)}>
             <option value="reading">課文閱讀</option><option value="lesson">句型與遊戲</option>
-            {lesson.playGames&&<><option value="mystery">神秘病人</option><option value="physical">醫院緊急任務</option></>}
-            {lesson.boardGame&&<option value="board">遊戲大富翁</option>}
+            {hasScenarioGame(lesson,'mystery')&&<option value="mystery">{lesson.playGames?.presentation?scenarioGameTitle(lesson,'mystery'):'神秘病人'}</option>}
+            {hasScenarioGame(lesson,'physical')&&<option value="physical">{lesson.playGames?.presentation?scenarioGameTitle(lesson,'physical'):'醫院緊急任務'}</option>}
+            {lesson.boardGame&&<option value="board">{lesson.boardGame.title?.text??'遊戲大富翁'}</option>}
           </select></label>
           <h3>{validation.lesson!.title}</h3>
           {activePreviewMode==='reading'?<ReadingContent key={active.key} lesson={validation.lesson!} preview/>:

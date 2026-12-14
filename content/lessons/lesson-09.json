@@ -229,5 +229,1845 @@
     {"question": "大公園在哪裡？", "answer": "就在心美家前面。"},
     {"question": "右邊的鄰居家有誰？", "answer": "有兩個小朋友，還有一隻鳥。"},
     {"question": "心美家左邊的房子現在有人住嗎？", "answer": "沒有，現在沒有人住。"}
-  ]
+  ],
+  "playGames": {
+    "modes": [
+      "mystery",
+      "physical"
+    ],
+    "presentation": {
+      "titles": {
+        "mystery": {
+          "text": "鄰居偵探",
+          "characters": [
+            {
+              "text": "鄰",
+              "zhuyin": "ㄌㄧㄣˊ"
+            },
+            {
+              "text": "居",
+              "zhuyin": "ㄐㄩ"
+            },
+            {
+              "text": "偵",
+              "zhuyin": "ㄓㄣ"
+            },
+            {
+              "text": "探",
+              "zhuyin": "ㄊㄢˋ"
+            }
+          ]
+        },
+        "physical": {
+          "text": "鄰居地圖闖關",
+          "characters": [
+            {
+              "text": "鄰",
+              "zhuyin": "ㄌㄧㄣˊ"
+            },
+            {
+              "text": "居",
+              "zhuyin": "ㄐㄩ"
+            },
+            {
+              "text": "地",
+              "zhuyin": "ㄉㄧˋ"
+            },
+            {
+              "text": "圖",
+              "zhuyin": "ㄊㄨˊ"
+            },
+            {
+              "text": "闖",
+              "zhuyin": "ㄔㄨㄤˇ"
+            },
+            {
+              "text": "關",
+              "zhuyin": "ㄍㄨㄢ"
+            }
+          ]
+        }
+      },
+      "fields": [
+        {
+          "text": "角色",
+          "characters": [
+            {
+              "text": "角",
+              "zhuyin": "ㄐㄧㄠˇ"
+            },
+            {
+              "text": "色",
+              "zhuyin": "ㄙㄜˋ"
+            }
+          ]
+        },
+        {
+          "text": "房子",
+          "characters": [
+            {
+              "text": "房",
+              "zhuyin": "ㄈㄤˊ"
+            },
+            {
+              "text": "子",
+              "zhuyin": "˙ㄗ"
+            }
+          ]
+        },
+        {
+          "text": "位置",
+          "characters": [
+            {
+              "text": "位",
+              "zhuyin": "ㄨㄟˋ"
+            },
+            {
+              "text": "置",
+              "zhuyin": "ㄓˋ"
+            }
+          ]
+        },
+        {
+          "text": "線索",
+          "characters": [
+            {
+              "text": "線",
+              "zhuyin": "ㄒㄧㄢˋ"
+            },
+            {
+              "text": "索",
+              "zhuyin": "ㄙㄨㄛˇ"
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "text": "三人合作。先說中文，老師說完成了，才可以換下一站。",
+        "characters": [
+          {
+            "text": "三",
+            "zhuyin": "ㄙㄢ"
+          },
+          {
+            "text": "人",
+            "zhuyin": "ㄖㄣˊ"
+          },
+          {
+            "text": "合",
+            "zhuyin": "ㄏㄜˊ"
+          },
+          {
+            "text": "作",
+            "zhuyin": "ㄗㄨㄛˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          },
+          {
+            "text": "先",
+            "zhuyin": "ㄒㄧㄢ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "中",
+            "zhuyin": "ㄓㄨㄥ"
+          },
+          {
+            "text": "文",
+            "zhuyin": "ㄨㄣˊ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "老",
+            "zhuyin": "ㄌㄠˇ"
+          },
+          {
+            "text": "師",
+            "zhuyin": "ㄕ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "完",
+            "zhuyin": "ㄨㄢˊ"
+          },
+          {
+            "text": "成",
+            "zhuyin": "ㄔㄥˊ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "才",
+            "zhuyin": "ㄘㄞˊ"
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "換",
+            "zhuyin": "ㄏㄨㄢˋ"
+          },
+          {
+            "text": "下",
+            "zhuyin": "ㄒㄧㄚˋ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "站",
+            "zhuyin": "ㄓㄢˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "safety": {
+        "text": "只用虛構地圖，不說真實住址。可以坐著傳卡。",
+        "characters": [
+          {
+            "text": "只",
+            "zhuyin": "ㄓˇ"
+          },
+          {
+            "text": "用",
+            "zhuyin": "ㄩㄥˋ"
+          },
+          {
+            "text": "虛",
+            "zhuyin": "ㄒㄩ"
+          },
+          {
+            "text": "構",
+            "zhuyin": "ㄍㄡˋ"
+          },
+          {
+            "text": "地",
+            "zhuyin": "ㄉㄧˋ"
+          },
+          {
+            "text": "圖",
+            "zhuyin": "ㄊㄨˊ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "真",
+            "zhuyin": "ㄓㄣ"
+          },
+          {
+            "text": "實",
+            "zhuyin": "ㄕˊ"
+          },
+          {
+            "text": "住",
+            "zhuyin": "ㄓㄨˋ"
+          },
+          {
+            "text": "址",
+            "zhuyin": "ㄓˇ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "坐",
+            "zhuyin": "ㄗㄨㄛˋ"
+          },
+          {
+            "text": "著",
+            "zhuyin": "˙ㄓㄜ"
+          },
+          {
+            "text": "傳",
+            "zhuyin": "ㄔㄨㄢˊ"
+          },
+          {
+            "text": "卡",
+            "zhuyin": "ㄎㄚˇ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "ready": {
+        "text": "資料保密，先問問題，再找線索。",
+        "characters": [
+          {
+            "text": "資",
+            "zhuyin": "ㄗ"
+          },
+          {
+            "text": "料",
+            "zhuyin": "ㄌㄧㄠˋ"
+          },
+          {
+            "text": "保",
+            "zhuyin": "ㄅㄠˇ"
+          },
+          {
+            "text": "密",
+            "zhuyin": "ㄇㄧˋ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "先",
+            "zhuyin": "ㄒㄧㄢ"
+          },
+          {
+            "text": "問",
+            "zhuyin": "ㄨㄣˋ"
+          },
+          {
+            "text": "問",
+            "zhuyin": "ㄨㄣˋ"
+          },
+          {
+            "text": "題",
+            "zhuyin": "ㄊㄧˊ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "再",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "找",
+            "zhuyin": "ㄓㄠˇ"
+          },
+          {
+            "text": "線",
+            "zhuyin": "ㄒㄧㄢˋ"
+          },
+          {
+            "text": "索",
+            "zhuyin": "ㄙㄨㄛˇ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "complete": {
+        "text": "大家完成任務了！一起得到星星！",
+        "characters": [
+          {
+            "text": "大",
+            "zhuyin": "ㄉㄚˋ"
+          },
+          {
+            "text": "家",
+            "zhuyin": "ㄐㄧㄚ"
+          },
+          {
+            "text": "完",
+            "zhuyin": "ㄨㄢˊ"
+          },
+          {
+            "text": "成",
+            "zhuyin": "ㄔㄥˊ"
+          },
+          {
+            "text": "任",
+            "zhuyin": "ㄖㄣˋ"
+          },
+          {
+            "text": "務",
+            "zhuyin": "ㄨˋ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "！",
+            "zhuyin": ""
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "起",
+            "zhuyin": "ㄑㄧˇ"
+          },
+          {
+            "text": "得",
+            "zhuyin": "ㄉㄜˊ"
+          },
+          {
+            "text": "到",
+            "zhuyin": "ㄉㄠˋ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "！",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "expiry": {
+        "text": "時間到了，可以再試一次，不扣星星。",
+        "characters": [
+          {
+            "text": "時",
+            "zhuyin": "ㄕˊ"
+          },
+          {
+            "text": "間",
+            "zhuyin": "ㄐㄧㄢ"
+          },
+          {
+            "text": "到",
+            "zhuyin": "ㄉㄠˋ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "再",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "試",
+            "zhuyin": "ㄕˋ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "次",
+            "zhuyin": "ㄘˋ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "扣",
+            "zhuyin": "ㄎㄡˋ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "levels": [
+        {
+          "text": "看提示，說一句完整的話。",
+          "characters": [
+            {
+              "text": "看",
+              "zhuyin": "ㄎㄢˋ"
+            },
+            {
+              "text": "提",
+              "zhuyin": "ㄊㄧˊ"
+            },
+            {
+              "text": "示",
+              "zhuyin": "ㄕˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "說",
+              "zhuyin": "ㄕㄨㄛ"
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "句",
+              "zhuyin": "ㄐㄩˋ"
+            },
+            {
+              "text": "完",
+              "zhuyin": "ㄨㄢˊ"
+            },
+            {
+              "text": "整",
+              "zhuyin": "ㄓㄥˇ"
+            },
+            {
+              "text": "的",
+              "zhuyin": "˙ㄉㄜ"
+            },
+            {
+              "text": "話",
+              "zhuyin": "ㄏㄨㄚˋ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        {
+          "text": "輪流說話，再加一句線索。",
+          "characters": [
+            {
+              "text": "輪",
+              "zhuyin": "ㄌㄨㄣˊ"
+            },
+            {
+              "text": "流",
+              "zhuyin": "ㄌㄧㄡˊ"
+            },
+            {
+              "text": "說",
+              "zhuyin": "ㄕㄨㄛ"
+            },
+            {
+              "text": "話",
+              "zhuyin": "ㄏㄨㄚˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "再",
+              "zhuyin": "ㄗㄞˋ"
+            },
+            {
+              "text": "加",
+              "zhuyin": "ㄐㄧㄚ"
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "句",
+              "zhuyin": "ㄐㄩˋ"
+            },
+            {
+              "text": "線",
+              "zhuyin": "ㄒㄧㄢˋ"
+            },
+            {
+              "text": "索",
+              "zhuyin": "ㄙㄨㄛˇ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        {
+          "text": "不看提示，用自己的話說出兩句線索。",
+          "characters": [
+            {
+              "text": "不",
+              "zhuyin": "ㄅㄨˋ"
+            },
+            {
+              "text": "看",
+              "zhuyin": "ㄎㄢˋ"
+            },
+            {
+              "text": "提",
+              "zhuyin": "ㄊㄧˊ"
+            },
+            {
+              "text": "示",
+              "zhuyin": "ㄕˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "用",
+              "zhuyin": "ㄩㄥˋ"
+            },
+            {
+              "text": "自",
+              "zhuyin": "ㄗˋ"
+            },
+            {
+              "text": "己",
+              "zhuyin": "ㄐㄧˇ"
+            },
+            {
+              "text": "的",
+              "zhuyin": "˙ㄉㄜ"
+            },
+            {
+              "text": "話",
+              "zhuyin": "ㄏㄨㄚˋ"
+            },
+            {
+              "text": "說",
+              "zhuyin": "ㄕㄨㄛ"
+            },
+            {
+              "text": "出",
+              "zhuyin": "ㄔㄨ"
+            },
+            {
+              "text": "兩",
+              "zhuyin": "ㄌㄧㄤˇ"
+            },
+            {
+              "text": "句",
+              "zhuyin": "ㄐㄩˋ"
+            },
+            {
+              "text": "線",
+              "zhuyin": "ㄒㄧㄢˋ"
+            },
+            {
+              "text": "索",
+              "zhuyin": "ㄙㄨㄛˇ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        }
+      ]
+    },
+    "patients": [
+      {
+        "id": "card-1",
+        "name": {
+          "text": "小安",
+          "characters": [
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "安",
+              "zhuyin": "ㄢ"
+            }
+          ]
+        },
+        "symptoms": {
+          "text": "右邊是一棟新房子。",
+          "characters": [
+            {
+              "text": "右",
+              "zhuyin": "ㄧㄡˋ"
+            },
+            {
+              "text": "邊",
+              "zhuyin": "ㄅㄧㄢ"
+            },
+            {
+              "text": "是",
+              "zhuyin": "ㄕˋ"
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "棟",
+              "zhuyin": "ㄉㄨㄥˋ"
+            },
+            {
+              "text": "新",
+              "zhuyin": "ㄒㄧㄣ"
+            },
+            {
+              "text": "房",
+              "zhuyin": "ㄈㄤˊ"
+            },
+            {
+              "text": "子",
+              "zhuyin": "˙ㄗ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "started": {
+          "text": "就在公園前面。",
+          "characters": [
+            {
+              "text": "就",
+              "zhuyin": "ㄐㄧㄡˋ"
+            },
+            {
+              "text": "在",
+              "zhuyin": "ㄗㄞˋ"
+            },
+            {
+              "text": "公",
+              "zhuyin": "ㄍㄨㄥ"
+            },
+            {
+              "text": "園",
+              "zhuyin": "ㄩㄢˊ"
+            },
+            {
+              "text": "前",
+              "zhuyin": "ㄑㄧㄢˊ"
+            },
+            {
+              "text": "面",
+              "zhuyin": "ㄇㄧㄢˋ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "clue": {
+          "text": "聽說小安搬家了，新家離學校很近。",
+          "characters": [
+            {
+              "text": "聽",
+              "zhuyin": "ㄊㄧㄥ"
+            },
+            {
+              "text": "說",
+              "zhuyin": "ㄕㄨㄛ"
+            },
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "安",
+              "zhuyin": "ㄢ"
+            },
+            {
+              "text": "搬",
+              "zhuyin": "ㄅㄢ"
+            },
+            {
+              "text": "家",
+              "zhuyin": "ㄐㄧㄚ"
+            },
+            {
+              "text": "了",
+              "zhuyin": "˙ㄌㄜ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "新",
+              "zhuyin": "ㄒㄧㄣ"
+            },
+            {
+              "text": "家",
+              "zhuyin": "ㄐㄧㄚ"
+            },
+            {
+              "text": "離",
+              "zhuyin": "ㄌㄧˊ"
+            },
+            {
+              "text": "學",
+              "zhuyin": "ㄒㄩㄝˊ"
+            },
+            {
+              "text": "校",
+              "zhuyin": "ㄒㄧㄠˋ"
+            },
+            {
+              "text": "很",
+              "zhuyin": "ㄏㄣˇ"
+            },
+            {
+              "text": "近",
+              "zhuyin": "ㄐㄧㄣˋ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "card-2",
+        "name": {
+          "text": "小樂",
+          "characters": [
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "樂",
+              "zhuyin": "ㄌㄜˋ"
+            }
+          ]
+        },
+        "symptoms": {
+          "text": "左邊是一棟舊房子。",
+          "characters": [
+            {
+              "text": "左",
+              "zhuyin": "ㄗㄨㄛˇ"
+            },
+            {
+              "text": "邊",
+              "zhuyin": "ㄅㄧㄢ"
+            },
+            {
+              "text": "是",
+              "zhuyin": "ㄕˋ"
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "棟",
+              "zhuyin": "ㄉㄨㄥˋ"
+            },
+            {
+              "text": "舊",
+              "zhuyin": "ㄐㄧㄡˋ"
+            },
+            {
+              "text": "房",
+              "zhuyin": "ㄈㄤˊ"
+            },
+            {
+              "text": "子",
+              "zhuyin": "˙ㄗ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "started": {
+          "text": "就在公園旁邊。",
+          "characters": [
+            {
+              "text": "就",
+              "zhuyin": "ㄐㄧㄡˋ"
+            },
+            {
+              "text": "在",
+              "zhuyin": "ㄗㄞˋ"
+            },
+            {
+              "text": "公",
+              "zhuyin": "ㄍㄨㄥ"
+            },
+            {
+              "text": "園",
+              "zhuyin": "ㄩㄢˊ"
+            },
+            {
+              "text": "旁",
+              "zhuyin": "ㄆㄤˊ"
+            },
+            {
+              "text": "邊",
+              "zhuyin": "ㄅㄧㄢ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "clue": {
+          "text": "聽說小樂搬到公園路，新家離學校很遠。",
+          "characters": [
+            {
+              "text": "聽",
+              "zhuyin": "ㄊㄧㄥ"
+            },
+            {
+              "text": "說",
+              "zhuyin": "ㄕㄨㄛ"
+            },
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "樂",
+              "zhuyin": "ㄌㄜˋ"
+            },
+            {
+              "text": "搬",
+              "zhuyin": "ㄅㄢ"
+            },
+            {
+              "text": "到",
+              "zhuyin": "ㄉㄠˋ"
+            },
+            {
+              "text": "公",
+              "zhuyin": "ㄍㄨㄥ"
+            },
+            {
+              "text": "園",
+              "zhuyin": "ㄩㄢˊ"
+            },
+            {
+              "text": "路",
+              "zhuyin": "ㄌㄨˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "新",
+              "zhuyin": "ㄒㄧㄣ"
+            },
+            {
+              "text": "家",
+              "zhuyin": "ㄐㄧㄚ"
+            },
+            {
+              "text": "離",
+              "zhuyin": "ㄌㄧˊ"
+            },
+            {
+              "text": "學",
+              "zhuyin": "ㄒㄩㄝˊ"
+            },
+            {
+              "text": "校",
+              "zhuyin": "ㄒㄧㄠˋ"
+            },
+            {
+              "text": "很",
+              "zhuyin": "ㄏㄣˇ"
+            },
+            {
+              "text": "遠",
+              "zhuyin": "ㄩㄢˇ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "card-3",
+        "name": {
+          "text": "小美",
+          "characters": [
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "美",
+              "zhuyin": "ㄇㄟˇ"
+            }
+          ]
+        },
+        "symptoms": {
+          "text": "前面是一棟大房子。",
+          "characters": [
+            {
+              "text": "前",
+              "zhuyin": "ㄑㄧㄢˊ"
+            },
+            {
+              "text": "面",
+              "zhuyin": "ㄇㄧㄢˋ"
+            },
+            {
+              "text": "是",
+              "zhuyin": "ㄕˋ"
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "棟",
+              "zhuyin": "ㄉㄨㄥˋ"
+            },
+            {
+              "text": "大",
+              "zhuyin": "ㄉㄚˋ"
+            },
+            {
+              "text": "房",
+              "zhuyin": "ㄈㄤˊ"
+            },
+            {
+              "text": "子",
+              "zhuyin": "˙ㄗ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "started": {
+          "text": "就在學校旁邊。",
+          "characters": [
+            {
+              "text": "就",
+              "zhuyin": "ㄐㄧㄡˋ"
+            },
+            {
+              "text": "在",
+              "zhuyin": "ㄗㄞˋ"
+            },
+            {
+              "text": "學",
+              "zhuyin": "ㄒㄩㄝˊ"
+            },
+            {
+              "text": "校",
+              "zhuyin": "ㄒㄧㄠˋ"
+            },
+            {
+              "text": "旁",
+              "zhuyin": "ㄆㄤˊ"
+            },
+            {
+              "text": "邊",
+              "zhuyin": "ㄅㄧㄢ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "clue": {
+          "text": "聽說小美搬家了，旁邊有一棟小房子。",
+          "characters": [
+            {
+              "text": "聽",
+              "zhuyin": "ㄊㄧㄥ"
+            },
+            {
+              "text": "說",
+              "zhuyin": "ㄕㄨㄛ"
+            },
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "美",
+              "zhuyin": "ㄇㄟˇ"
+            },
+            {
+              "text": "搬",
+              "zhuyin": "ㄅㄢ"
+            },
+            {
+              "text": "家",
+              "zhuyin": "ㄐㄧㄚ"
+            },
+            {
+              "text": "了",
+              "zhuyin": "˙ㄌㄜ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "旁",
+              "zhuyin": "ㄆㄤˊ"
+            },
+            {
+              "text": "邊",
+              "zhuyin": "ㄅㄧㄢ"
+            },
+            {
+              "text": "有",
+              "zhuyin": "ㄧㄡˇ"
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "棟",
+              "zhuyin": "ㄉㄨㄥˋ"
+            },
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "房",
+              "zhuyin": "ㄈㄤˊ"
+            },
+            {
+              "text": "子",
+              "zhuyin": "˙ㄗ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        }
+      }
+    ],
+    "helpers": [
+      {
+        "text": "老師",
+        "characters": [
+          {
+            "text": "老",
+            "zhuyin": "ㄌㄠˇ"
+          },
+          {
+            "text": "師",
+            "zhuyin": "ㄕ"
+          }
+        ]
+      },
+      {
+        "text": "朋友",
+        "characters": [
+          {
+            "text": "朋",
+            "zhuyin": "ㄆㄥˊ"
+          },
+          {
+            "text": "友",
+            "zhuyin": "ㄧㄡˇ"
+          }
+        ]
+      },
+      {
+        "text": "夥伴",
+        "characters": [
+          {
+            "text": "夥",
+            "zhuyin": "ㄏㄨㄛˇ"
+          },
+          {
+            "text": "伴",
+            "zhuyin": "ㄅㄢˋ"
+          }
+        ]
+      }
+    ],
+    "mystery": {
+      "seconds": 60,
+      "stages": [
+        {
+          "title": "查線索",
+          "titleText": {
+            "text": "查線索",
+            "characters": [
+              {
+                "text": "查",
+                "zhuyin": "ㄔㄚˊ"
+              },
+              {
+                "text": "線",
+                "zhuyin": "ㄒㄧㄢˋ"
+              },
+              {
+                "text": "索",
+                "zhuyin": "ㄙㄨㄛˇ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "聽說他搬家了。他搬到哪裡？",
+            "characters": [
+              {
+                "text": "聽",
+                "zhuyin": "ㄊㄧㄥ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "他",
+                "zhuyin": "ㄊㄚ"
+              },
+              {
+                "text": "搬",
+                "zhuyin": "ㄅㄢ"
+              },
+              {
+                "text": "家",
+                "zhuyin": "ㄐㄧㄚ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "他",
+                "zhuyin": "ㄊㄚ"
+              },
+              {
+                "text": "搬",
+                "zhuyin": "ㄅㄢ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "哪",
+                "zhuyin": "ㄋㄚˇ"
+              },
+              {
+                "text": "裡",
+                "zhuyin": "ㄌㄧˇ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              }
+            ]
+          }
+        },
+        {
+          "title": "找位置",
+          "titleText": {
+            "text": "找位置",
+            "characters": [
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "位",
+                "zhuyin": "ㄨㄟˋ"
+              },
+              {
+                "text": "置",
+                "zhuyin": "ㄓˋ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "他家離學校遠不遠？請用就在說位置。",
+            "characters": [
+              {
+                "text": "他",
+                "zhuyin": "ㄊㄚ"
+              },
+              {
+                "text": "家",
+                "zhuyin": "ㄐㄧㄚ"
+              },
+              {
+                "text": "離",
+                "zhuyin": "ㄌㄧˊ"
+              },
+              {
+                "text": "學",
+                "zhuyin": "ㄒㄩㄝˊ"
+              },
+              {
+                "text": "校",
+                "zhuyin": "ㄒㄧㄠˋ"
+              },
+              {
+                "text": "遠",
+                "zhuyin": "ㄩㄢˇ"
+              },
+              {
+                "text": "不",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "遠",
+                "zhuyin": "ㄩㄢˇ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              },
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "就",
+                "zhuyin": "ㄐㄧㄡˋ"
+              },
+              {
+                "text": "在",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "位",
+                "zhuyin": "ㄨㄟˋ"
+              },
+              {
+                "text": "置",
+                "zhuyin": "ㄓˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        },
+        {
+          "title": "說鄰居",
+          "titleText": {
+            "text": "說鄰居",
+            "characters": [
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "鄰",
+                "zhuyin": "ㄌㄧㄣˊ"
+              },
+              {
+                "text": "居",
+                "zhuyin": "ㄐㄩ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "鄰居的房子是新還是舊？用紙卡說大小、冷熱、胖瘦、長短。",
+            "characters": [
+              {
+                "text": "鄰",
+                "zhuyin": "ㄌㄧㄣˊ"
+              },
+              {
+                "text": "居",
+                "zhuyin": "ㄐㄩ"
+              },
+              {
+                "text": "的",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "房",
+                "zhuyin": "ㄈㄤˊ"
+              },
+              {
+                "text": "子",
+                "zhuyin": "˙ㄗ"
+              },
+              {
+                "text": "是",
+                "zhuyin": "ㄕˋ"
+              },
+              {
+                "text": "新",
+                "zhuyin": "ㄒㄧㄣ"
+              },
+              {
+                "text": "還",
+                "zhuyin": "ㄏㄞˊ"
+              },
+              {
+                "text": "是",
+                "zhuyin": "ㄕˋ"
+              },
+              {
+                "text": "舊",
+                "zhuyin": "ㄐㄧㄡˋ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              },
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "紙",
+                "zhuyin": "ㄓˇ"
+              },
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "大",
+                "zhuyin": "ㄉㄚˋ"
+              },
+              {
+                "text": "小",
+                "zhuyin": "ㄒㄧㄠˇ"
+              },
+              {
+                "text": "、",
+                "zhuyin": ""
+              },
+              {
+                "text": "冷",
+                "zhuyin": "ㄌㄥˇ"
+              },
+              {
+                "text": "熱",
+                "zhuyin": "ㄖㄜˋ"
+              },
+              {
+                "text": "、",
+                "zhuyin": ""
+              },
+              {
+                "text": "胖",
+                "zhuyin": "ㄆㄤˋ"
+              },
+              {
+                "text": "瘦",
+                "zhuyin": "ㄕㄡˋ"
+              },
+              {
+                "text": "、",
+                "zhuyin": ""
+              },
+              {
+                "text": "長",
+                "zhuyin": "ㄔㄤˊ"
+              },
+              {
+                "text": "短",
+                "zhuyin": "ㄉㄨㄢˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "physical": {
+      "seconds": 180,
+      "stations": [
+        {
+          "title": "查線索",
+          "titleText": {
+            "text": "查線索",
+            "characters": [
+              {
+                "text": "查",
+                "zhuyin": "ㄔㄚˊ"
+              },
+              {
+                "text": "線",
+                "zhuyin": "ㄒㄧㄢˋ"
+              },
+              {
+                "text": "索",
+                "zhuyin": "ㄙㄨㄛˇ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "聽說他搬家了。他搬到哪裡？",
+            "characters": [
+              {
+                "text": "聽",
+                "zhuyin": "ㄊㄧㄥ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "他",
+                "zhuyin": "ㄊㄚ"
+              },
+              {
+                "text": "搬",
+                "zhuyin": "ㄅㄢ"
+              },
+              {
+                "text": "家",
+                "zhuyin": "ㄐㄧㄚ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "他",
+                "zhuyin": "ㄊㄚ"
+              },
+              {
+                "text": "搬",
+                "zhuyin": "ㄅㄢ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "哪",
+                "zhuyin": "ㄋㄚˇ"
+              },
+              {
+                "text": "裡",
+                "zhuyin": "ㄌㄧˇ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              }
+            ]
+          }
+        },
+        {
+          "title": "找位置",
+          "titleText": {
+            "text": "找位置",
+            "characters": [
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "位",
+                "zhuyin": "ㄨㄟˋ"
+              },
+              {
+                "text": "置",
+                "zhuyin": "ㄓˋ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "他家離學校遠不遠？請用就在說位置。",
+            "characters": [
+              {
+                "text": "他",
+                "zhuyin": "ㄊㄚ"
+              },
+              {
+                "text": "家",
+                "zhuyin": "ㄐㄧㄚ"
+              },
+              {
+                "text": "離",
+                "zhuyin": "ㄌㄧˊ"
+              },
+              {
+                "text": "學",
+                "zhuyin": "ㄒㄩㄝˊ"
+              },
+              {
+                "text": "校",
+                "zhuyin": "ㄒㄧㄠˋ"
+              },
+              {
+                "text": "遠",
+                "zhuyin": "ㄩㄢˇ"
+              },
+              {
+                "text": "不",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "遠",
+                "zhuyin": "ㄩㄢˇ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              },
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "就",
+                "zhuyin": "ㄐㄧㄡˋ"
+              },
+              {
+                "text": "在",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "位",
+                "zhuyin": "ㄨㄟˋ"
+              },
+              {
+                "text": "置",
+                "zhuyin": "ㄓˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        },
+        {
+          "title": "說鄰居",
+          "titleText": {
+            "text": "說鄰居",
+            "characters": [
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "鄰",
+                "zhuyin": "ㄌㄧㄣˊ"
+              },
+              {
+                "text": "居",
+                "zhuyin": "ㄐㄩ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "鄰居的房子是新還是舊？用紙卡說大小、冷熱、胖瘦、長短。",
+            "characters": [
+              {
+                "text": "鄰",
+                "zhuyin": "ㄌㄧㄣˊ"
+              },
+              {
+                "text": "居",
+                "zhuyin": "ㄐㄩ"
+              },
+              {
+                "text": "的",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "房",
+                "zhuyin": "ㄈㄤˊ"
+              },
+              {
+                "text": "子",
+                "zhuyin": "˙ㄗ"
+              },
+              {
+                "text": "是",
+                "zhuyin": "ㄕˋ"
+              },
+              {
+                "text": "新",
+                "zhuyin": "ㄒㄧㄣ"
+              },
+              {
+                "text": "還",
+                "zhuyin": "ㄏㄞˊ"
+              },
+              {
+                "text": "是",
+                "zhuyin": "ㄕˋ"
+              },
+              {
+                "text": "舊",
+                "zhuyin": "ㄐㄧㄡˋ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              },
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "紙",
+                "zhuyin": "ㄓˇ"
+              },
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "大",
+                "zhuyin": "ㄉㄚˋ"
+              },
+              {
+                "text": "小",
+                "zhuyin": "ㄒㄧㄠˇ"
+              },
+              {
+                "text": "、",
+                "zhuyin": ""
+              },
+              {
+                "text": "冷",
+                "zhuyin": "ㄌㄥˇ"
+              },
+              {
+                "text": "熱",
+                "zhuyin": "ㄖㄜˋ"
+              },
+              {
+                "text": "、",
+                "zhuyin": ""
+              },
+              {
+                "text": "胖",
+                "zhuyin": "ㄆㄤˋ"
+              },
+              {
+                "text": "瘦",
+                "zhuyin": "ㄕㄡˋ"
+              },
+              {
+                "text": "、",
+                "zhuyin": ""
+              },
+              {
+                "text": "長",
+                "zhuyin": "ㄔㄤˊ"
+              },
+              {
+                "text": "短",
+                "zhuyin": "ㄉㄨㄢˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
 }

@@ -703,5 +703,4594 @@
       "question": "心美聽到別人大叫，覺得怎麼樣？",
       "answer": "她就更緊張。"
     }
-  ]
+  ],
+  "playGames": {
+    "modes": [
+      "mystery"
+    ],
+    "presentation": {
+      "titles": {
+        "mystery": {
+          "text": "遊樂園神秘遊客",
+          "characters": [
+            {
+              "text": "遊",
+              "zhuyin": "ㄧㄡˊ"
+            },
+            {
+              "text": "樂",
+              "zhuyin": "ㄌㄜˋ"
+            },
+            {
+              "text": "園",
+              "zhuyin": "ㄩㄢˊ"
+            },
+            {
+              "text": "神",
+              "zhuyin": "ㄕㄣˊ"
+            },
+            {
+              "text": "秘",
+              "zhuyin": "ㄇㄧˋ"
+            },
+            {
+              "text": "遊",
+              "zhuyin": "ㄧㄡˊ"
+            },
+            {
+              "text": "客",
+              "zhuyin": "ㄎㄜˋ"
+            }
+          ]
+        },
+        "physical": {
+          "text": "遊樂園路線闖關",
+          "characters": [
+            {
+              "text": "遊",
+              "zhuyin": "ㄧㄡˊ"
+            },
+            {
+              "text": "樂",
+              "zhuyin": "ㄌㄜˋ"
+            },
+            {
+              "text": "園",
+              "zhuyin": "ㄩㄢˊ"
+            },
+            {
+              "text": "路",
+              "zhuyin": "ㄌㄨˋ"
+            },
+            {
+              "text": "線",
+              "zhuyin": "ㄒㄧㄢˋ"
+            },
+            {
+              "text": "闖",
+              "zhuyin": "ㄔㄨㄤˇ"
+            },
+            {
+              "text": "關",
+              "zhuyin": "ㄍㄨㄢ"
+            }
+          ]
+        }
+      },
+      "fields": [
+        {
+          "text": "角色",
+          "characters": [
+            {
+              "text": "角",
+              "zhuyin": "ㄐㄧㄠˇ"
+            },
+            {
+              "text": "色",
+              "zhuyin": "ㄙㄜˋ"
+            }
+          ]
+        },
+        {
+          "text": "遊戲",
+          "characters": [
+            {
+              "text": "遊",
+              "zhuyin": "ㄧㄡˊ"
+            },
+            {
+              "text": "戲",
+              "zhuyin": "ㄒㄧˋ"
+            }
+          ]
+        },
+        {
+          "text": "時間",
+          "characters": [
+            {
+              "text": "時",
+              "zhuyin": "ㄕˊ"
+            },
+            {
+              "text": "間",
+              "zhuyin": "ㄐㄧㄢ"
+            }
+          ]
+        },
+        {
+          "text": "線索",
+          "characters": [
+            {
+              "text": "線",
+              "zhuyin": "ㄒㄧㄢˋ"
+            },
+            {
+              "text": "索",
+              "zhuyin": "ㄙㄨㄛˇ"
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "text": "三人合作。先說中文，老師說完成了，才可以換下一站。",
+        "characters": [
+          {
+            "text": "三",
+            "zhuyin": "ㄙㄢ"
+          },
+          {
+            "text": "人",
+            "zhuyin": "ㄖㄣˊ"
+          },
+          {
+            "text": "合",
+            "zhuyin": "ㄏㄜˊ"
+          },
+          {
+            "text": "作",
+            "zhuyin": "ㄗㄨㄛˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          },
+          {
+            "text": "先",
+            "zhuyin": "ㄒㄧㄢ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "中",
+            "zhuyin": "ㄓㄨㄥ"
+          },
+          {
+            "text": "文",
+            "zhuyin": "ㄨㄣˊ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "老",
+            "zhuyin": "ㄌㄠˇ"
+          },
+          {
+            "text": "師",
+            "zhuyin": "ㄕ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "完",
+            "zhuyin": "ㄨㄢˊ"
+          },
+          {
+            "text": "成",
+            "zhuyin": "ㄔㄥˊ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "才",
+            "zhuyin": "ㄘㄞˊ"
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "換",
+            "zhuyin": "ㄏㄨㄢˋ"
+          },
+          {
+            "text": "下",
+            "zhuyin": "ㄒㄧㄚˋ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "站",
+            "zhuyin": "ㄓㄢˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "safety": {
+        "text": "用圖卡，不跑不撞，不強迫動作。不敢坐也可以。",
+        "characters": [
+          {
+            "text": "用",
+            "zhuyin": "ㄩㄥˋ"
+          },
+          {
+            "text": "圖",
+            "zhuyin": "ㄊㄨˊ"
+          },
+          {
+            "text": "卡",
+            "zhuyin": "ㄎㄚˇ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "跑",
+            "zhuyin": "ㄆㄠˇ"
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "撞",
+            "zhuyin": "ㄓㄨㄤˋ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "強",
+            "zhuyin": "ㄑㄧㄤˇ"
+          },
+          {
+            "text": "迫",
+            "zhuyin": "ㄆㄛˋ"
+          },
+          {
+            "text": "動",
+            "zhuyin": "ㄉㄨㄥˋ"
+          },
+          {
+            "text": "作",
+            "zhuyin": "ㄗㄨㄛˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "敢",
+            "zhuyin": "ㄍㄢˇ"
+          },
+          {
+            "text": "坐",
+            "zhuyin": "ㄗㄨㄛˋ"
+          },
+          {
+            "text": "也",
+            "zhuyin": "ㄧㄝˇ"
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "ready": {
+        "text": "資料保密，先問問題，再找線索。",
+        "characters": [
+          {
+            "text": "資",
+            "zhuyin": "ㄗ"
+          },
+          {
+            "text": "料",
+            "zhuyin": "ㄌㄧㄠˋ"
+          },
+          {
+            "text": "保",
+            "zhuyin": "ㄅㄠˇ"
+          },
+          {
+            "text": "密",
+            "zhuyin": "ㄇㄧˋ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "先",
+            "zhuyin": "ㄒㄧㄢ"
+          },
+          {
+            "text": "問",
+            "zhuyin": "ㄨㄣˋ"
+          },
+          {
+            "text": "問",
+            "zhuyin": "ㄨㄣˋ"
+          },
+          {
+            "text": "題",
+            "zhuyin": "ㄊㄧˊ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "再",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "找",
+            "zhuyin": "ㄓㄠˇ"
+          },
+          {
+            "text": "線",
+            "zhuyin": "ㄒㄧㄢˋ"
+          },
+          {
+            "text": "索",
+            "zhuyin": "ㄙㄨㄛˇ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "complete": {
+        "text": "大家完成任務了！一起得到星星！",
+        "characters": [
+          {
+            "text": "大",
+            "zhuyin": "ㄉㄚˋ"
+          },
+          {
+            "text": "家",
+            "zhuyin": "ㄐㄧㄚ"
+          },
+          {
+            "text": "完",
+            "zhuyin": "ㄨㄢˊ"
+          },
+          {
+            "text": "成",
+            "zhuyin": "ㄔㄥˊ"
+          },
+          {
+            "text": "任",
+            "zhuyin": "ㄖㄣˋ"
+          },
+          {
+            "text": "務",
+            "zhuyin": "ㄨˋ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "！",
+            "zhuyin": ""
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "起",
+            "zhuyin": "ㄑㄧˇ"
+          },
+          {
+            "text": "得",
+            "zhuyin": "ㄉㄜˊ"
+          },
+          {
+            "text": "到",
+            "zhuyin": "ㄉㄠˋ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "！",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "expiry": {
+        "text": "時間到了，可以再試一次，不扣星星。",
+        "characters": [
+          {
+            "text": "時",
+            "zhuyin": "ㄕˊ"
+          },
+          {
+            "text": "間",
+            "zhuyin": "ㄐㄧㄢ"
+          },
+          {
+            "text": "到",
+            "zhuyin": "ㄉㄠˋ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "再",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "試",
+            "zhuyin": "ㄕˋ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "次",
+            "zhuyin": "ㄘˋ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "扣",
+            "zhuyin": "ㄎㄡˋ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "levels": [
+        {
+          "text": "看提示，說一句完整的話。",
+          "characters": [
+            {
+              "text": "看",
+              "zhuyin": "ㄎㄢˋ"
+            },
+            {
+              "text": "提",
+              "zhuyin": "ㄊㄧˊ"
+            },
+            {
+              "text": "示",
+              "zhuyin": "ㄕˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "說",
+              "zhuyin": "ㄕㄨㄛ"
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "句",
+              "zhuyin": "ㄐㄩˋ"
+            },
+            {
+              "text": "完",
+              "zhuyin": "ㄨㄢˊ"
+            },
+            {
+              "text": "整",
+              "zhuyin": "ㄓㄥˇ"
+            },
+            {
+              "text": "的",
+              "zhuyin": "˙ㄉㄜ"
+            },
+            {
+              "text": "話",
+              "zhuyin": "ㄏㄨㄚˋ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        {
+          "text": "輪流說話，再加一句線索。",
+          "characters": [
+            {
+              "text": "輪",
+              "zhuyin": "ㄌㄨㄣˊ"
+            },
+            {
+              "text": "流",
+              "zhuyin": "ㄌㄧㄡˊ"
+            },
+            {
+              "text": "說",
+              "zhuyin": "ㄕㄨㄛ"
+            },
+            {
+              "text": "話",
+              "zhuyin": "ㄏㄨㄚˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "再",
+              "zhuyin": "ㄗㄞˋ"
+            },
+            {
+              "text": "加",
+              "zhuyin": "ㄐㄧㄚ"
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "句",
+              "zhuyin": "ㄐㄩˋ"
+            },
+            {
+              "text": "線",
+              "zhuyin": "ㄒㄧㄢˋ"
+            },
+            {
+              "text": "索",
+              "zhuyin": "ㄙㄨㄛˇ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        {
+          "text": "不看提示，用自己的話說出兩句線索。",
+          "characters": [
+            {
+              "text": "不",
+              "zhuyin": "ㄅㄨˋ"
+            },
+            {
+              "text": "看",
+              "zhuyin": "ㄎㄢˋ"
+            },
+            {
+              "text": "提",
+              "zhuyin": "ㄊㄧˊ"
+            },
+            {
+              "text": "示",
+              "zhuyin": "ㄕˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "用",
+              "zhuyin": "ㄩㄥˋ"
+            },
+            {
+              "text": "自",
+              "zhuyin": "ㄗˋ"
+            },
+            {
+              "text": "己",
+              "zhuyin": "ㄐㄧˇ"
+            },
+            {
+              "text": "的",
+              "zhuyin": "˙ㄉㄜ"
+            },
+            {
+              "text": "話",
+              "zhuyin": "ㄏㄨㄚˋ"
+            },
+            {
+              "text": "說",
+              "zhuyin": "ㄕㄨㄛ"
+            },
+            {
+              "text": "出",
+              "zhuyin": "ㄔㄨ"
+            },
+            {
+              "text": "兩",
+              "zhuyin": "ㄌㄧㄤˇ"
+            },
+            {
+              "text": "句",
+              "zhuyin": "ㄐㄩˋ"
+            },
+            {
+              "text": "線",
+              "zhuyin": "ㄒㄧㄢˋ"
+            },
+            {
+              "text": "索",
+              "zhuyin": "ㄙㄨㄛˇ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        }
+      ]
+    },
+    "patients": [
+      {
+        "id": "card-1",
+        "name": {
+          "text": "小安",
+          "characters": [
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "安",
+              "zhuyin": "ㄢ"
+            }
+          ]
+        },
+        "symptoms": {
+          "text": "我又玩了一次旋轉木馬。",
+          "characters": [
+            {
+              "text": "我",
+              "zhuyin": "ㄨㄛˇ"
+            },
+            {
+              "text": "又",
+              "zhuyin": "ㄧㄡˋ"
+            },
+            {
+              "text": "玩",
+              "zhuyin": "ㄨㄢˊ"
+            },
+            {
+              "text": "了",
+              "zhuyin": "˙ㄌㄜ"
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "次",
+              "zhuyin": "ㄘˋ"
+            },
+            {
+              "text": "旋",
+              "zhuyin": "ㄒㄩㄢˊ"
+            },
+            {
+              "text": "轉",
+              "zhuyin": "ㄓㄨㄢˇ"
+            },
+            {
+              "text": "木",
+              "zhuyin": "ㄇㄨˋ"
+            },
+            {
+              "text": "馬",
+              "zhuyin": "ㄇㄚˇ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "started": {
+          "text": "上星期。",
+          "characters": [
+            {
+              "text": "上",
+              "zhuyin": "ㄕㄤˋ"
+            },
+            {
+              "text": "星",
+              "zhuyin": "ㄒㄧㄥ"
+            },
+            {
+              "text": "期",
+              "zhuyin": "ㄑㄧˊ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "clue": {
+          "text": "一會兒上，一會兒下，很好玩。",
+          "characters": [
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "會",
+              "zhuyin": "ㄏㄨㄟˇ"
+            },
+            {
+              "text": "兒",
+              "zhuyin": "ㄦ"
+            },
+            {
+              "text": "上",
+              "zhuyin": "ㄕㄤˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "會",
+              "zhuyin": "ㄏㄨㄟˇ"
+            },
+            {
+              "text": "兒",
+              "zhuyin": "ㄦ"
+            },
+            {
+              "text": "下",
+              "zhuyin": "ㄒㄧㄚˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "很",
+              "zhuyin": "ㄏㄣˇ"
+            },
+            {
+              "text": "好",
+              "zhuyin": "ㄏㄠˇ"
+            },
+            {
+              "text": "玩",
+              "zhuyin": "ㄨㄢˊ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "card-2",
+        "name": {
+          "text": "小樂",
+          "characters": [
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "樂",
+              "zhuyin": "ㄌㄜˋ"
+            }
+          ]
+        },
+        "symptoms": {
+          "text": "我又玩了一次碰碰車。",
+          "characters": [
+            {
+              "text": "我",
+              "zhuyin": "ㄨㄛˇ"
+            },
+            {
+              "text": "又",
+              "zhuyin": "ㄧㄡˋ"
+            },
+            {
+              "text": "玩",
+              "zhuyin": "ㄨㄢˊ"
+            },
+            {
+              "text": "了",
+              "zhuyin": "˙ㄌㄜ"
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "次",
+              "zhuyin": "ㄘˋ"
+            },
+            {
+              "text": "碰",
+              "zhuyin": "ㄆㄥˋ"
+            },
+            {
+              "text": "碰",
+              "zhuyin": "ㄆㄥˋ"
+            },
+            {
+              "text": "車",
+              "zhuyin": "ㄔㄜ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "started": {
+          "text": "昨天。",
+          "characters": [
+            {
+              "text": "昨",
+              "zhuyin": "ㄗㄨㄛˊ"
+            },
+            {
+              "text": "天",
+              "zhuyin": "ㄊㄧㄢ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "clue": {
+          "text": "撞來撞去很有趣，我覺得更好玩。",
+          "characters": [
+            {
+              "text": "撞",
+              "zhuyin": "ㄓㄨㄤˋ"
+            },
+            {
+              "text": "來",
+              "zhuyin": "ㄌㄞˊ"
+            },
+            {
+              "text": "撞",
+              "zhuyin": "ㄓㄨㄤˋ"
+            },
+            {
+              "text": "去",
+              "zhuyin": "ㄑㄩˋ"
+            },
+            {
+              "text": "很",
+              "zhuyin": "ㄏㄣˇ"
+            },
+            {
+              "text": "有",
+              "zhuyin": "ㄧㄡˇ"
+            },
+            {
+              "text": "趣",
+              "zhuyin": "ㄑㄩˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "我",
+              "zhuyin": "ㄨㄛˇ"
+            },
+            {
+              "text": "覺",
+              "zhuyin": "ㄐㄩㄝˊ"
+            },
+            {
+              "text": "得",
+              "zhuyin": "˙ㄉㄜ"
+            },
+            {
+              "text": "更",
+              "zhuyin": "ㄍㄥˋ"
+            },
+            {
+              "text": "好",
+              "zhuyin": "ㄏㄠˇ"
+            },
+            {
+              "text": "玩",
+              "zhuyin": "ㄨㄢˊ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "card-3",
+        "name": {
+          "text": "小美",
+          "characters": [
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "美",
+              "zhuyin": "ㄇㄟˇ"
+            }
+          ]
+        },
+        "symptoms": {
+          "text": "我又坐了一次摩天輪。",
+          "characters": [
+            {
+              "text": "我",
+              "zhuyin": "ㄨㄛˇ"
+            },
+            {
+              "text": "又",
+              "zhuyin": "ㄧㄡˋ"
+            },
+            {
+              "text": "坐",
+              "zhuyin": "ㄗㄨㄛˋ"
+            },
+            {
+              "text": "了",
+              "zhuyin": "˙ㄌㄜ"
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "次",
+              "zhuyin": "ㄘˋ"
+            },
+            {
+              "text": "摩",
+              "zhuyin": "ㄇㄛˊ"
+            },
+            {
+              "text": "天",
+              "zhuyin": "ㄊㄧㄢ"
+            },
+            {
+              "text": "輪",
+              "zhuyin": "ㄌㄨㄣˊ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "started": {
+          "text": "今天。",
+          "characters": [
+            {
+              "text": "今",
+              "zhuyin": "ㄐㄧㄣ"
+            },
+            {
+              "text": "天",
+              "zhuyin": "ㄊㄧㄢ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "clue": {
+          "text": "一會兒上，一會兒下，我更緊張了。",
+          "characters": [
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "會",
+              "zhuyin": "ㄏㄨㄟˇ"
+            },
+            {
+              "text": "兒",
+              "zhuyin": "ㄦ"
+            },
+            {
+              "text": "上",
+              "zhuyin": "ㄕㄤˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "會",
+              "zhuyin": "ㄏㄨㄟˇ"
+            },
+            {
+              "text": "兒",
+              "zhuyin": "ㄦ"
+            },
+            {
+              "text": "下",
+              "zhuyin": "ㄒㄧㄚˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "我",
+              "zhuyin": "ㄨㄛˇ"
+            },
+            {
+              "text": "更",
+              "zhuyin": "ㄍㄥˋ"
+            },
+            {
+              "text": "緊",
+              "zhuyin": "ㄐㄧㄣˇ"
+            },
+            {
+              "text": "張",
+              "zhuyin": "ㄓㄤ"
+            },
+            {
+              "text": "了",
+              "zhuyin": "˙ㄌㄜ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        }
+      }
+    ],
+    "helpers": [
+      {
+        "text": "老師",
+        "characters": [
+          {
+            "text": "老",
+            "zhuyin": "ㄌㄠˇ"
+          },
+          {
+            "text": "師",
+            "zhuyin": "ㄕ"
+          }
+        ]
+      },
+      {
+        "text": "朋友",
+        "characters": [
+          {
+            "text": "朋",
+            "zhuyin": "ㄆㄥˊ"
+          },
+          {
+            "text": "友",
+            "zhuyin": "ㄧㄡˇ"
+          }
+        ]
+      },
+      {
+        "text": "夥伴",
+        "characters": [
+          {
+            "text": "夥",
+            "zhuyin": "ㄏㄨㄛˇ"
+          },
+          {
+            "text": "伴",
+            "zhuyin": "ㄅㄢˋ"
+          }
+        ]
+      }
+    ],
+    "mystery": {
+      "seconds": 60,
+      "stages": [
+        {
+          "title": "問遊戲",
+          "titleText": {
+            "text": "問遊戲",
+            "characters": [
+              {
+                "text": "問",
+                "zhuyin": "ㄨㄣˋ"
+              },
+              {
+                "text": "遊",
+                "zhuyin": "ㄧㄡˊ"
+              },
+              {
+                "text": "戲",
+                "zhuyin": "ㄒㄧˋ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "你又玩了一次什麼？",
+            "characters": [
+              {
+                "text": "你",
+                "zhuyin": "ㄋㄧˇ"
+              },
+              {
+                "text": "又",
+                "zhuyin": "ㄧㄡˋ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "次",
+                "zhuyin": "ㄘˋ"
+              },
+              {
+                "text": "什",
+                "zhuyin": "ㄕㄣˊ"
+              },
+              {
+                "text": "麼",
+                "zhuyin": "˙ㄇㄜ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              }
+            ]
+          }
+        },
+        {
+          "title": "說線索",
+          "titleText": {
+            "text": "說線索",
+            "characters": [
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "線",
+                "zhuyin": "ㄒㄧㄢˋ"
+              },
+              {
+                "text": "索",
+                "zhuyin": "ㄙㄨㄛˇ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "一會兒上，一會兒下。撞來撞去很好玩。",
+            "characters": [
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "來",
+                "zhuyin": "ㄌㄞˊ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "去",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        },
+        {
+          "title": "猜遊客",
+          "titleText": {
+            "text": "猜遊客",
+            "characters": [
+              {
+                "text": "猜",
+                "zhuyin": "ㄘㄞ"
+              },
+              {
+                "text": "遊",
+                "zhuyin": "ㄧㄡˊ"
+              },
+              {
+                "text": "客",
+                "zhuyin": "ㄎㄜˋ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "他覺得什麼更好玩？",
+            "characters": [
+              {
+                "text": "他",
+                "zhuyin": "ㄊㄚ"
+              },
+              {
+                "text": "覺",
+                "zhuyin": "ㄐㄩㄝˊ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "什",
+                "zhuyin": "ㄕㄣˊ"
+              },
+              {
+                "text": "麼",
+                "zhuyin": "˙ㄇㄜ"
+              },
+              {
+                "text": "更",
+                "zhuyin": "ㄍㄥˋ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "physical": {
+      "seconds": 180,
+      "stations": [
+        {
+          "title": "問遊戲",
+          "titleText": {
+            "text": "問遊戲",
+            "characters": [
+              {
+                "text": "問",
+                "zhuyin": "ㄨㄣˋ"
+              },
+              {
+                "text": "遊",
+                "zhuyin": "ㄧㄡˊ"
+              },
+              {
+                "text": "戲",
+                "zhuyin": "ㄒㄧˋ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "你又玩了一次什麼？",
+            "characters": [
+              {
+                "text": "你",
+                "zhuyin": "ㄋㄧˇ"
+              },
+              {
+                "text": "又",
+                "zhuyin": "ㄧㄡˋ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "次",
+                "zhuyin": "ㄘˋ"
+              },
+              {
+                "text": "什",
+                "zhuyin": "ㄕㄣˊ"
+              },
+              {
+                "text": "麼",
+                "zhuyin": "˙ㄇㄜ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              }
+            ]
+          }
+        },
+        {
+          "title": "說線索",
+          "titleText": {
+            "text": "說線索",
+            "characters": [
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "線",
+                "zhuyin": "ㄒㄧㄢˋ"
+              },
+              {
+                "text": "索",
+                "zhuyin": "ㄙㄨㄛˇ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "一會兒上，一會兒下。撞來撞去很好玩。",
+            "characters": [
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "來",
+                "zhuyin": "ㄌㄞˊ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "去",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        },
+        {
+          "title": "猜遊客",
+          "titleText": {
+            "text": "猜遊客",
+            "characters": [
+              {
+                "text": "猜",
+                "zhuyin": "ㄘㄞ"
+              },
+              {
+                "text": "遊",
+                "zhuyin": "ㄧㄡˊ"
+              },
+              {
+                "text": "客",
+                "zhuyin": "ㄎㄜˋ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "他覺得什麼更好玩？",
+            "characters": [
+              {
+                "text": "他",
+                "zhuyin": "ㄊㄚ"
+              },
+              {
+                "text": "覺",
+                "zhuyin": "ㄐㄩㄝˊ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "什",
+                "zhuyin": "ㄕㄣˊ"
+              },
+              {
+                "text": "麼",
+                "zhuyin": "˙ㄇㄜ"
+              },
+              {
+                "text": "更",
+                "zhuyin": "ㄍㄥˋ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "boardGame": {
+    "rounds": 3,
+    "spaces": [
+      "task-1",
+      "task-2",
+      "task-3",
+      "task-4",
+      "task-1",
+      "task-2",
+      "task-3",
+      "task-4"
+    ],
+    "tasks": [
+      {
+        "id": "task-1",
+        "icon": "🎲",
+        "title": {
+          "text": "遊戲格",
+          "characters": [
+            {
+              "text": "遊",
+              "zhuyin": "ㄧㄡˊ"
+            },
+            {
+              "text": "戲",
+              "zhuyin": "ㄒㄧˋ"
+            },
+            {
+              "text": "格",
+              "zhuyin": "ㄍㄜˊ"
+            }
+          ]
+        },
+        "stars": 1,
+        "prompts": [
+          {
+            "text": "請說：我又玩了一次旋轉木馬。",
+            "characters": [
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "：",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "又",
+                "zhuyin": "ㄧㄡˋ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "次",
+                "zhuyin": "ㄘˋ"
+              },
+              {
+                "text": "旋",
+                "zhuyin": "ㄒㄩㄢˊ"
+              },
+              {
+                "text": "轉",
+                "zhuyin": "ㄓㄨㄢˇ"
+              },
+              {
+                "text": "木",
+                "zhuyin": "ㄇㄨˋ"
+              },
+              {
+                "text": "馬",
+                "zhuyin": "ㄇㄚˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "請說：我又玩了一次旋轉木馬。再加一句線索。",
+            "characters": [
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "：",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "又",
+                "zhuyin": "ㄧㄡˋ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "次",
+                "zhuyin": "ㄘˋ"
+              },
+              {
+                "text": "旋",
+                "zhuyin": "ㄒㄩㄢˊ"
+              },
+              {
+                "text": "轉",
+                "zhuyin": "ㄓㄨㄢˇ"
+              },
+              {
+                "text": "木",
+                "zhuyin": "ㄇㄨˋ"
+              },
+              {
+                "text": "馬",
+                "zhuyin": "ㄇㄚˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "加",
+                "zhuyin": "ㄐㄧㄚ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "線",
+                "zhuyin": "ㄒㄧㄢˋ"
+              },
+              {
+                "text": "索",
+                "zhuyin": "ㄙㄨㄛˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "請說：我又玩了一次旋轉木馬。再用自己的話說兩句。",
+            "characters": [
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "：",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "又",
+                "zhuyin": "ㄧㄡˋ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "次",
+                "zhuyin": "ㄘˋ"
+              },
+              {
+                "text": "旋",
+                "zhuyin": "ㄒㄩㄢˊ"
+              },
+              {
+                "text": "轉",
+                "zhuyin": "ㄓㄨㄢˇ"
+              },
+              {
+                "text": "木",
+                "zhuyin": "ㄇㄨˋ"
+              },
+              {
+                "text": "馬",
+                "zhuyin": "ㄇㄚˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "自",
+                "zhuyin": "ㄗˋ"
+              },
+              {
+                "text": "己",
+                "zhuyin": "ㄐㄧˇ"
+              },
+              {
+                "text": "的",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "話",
+                "zhuyin": "ㄏㄨㄚˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "兩",
+                "zhuyin": "ㄌㄧㄤˇ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "text": "我又玩了一次旋轉木馬。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "又",
+                "zhuyin": "ㄧㄡˋ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "次",
+                "zhuyin": "ㄘˋ"
+              },
+              {
+                "text": "旋",
+                "zhuyin": "ㄒㄩㄢˊ"
+              },
+              {
+                "text": "轉",
+                "zhuyin": "ㄓㄨㄢˇ"
+              },
+              {
+                "text": "木",
+                "zhuyin": "ㄇㄨˋ"
+              },
+              {
+                "text": "馬",
+                "zhuyin": "ㄇㄚˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "我又玩了一次旋轉木馬。一會兒上，一會兒下，很好玩。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "又",
+                "zhuyin": "ㄧㄡˋ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "次",
+                "zhuyin": "ㄘˋ"
+              },
+              {
+                "text": "旋",
+                "zhuyin": "ㄒㄩㄢˊ"
+              },
+              {
+                "text": "轉",
+                "zhuyin": "ㄓㄨㄢˇ"
+              },
+              {
+                "text": "木",
+                "zhuyin": "ㄇㄨˋ"
+              },
+              {
+                "text": "馬",
+                "zhuyin": "ㄇㄚˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "我又玩了一次旋轉木馬。我又玩了一次旋轉木馬。一會兒上，一會兒下，很好玩。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "又",
+                "zhuyin": "ㄧㄡˋ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "次",
+                "zhuyin": "ㄘˋ"
+              },
+              {
+                "text": "旋",
+                "zhuyin": "ㄒㄩㄢˊ"
+              },
+              {
+                "text": "轉",
+                "zhuyin": "ㄓㄨㄢˇ"
+              },
+              {
+                "text": "木",
+                "zhuyin": "ㄇㄨˋ"
+              },
+              {
+                "text": "馬",
+                "zhuyin": "ㄇㄚˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "又",
+                "zhuyin": "ㄧㄡˋ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "次",
+                "zhuyin": "ㄘˋ"
+              },
+              {
+                "text": "旋",
+                "zhuyin": "ㄒㄩㄢˊ"
+              },
+              {
+                "text": "轉",
+                "zhuyin": "ㄓㄨㄢˇ"
+              },
+              {
+                "text": "木",
+                "zhuyin": "ㄇㄨˋ"
+              },
+              {
+                "text": "馬",
+                "zhuyin": "ㄇㄚˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "task-2",
+        "icon": "⭐",
+        "title": {
+          "text": "時間格",
+          "characters": [
+            {
+              "text": "時",
+              "zhuyin": "ㄕˊ"
+            },
+            {
+              "text": "間",
+              "zhuyin": "ㄐㄧㄢ"
+            },
+            {
+              "text": "格",
+              "zhuyin": "ㄍㄜˊ"
+            }
+          ]
+        },
+        "stars": 1,
+        "prompts": [
+          {
+            "text": "請說：一會兒上，一會兒下。",
+            "characters": [
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "：",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "請說：一會兒上，一會兒下。再加一句線索。",
+            "characters": [
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "：",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "加",
+                "zhuyin": "ㄐㄧㄚ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "線",
+                "zhuyin": "ㄒㄧㄢˋ"
+              },
+              {
+                "text": "索",
+                "zhuyin": "ㄙㄨㄛˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "請說：一會兒上，一會兒下。再用自己的話說兩句。",
+            "characters": [
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "：",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "自",
+                "zhuyin": "ㄗˋ"
+              },
+              {
+                "text": "己",
+                "zhuyin": "ㄐㄧˇ"
+              },
+              {
+                "text": "的",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "話",
+                "zhuyin": "ㄏㄨㄚˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "兩",
+                "zhuyin": "ㄌㄧㄤˇ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "text": "一會兒上，一會兒下。",
+            "characters": [
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "一會兒上，一會兒下。撞來撞去很有趣，我覺得更好玩。",
+            "characters": [
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "來",
+                "zhuyin": "ㄌㄞˊ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "去",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "有",
+                "zhuyin": "ㄧㄡˇ"
+              },
+              {
+                "text": "趣",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "覺",
+                "zhuyin": "ㄐㄩㄝˊ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "更",
+                "zhuyin": "ㄍㄥˋ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "一會兒上，一會兒下。我又玩了一次碰碰車。撞來撞去很有趣，我覺得更好玩。",
+            "characters": [
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "又",
+                "zhuyin": "ㄧㄡˋ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "次",
+                "zhuyin": "ㄘˋ"
+              },
+              {
+                "text": "碰",
+                "zhuyin": "ㄆㄥˋ"
+              },
+              {
+                "text": "碰",
+                "zhuyin": "ㄆㄥˋ"
+              },
+              {
+                "text": "車",
+                "zhuyin": "ㄔㄜ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "來",
+                "zhuyin": "ㄌㄞˊ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "去",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "有",
+                "zhuyin": "ㄧㄡˇ"
+              },
+              {
+                "text": "趣",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "覺",
+                "zhuyin": "ㄐㄩㄝˊ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "更",
+                "zhuyin": "ㄍㄥˋ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "task-3",
+        "icon": "🔍",
+        "title": {
+          "text": "路線格",
+          "characters": [
+            {
+              "text": "路",
+              "zhuyin": "ㄌㄨˋ"
+            },
+            {
+              "text": "線",
+              "zhuyin": "ㄒㄧㄢˋ"
+            },
+            {
+              "text": "格",
+              "zhuyin": "ㄍㄜˊ"
+            }
+          ]
+        },
+        "stars": 1,
+        "prompts": [
+          {
+            "text": "請說：碰碰車撞來撞去很有趣。",
+            "characters": [
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "：",
+                "zhuyin": ""
+              },
+              {
+                "text": "碰",
+                "zhuyin": "ㄆㄥˋ"
+              },
+              {
+                "text": "碰",
+                "zhuyin": "ㄆㄥˋ"
+              },
+              {
+                "text": "車",
+                "zhuyin": "ㄔㄜ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "來",
+                "zhuyin": "ㄌㄞˊ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "去",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "有",
+                "zhuyin": "ㄧㄡˇ"
+              },
+              {
+                "text": "趣",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "請說：碰碰車撞來撞去很有趣。再加一句線索。",
+            "characters": [
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "：",
+                "zhuyin": ""
+              },
+              {
+                "text": "碰",
+                "zhuyin": "ㄆㄥˋ"
+              },
+              {
+                "text": "碰",
+                "zhuyin": "ㄆㄥˋ"
+              },
+              {
+                "text": "車",
+                "zhuyin": "ㄔㄜ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "來",
+                "zhuyin": "ㄌㄞˊ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "去",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "有",
+                "zhuyin": "ㄧㄡˇ"
+              },
+              {
+                "text": "趣",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "加",
+                "zhuyin": "ㄐㄧㄚ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "線",
+                "zhuyin": "ㄒㄧㄢˋ"
+              },
+              {
+                "text": "索",
+                "zhuyin": "ㄙㄨㄛˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "請說：碰碰車撞來撞去很有趣。再用自己的話說兩句。",
+            "characters": [
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "：",
+                "zhuyin": ""
+              },
+              {
+                "text": "碰",
+                "zhuyin": "ㄆㄥˋ"
+              },
+              {
+                "text": "碰",
+                "zhuyin": "ㄆㄥˋ"
+              },
+              {
+                "text": "車",
+                "zhuyin": "ㄔㄜ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "來",
+                "zhuyin": "ㄌㄞˊ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "去",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "有",
+                "zhuyin": "ㄧㄡˇ"
+              },
+              {
+                "text": "趣",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "自",
+                "zhuyin": "ㄗˋ"
+              },
+              {
+                "text": "己",
+                "zhuyin": "ㄐㄧˇ"
+              },
+              {
+                "text": "的",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "話",
+                "zhuyin": "ㄏㄨㄚˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "兩",
+                "zhuyin": "ㄌㄧㄤˇ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "text": "碰碰車撞來撞去很有趣。",
+            "characters": [
+              {
+                "text": "碰",
+                "zhuyin": "ㄆㄥˋ"
+              },
+              {
+                "text": "碰",
+                "zhuyin": "ㄆㄥˋ"
+              },
+              {
+                "text": "車",
+                "zhuyin": "ㄔㄜ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "來",
+                "zhuyin": "ㄌㄞˊ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "去",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "有",
+                "zhuyin": "ㄧㄡˇ"
+              },
+              {
+                "text": "趣",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "碰碰車撞來撞去很有趣。一會兒上，一會兒下，我更緊張了。",
+            "characters": [
+              {
+                "text": "碰",
+                "zhuyin": "ㄆㄥˋ"
+              },
+              {
+                "text": "碰",
+                "zhuyin": "ㄆㄥˋ"
+              },
+              {
+                "text": "車",
+                "zhuyin": "ㄔㄜ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "來",
+                "zhuyin": "ㄌㄞˊ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "去",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "有",
+                "zhuyin": "ㄧㄡˇ"
+              },
+              {
+                "text": "趣",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "更",
+                "zhuyin": "ㄍㄥˋ"
+              },
+              {
+                "text": "緊",
+                "zhuyin": "ㄐㄧㄣˇ"
+              },
+              {
+                "text": "張",
+                "zhuyin": "ㄓㄤ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "碰碰車撞來撞去很有趣。我又坐了一次摩天輪。一會兒上，一會兒下，我更緊張了。",
+            "characters": [
+              {
+                "text": "碰",
+                "zhuyin": "ㄆㄥˋ"
+              },
+              {
+                "text": "碰",
+                "zhuyin": "ㄆㄥˋ"
+              },
+              {
+                "text": "車",
+                "zhuyin": "ㄔㄜ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "來",
+                "zhuyin": "ㄌㄞˊ"
+              },
+              {
+                "text": "撞",
+                "zhuyin": "ㄓㄨㄤˋ"
+              },
+              {
+                "text": "去",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "有",
+                "zhuyin": "ㄧㄡˇ"
+              },
+              {
+                "text": "趣",
+                "zhuyin": "ㄑㄩˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "又",
+                "zhuyin": "ㄧㄡˋ"
+              },
+              {
+                "text": "坐",
+                "zhuyin": "ㄗㄨㄛˋ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "次",
+                "zhuyin": "ㄘˋ"
+              },
+              {
+                "text": "摩",
+                "zhuyin": "ㄇㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "輪",
+                "zhuyin": "ㄌㄨㄣˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "更",
+                "zhuyin": "ㄍㄥˋ"
+              },
+              {
+                "text": "緊",
+                "zhuyin": "ㄐㄧㄣˇ"
+              },
+              {
+                "text": "張",
+                "zhuyin": "ㄓㄤ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "task-4",
+        "icon": "🗓️",
+        "title": {
+          "text": "線索格",
+          "characters": [
+            {
+              "text": "線",
+              "zhuyin": "ㄒㄧㄢˋ"
+            },
+            {
+              "text": "索",
+              "zhuyin": "ㄙㄨㄛˇ"
+            },
+            {
+              "text": "格",
+              "zhuyin": "ㄍㄜˊ"
+            }
+          ]
+        },
+        "stars": 2,
+        "prompts": [
+          {
+            "text": "請說：我覺得摩天輪更好玩。",
+            "characters": [
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "：",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "覺",
+                "zhuyin": "ㄐㄩㄝˊ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "摩",
+                "zhuyin": "ㄇㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "輪",
+                "zhuyin": "ㄌㄨㄣˊ"
+              },
+              {
+                "text": "更",
+                "zhuyin": "ㄍㄥˋ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "請說：我覺得摩天輪更好玩。再加一句線索。",
+            "characters": [
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "：",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "覺",
+                "zhuyin": "ㄐㄩㄝˊ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "摩",
+                "zhuyin": "ㄇㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "輪",
+                "zhuyin": "ㄌㄨㄣˊ"
+              },
+              {
+                "text": "更",
+                "zhuyin": "ㄍㄥˋ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "加",
+                "zhuyin": "ㄐㄧㄚ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "線",
+                "zhuyin": "ㄒㄧㄢˋ"
+              },
+              {
+                "text": "索",
+                "zhuyin": "ㄙㄨㄛˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "請說：我覺得摩天輪更好玩。再用自己的話說兩句。",
+            "characters": [
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "：",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "覺",
+                "zhuyin": "ㄐㄩㄝˊ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "摩",
+                "zhuyin": "ㄇㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "輪",
+                "zhuyin": "ㄌㄨㄣˊ"
+              },
+              {
+                "text": "更",
+                "zhuyin": "ㄍㄥˋ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "自",
+                "zhuyin": "ㄗˋ"
+              },
+              {
+                "text": "己",
+                "zhuyin": "ㄐㄧˇ"
+              },
+              {
+                "text": "的",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "話",
+                "zhuyin": "ㄏㄨㄚˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "兩",
+                "zhuyin": "ㄌㄧㄤˇ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "text": "我覺得摩天輪更好玩。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "覺",
+                "zhuyin": "ㄐㄩㄝˊ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "摩",
+                "zhuyin": "ㄇㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "輪",
+                "zhuyin": "ㄌㄨㄣˊ"
+              },
+              {
+                "text": "更",
+                "zhuyin": "ㄍㄥˋ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "我覺得摩天輪更好玩。一會兒上，一會兒下，很好玩。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "覺",
+                "zhuyin": "ㄐㄩㄝˊ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "摩",
+                "zhuyin": "ㄇㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "輪",
+                "zhuyin": "ㄌㄨㄣˊ"
+              },
+              {
+                "text": "更",
+                "zhuyin": "ㄍㄥˋ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "我覺得摩天輪更好玩。我又玩了一次旋轉木馬。一會兒上，一會兒下，很好玩。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "覺",
+                "zhuyin": "ㄐㄩㄝˊ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "摩",
+                "zhuyin": "ㄇㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "輪",
+                "zhuyin": "ㄌㄨㄣˊ"
+              },
+              {
+                "text": "更",
+                "zhuyin": "ㄍㄥˋ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "又",
+                "zhuyin": "ㄧㄡˋ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "次",
+                "zhuyin": "ㄘˋ"
+              },
+              {
+                "text": "旋",
+                "zhuyin": "ㄒㄩㄢˊ"
+              },
+              {
+                "text": "轉",
+                "zhuyin": "ㄓㄨㄢˇ"
+              },
+              {
+                "text": "木",
+                "zhuyin": "ㄇㄨˋ"
+              },
+              {
+                "text": "馬",
+                "zhuyin": "ㄇㄚˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "會",
+                "zhuyin": "ㄏㄨㄟˇ"
+              },
+              {
+                "text": "兒",
+                "zhuyin": "ㄦ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guide": {
+      "intro": {
+        "text": "輪流擲骰，先說中文，老師說完成了，才可以前進。",
+        "characters": [
+          {
+            "text": "輪",
+            "zhuyin": "ㄌㄨㄣˊ"
+          },
+          {
+            "text": "流",
+            "zhuyin": "ㄌㄧㄡˊ"
+          },
+          {
+            "text": "擲",
+            "zhuyin": "ㄓˊ"
+          },
+          {
+            "text": "骰",
+            "zhuyin": "ㄊㄡˊ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "先",
+            "zhuyin": "ㄒㄧㄢ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "中",
+            "zhuyin": "ㄓㄨㄥ"
+          },
+          {
+            "text": "文",
+            "zhuyin": "ㄨㄣˊ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "老",
+            "zhuyin": "ㄌㄠˇ"
+          },
+          {
+            "text": "師",
+            "zhuyin": "ㄕ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "完",
+            "zhuyin": "ㄨㄢˊ"
+          },
+          {
+            "text": "成",
+            "zhuyin": "ㄔㄥˊ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "才",
+            "zhuyin": "ㄘㄞˊ"
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "前",
+            "zhuyin": "ㄑㄧㄢˊ"
+          },
+          {
+            "text": "進",
+            "zhuyin": "ㄐㄧㄣˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "safety": {
+        "text": "用圖卡，不跑不撞，不強迫動作。不敢坐也可以。",
+        "characters": [
+          {
+            "text": "用",
+            "zhuyin": "ㄩㄥˋ"
+          },
+          {
+            "text": "圖",
+            "zhuyin": "ㄊㄨˊ"
+          },
+          {
+            "text": "卡",
+            "zhuyin": "ㄎㄚˇ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "跑",
+            "zhuyin": "ㄆㄠˇ"
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "撞",
+            "zhuyin": "ㄓㄨㄤˋ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "強",
+            "zhuyin": "ㄑㄧㄤˇ"
+          },
+          {
+            "text": "迫",
+            "zhuyin": "ㄆㄛˋ"
+          },
+          {
+            "text": "動",
+            "zhuyin": "ㄉㄨㄥˋ"
+          },
+          {
+            "text": "作",
+            "zhuyin": "ㄗㄨㄛˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "敢",
+            "zhuyin": "ㄍㄢˇ"
+          },
+          {
+            "text": "坐",
+            "zhuyin": "ㄗㄨㄛˋ"
+          },
+          {
+            "text": "也",
+            "zhuyin": "ㄧㄝˇ"
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "taskNote": {
+        "text": "說對了才可以走。說錯了沒關係，下一次再試一次。",
+        "characters": [
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "對",
+            "zhuyin": "ㄉㄨㄟˋ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "才",
+            "zhuyin": "ㄘㄞˊ"
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "走",
+            "zhuyin": "ㄗㄡˇ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "錯",
+            "zhuyin": "ㄘㄨㄛˋ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "沒",
+            "zhuyin": "ㄇㄟˊ"
+          },
+          {
+            "text": "關",
+            "zhuyin": "ㄍㄨㄢ"
+          },
+          {
+            "text": "係",
+            "zhuyin": "˙ㄒㄧ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "下",
+            "zhuyin": "ㄒㄧㄚˋ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "次",
+            "zhuyin": "ㄘˋ"
+          },
+          {
+            "text": "再",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "試",
+            "zhuyin": "ㄕˋ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "次",
+            "zhuyin": "ㄘˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "waiting": {
+        "text": "先擲骰，再說中文。",
+        "characters": [
+          {
+            "text": "先",
+            "zhuyin": "ㄒㄧㄢ"
+          },
+          {
+            "text": "擲",
+            "zhuyin": "ㄓˊ"
+          },
+          {
+            "text": "骰",
+            "zhuyin": "ㄊㄡˊ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "再",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "中",
+            "zhuyin": "ㄓㄨㄥ"
+          },
+          {
+            "text": "文",
+            "zhuyin": "ㄨㄣˊ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "pending": {
+        "text": "請說中文。老師說完成了，棋子才可以走。",
+        "characters": [
+          {
+            "text": "請",
+            "zhuyin": "ㄑㄧㄥˇ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "中",
+            "zhuyin": "ㄓㄨㄥ"
+          },
+          {
+            "text": "文",
+            "zhuyin": "ㄨㄣˊ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          },
+          {
+            "text": "老",
+            "zhuyin": "ㄌㄠˇ"
+          },
+          {
+            "text": "師",
+            "zhuyin": "ㄕ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "完",
+            "zhuyin": "ㄨㄢˊ"
+          },
+          {
+            "text": "成",
+            "zhuyin": "ㄔㄥˊ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "棋",
+            "zhuyin": "ㄑㄧˊ"
+          },
+          {
+            "text": "子",
+            "zhuyin": "ㄗˇ"
+          },
+          {
+            "text": "才",
+            "zhuyin": "ㄘㄞˊ"
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "走",
+            "zhuyin": "ㄗㄡˇ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "success": {
+        "text": "說得很好！前進，得到星星！",
+        "characters": [
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "得",
+            "zhuyin": "˙ㄉㄜ"
+          },
+          {
+            "text": "很",
+            "zhuyin": "ㄏㄣˇ"
+          },
+          {
+            "text": "好",
+            "zhuyin": "ㄏㄠˇ"
+          },
+          {
+            "text": "！",
+            "zhuyin": ""
+          },
+          {
+            "text": "前",
+            "zhuyin": "ㄑㄧㄢˊ"
+          },
+          {
+            "text": "進",
+            "zhuyin": "ㄐㄧㄣˋ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "得",
+            "zhuyin": "ㄉㄜˊ"
+          },
+          {
+            "text": "到",
+            "zhuyin": "ㄉㄠˋ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "！",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "retry": {
+        "text": "沒關係，留在原地，下一次再試一次。",
+        "characters": [
+          {
+            "text": "沒",
+            "zhuyin": "ㄇㄟˊ"
+          },
+          {
+            "text": "關",
+            "zhuyin": "ㄍㄨㄢ"
+          },
+          {
+            "text": "係",
+            "zhuyin": "˙ㄒㄧ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "留",
+            "zhuyin": "ㄌㄧㄡˊ"
+          },
+          {
+            "text": "在",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "原",
+            "zhuyin": "ㄩㄢˊ"
+          },
+          {
+            "text": "地",
+            "zhuyin": "ㄉㄧˋ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "下",
+            "zhuyin": "ㄒㄧㄚˋ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "次",
+            "zhuyin": "ㄘˋ"
+          },
+          {
+            "text": "再",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "試",
+            "zhuyin": "ㄕˋ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "次",
+            "zhuyin": "ㄘˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "finished": {
+        "text": "遊戲完成了！大家一起說中文，都很棒！",
+        "characters": [
+          {
+            "text": "遊",
+            "zhuyin": "ㄧㄡˊ"
+          },
+          {
+            "text": "戲",
+            "zhuyin": "ㄒㄧˋ"
+          },
+          {
+            "text": "完",
+            "zhuyin": "ㄨㄢˊ"
+          },
+          {
+            "text": "成",
+            "zhuyin": "ㄔㄥˊ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "！",
+            "zhuyin": ""
+          },
+          {
+            "text": "大",
+            "zhuyin": "ㄉㄚˋ"
+          },
+          {
+            "text": "家",
+            "zhuyin": "ㄐㄧㄚ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "起",
+            "zhuyin": "ㄑㄧˇ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "中",
+            "zhuyin": "ㄓㄨㄥ"
+          },
+          {
+            "text": "文",
+            "zhuyin": "ㄨㄣˊ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "都",
+            "zhuyin": "ㄉㄡ"
+          },
+          {
+            "text": "很",
+            "zhuyin": "ㄏㄣˇ"
+          },
+          {
+            "text": "棒",
+            "zhuyin": "ㄅㄤˋ"
+          },
+          {
+            "text": "！",
+            "zhuyin": ""
+          }
+        ]
+      }
+    },
+    "title": {
+      "text": "遊樂園大富翁",
+      "characters": [
+        {
+          "text": "遊",
+          "zhuyin": "ㄧㄡˊ"
+        },
+        {
+          "text": "樂",
+          "zhuyin": "ㄌㄜˋ"
+        },
+        {
+          "text": "園",
+          "zhuyin": "ㄩㄢˊ"
+        },
+        {
+          "text": "大",
+          "zhuyin": "ㄉㄚˋ"
+        },
+        {
+          "text": "富",
+          "zhuyin": "ㄈㄨˋ"
+        },
+        {
+          "text": "翁",
+          "zhuyin": "ㄨㄥ"
+        }
+      ]
+    }
+  }
 }

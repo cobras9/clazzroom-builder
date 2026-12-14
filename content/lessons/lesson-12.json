@@ -707,5 +707,1745 @@
       "question": "張莉收到卡片，應該覺得怎麼樣？",
       "answer": "她應該很高興。"
     }
-  ]
+  ],
+  "playGames": {
+    "modes": [
+      "mystery",
+      "physical"
+    ],
+    "presentation": {
+      "titles": {
+        "mystery": {
+          "text": "神秘生日卡片",
+          "characters": [
+            {
+              "text": "神",
+              "zhuyin": "ㄕㄣˊ"
+            },
+            {
+              "text": "秘",
+              "zhuyin": "ㄇㄧˋ"
+            },
+            {
+              "text": "生",
+              "zhuyin": "ㄕㄥ"
+            },
+            {
+              "text": "日",
+              "zhuyin": "ㄖˋ"
+            },
+            {
+              "text": "卡",
+              "zhuyin": "ㄎㄚˇ"
+            },
+            {
+              "text": "片",
+              "zhuyin": "ㄆㄧㄢˋ"
+            }
+          ]
+        },
+        "physical": {
+          "text": "生日卡片工作坊",
+          "characters": [
+            {
+              "text": "生",
+              "zhuyin": "ㄕㄥ"
+            },
+            {
+              "text": "日",
+              "zhuyin": "ㄖˋ"
+            },
+            {
+              "text": "卡",
+              "zhuyin": "ㄎㄚˇ"
+            },
+            {
+              "text": "片",
+              "zhuyin": "ㄆㄧㄢˋ"
+            },
+            {
+              "text": "工",
+              "zhuyin": "ㄍㄨㄥ"
+            },
+            {
+              "text": "作",
+              "zhuyin": "ㄗㄨㄛˋ"
+            },
+            {
+              "text": "坊",
+              "zhuyin": "ㄈㄤ"
+            }
+          ]
+        }
+      },
+      "fields": [
+        {
+          "text": "角色",
+          "characters": [
+            {
+              "text": "角",
+              "zhuyin": "ㄐㄧㄠˇ"
+            },
+            {
+              "text": "色",
+              "zhuyin": "ㄙㄜˋ"
+            }
+          ]
+        },
+        {
+          "text": "圖案",
+          "characters": [
+            {
+              "text": "圖",
+              "zhuyin": "ㄊㄨˊ"
+            },
+            {
+              "text": "案",
+              "zhuyin": "ㄢˋ"
+            }
+          ]
+        },
+        {
+          "text": "祝福",
+          "characters": [
+            {
+              "text": "祝",
+              "zhuyin": "ㄓㄨˋ"
+            },
+            {
+              "text": "福",
+              "zhuyin": "ㄈㄨˊ"
+            }
+          ]
+        },
+        {
+          "text": "線索",
+          "characters": [
+            {
+              "text": "線",
+              "zhuyin": "ㄒㄧㄢˋ"
+            },
+            {
+              "text": "索",
+              "zhuyin": "ㄙㄨㄛˇ"
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "text": "三人合作。先說中文，老師說完成了，才可以換下一站。",
+        "characters": [
+          {
+            "text": "三",
+            "zhuyin": "ㄙㄢ"
+          },
+          {
+            "text": "人",
+            "zhuyin": "ㄖㄣˊ"
+          },
+          {
+            "text": "合",
+            "zhuyin": "ㄏㄜˊ"
+          },
+          {
+            "text": "作",
+            "zhuyin": "ㄗㄨㄛˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          },
+          {
+            "text": "先",
+            "zhuyin": "ㄒㄧㄢ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "中",
+            "zhuyin": "ㄓㄨㄥ"
+          },
+          {
+            "text": "文",
+            "zhuyin": "ㄨㄣˊ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "老",
+            "zhuyin": "ㄌㄠˇ"
+          },
+          {
+            "text": "師",
+            "zhuyin": "ㄕ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "完",
+            "zhuyin": "ㄨㄢˊ"
+          },
+          {
+            "text": "成",
+            "zhuyin": "ㄔㄥˊ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "才",
+            "zhuyin": "ㄘㄞˊ"
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "換",
+            "zhuyin": "ㄏㄨㄢˋ"
+          },
+          {
+            "text": "下",
+            "zhuyin": "ㄒㄧㄚˋ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "站",
+            "zhuyin": "ㄓㄢˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "safety": {
+        "text": "只用虛構生日，不問真實生日。可以拒絕交換卡片。",
+        "characters": [
+          {
+            "text": "只",
+            "zhuyin": "ㄓˇ"
+          },
+          {
+            "text": "用",
+            "zhuyin": "ㄩㄥˋ"
+          },
+          {
+            "text": "虛",
+            "zhuyin": "ㄒㄩ"
+          },
+          {
+            "text": "構",
+            "zhuyin": "ㄍㄡˋ"
+          },
+          {
+            "text": "生",
+            "zhuyin": "ㄕㄥ"
+          },
+          {
+            "text": "日",
+            "zhuyin": "ㄖˋ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "問",
+            "zhuyin": "ㄨㄣˋ"
+          },
+          {
+            "text": "真",
+            "zhuyin": "ㄓㄣ"
+          },
+          {
+            "text": "實",
+            "zhuyin": "ㄕˊ"
+          },
+          {
+            "text": "生",
+            "zhuyin": "ㄕㄥ"
+          },
+          {
+            "text": "日",
+            "zhuyin": "ㄖˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "拒",
+            "zhuyin": "ㄐㄩˋ"
+          },
+          {
+            "text": "絕",
+            "zhuyin": "ㄐㄩㄝˊ"
+          },
+          {
+            "text": "交",
+            "zhuyin": "ㄐㄧㄠ"
+          },
+          {
+            "text": "換",
+            "zhuyin": "ㄏㄨㄢˋ"
+          },
+          {
+            "text": "卡",
+            "zhuyin": "ㄎㄚˇ"
+          },
+          {
+            "text": "片",
+            "zhuyin": "ㄆㄧㄢˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "ready": {
+        "text": "資料保密，先問問題，再找線索。",
+        "characters": [
+          {
+            "text": "資",
+            "zhuyin": "ㄗ"
+          },
+          {
+            "text": "料",
+            "zhuyin": "ㄌㄧㄠˋ"
+          },
+          {
+            "text": "保",
+            "zhuyin": "ㄅㄠˇ"
+          },
+          {
+            "text": "密",
+            "zhuyin": "ㄇㄧˋ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "先",
+            "zhuyin": "ㄒㄧㄢ"
+          },
+          {
+            "text": "問",
+            "zhuyin": "ㄨㄣˋ"
+          },
+          {
+            "text": "問",
+            "zhuyin": "ㄨㄣˋ"
+          },
+          {
+            "text": "題",
+            "zhuyin": "ㄊㄧˊ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "再",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "找",
+            "zhuyin": "ㄓㄠˇ"
+          },
+          {
+            "text": "線",
+            "zhuyin": "ㄒㄧㄢˋ"
+          },
+          {
+            "text": "索",
+            "zhuyin": "ㄙㄨㄛˇ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "complete": {
+        "text": "大家完成任務了！一起得到星星！",
+        "characters": [
+          {
+            "text": "大",
+            "zhuyin": "ㄉㄚˋ"
+          },
+          {
+            "text": "家",
+            "zhuyin": "ㄐㄧㄚ"
+          },
+          {
+            "text": "完",
+            "zhuyin": "ㄨㄢˊ"
+          },
+          {
+            "text": "成",
+            "zhuyin": "ㄔㄥˊ"
+          },
+          {
+            "text": "任",
+            "zhuyin": "ㄖㄣˋ"
+          },
+          {
+            "text": "務",
+            "zhuyin": "ㄨˋ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "！",
+            "zhuyin": ""
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "起",
+            "zhuyin": "ㄑㄧˇ"
+          },
+          {
+            "text": "得",
+            "zhuyin": "ㄉㄜˊ"
+          },
+          {
+            "text": "到",
+            "zhuyin": "ㄉㄠˋ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "！",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "expiry": {
+        "text": "時間到了，可以再試一次，不扣星星。",
+        "characters": [
+          {
+            "text": "時",
+            "zhuyin": "ㄕˊ"
+          },
+          {
+            "text": "間",
+            "zhuyin": "ㄐㄧㄢ"
+          },
+          {
+            "text": "到",
+            "zhuyin": "ㄉㄠˋ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "再",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "試",
+            "zhuyin": "ㄕˋ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "次",
+            "zhuyin": "ㄘˋ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "扣",
+            "zhuyin": "ㄎㄡˋ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "levels": [
+        {
+          "text": "看提示，說一句完整的話。",
+          "characters": [
+            {
+              "text": "看",
+              "zhuyin": "ㄎㄢˋ"
+            },
+            {
+              "text": "提",
+              "zhuyin": "ㄊㄧˊ"
+            },
+            {
+              "text": "示",
+              "zhuyin": "ㄕˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "說",
+              "zhuyin": "ㄕㄨㄛ"
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "句",
+              "zhuyin": "ㄐㄩˋ"
+            },
+            {
+              "text": "完",
+              "zhuyin": "ㄨㄢˊ"
+            },
+            {
+              "text": "整",
+              "zhuyin": "ㄓㄥˇ"
+            },
+            {
+              "text": "的",
+              "zhuyin": "˙ㄉㄜ"
+            },
+            {
+              "text": "話",
+              "zhuyin": "ㄏㄨㄚˋ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        {
+          "text": "輪流說話，再加一句線索。",
+          "characters": [
+            {
+              "text": "輪",
+              "zhuyin": "ㄌㄨㄣˊ"
+            },
+            {
+              "text": "流",
+              "zhuyin": "ㄌㄧㄡˊ"
+            },
+            {
+              "text": "說",
+              "zhuyin": "ㄕㄨㄛ"
+            },
+            {
+              "text": "話",
+              "zhuyin": "ㄏㄨㄚˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "再",
+              "zhuyin": "ㄗㄞˋ"
+            },
+            {
+              "text": "加",
+              "zhuyin": "ㄐㄧㄚ"
+            },
+            {
+              "text": "一",
+              "zhuyin": "ㄧ"
+            },
+            {
+              "text": "句",
+              "zhuyin": "ㄐㄩˋ"
+            },
+            {
+              "text": "線",
+              "zhuyin": "ㄒㄧㄢˋ"
+            },
+            {
+              "text": "索",
+              "zhuyin": "ㄙㄨㄛˇ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        {
+          "text": "不看提示，用自己的話說出兩句線索。",
+          "characters": [
+            {
+              "text": "不",
+              "zhuyin": "ㄅㄨˋ"
+            },
+            {
+              "text": "看",
+              "zhuyin": "ㄎㄢˋ"
+            },
+            {
+              "text": "提",
+              "zhuyin": "ㄊㄧˊ"
+            },
+            {
+              "text": "示",
+              "zhuyin": "ㄕˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "用",
+              "zhuyin": "ㄩㄥˋ"
+            },
+            {
+              "text": "自",
+              "zhuyin": "ㄗˋ"
+            },
+            {
+              "text": "己",
+              "zhuyin": "ㄐㄧˇ"
+            },
+            {
+              "text": "的",
+              "zhuyin": "˙ㄉㄜ"
+            },
+            {
+              "text": "話",
+              "zhuyin": "ㄏㄨㄚˋ"
+            },
+            {
+              "text": "說",
+              "zhuyin": "ㄕㄨㄛ"
+            },
+            {
+              "text": "出",
+              "zhuyin": "ㄔㄨ"
+            },
+            {
+              "text": "兩",
+              "zhuyin": "ㄌㄧㄤˇ"
+            },
+            {
+              "text": "句",
+              "zhuyin": "ㄐㄩˋ"
+            },
+            {
+              "text": "線",
+              "zhuyin": "ㄒㄧㄢˋ"
+            },
+            {
+              "text": "索",
+              "zhuyin": "ㄙㄨㄛˇ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        }
+      ]
+    },
+    "patients": [
+      {
+        "id": "card-1",
+        "name": {
+          "text": "小安",
+          "characters": [
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "安",
+              "zhuyin": "ㄢ"
+            }
+          ]
+        },
+        "symptoms": {
+          "text": "卡片上有蛋糕。",
+          "characters": [
+            {
+              "text": "卡",
+              "zhuyin": "ㄎㄚˇ"
+            },
+            {
+              "text": "片",
+              "zhuyin": "ㄆㄧㄢˋ"
+            },
+            {
+              "text": "上",
+              "zhuyin": "ㄕㄤˋ"
+            },
+            {
+              "text": "有",
+              "zhuyin": "ㄧㄡˇ"
+            },
+            {
+              "text": "蛋",
+              "zhuyin": "ㄉㄢˋ"
+            },
+            {
+              "text": "糕",
+              "zhuyin": "ㄍㄠ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "started": {
+          "text": "祝你天天開心！",
+          "characters": [
+            {
+              "text": "祝",
+              "zhuyin": "ㄓㄨˋ"
+            },
+            {
+              "text": "你",
+              "zhuyin": "ㄋㄧˇ"
+            },
+            {
+              "text": "天",
+              "zhuyin": "ㄊㄧㄢ"
+            },
+            {
+              "text": "天",
+              "zhuyin": "ㄊㄧㄢ"
+            },
+            {
+              "text": "開",
+              "zhuyin": "ㄎㄞ"
+            },
+            {
+              "text": "心",
+              "zhuyin": "ㄒㄧㄣ"
+            },
+            {
+              "text": "！",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "clue": {
+          "text": "我畫好了卡片，小安收到應該很高興。",
+          "characters": [
+            {
+              "text": "我",
+              "zhuyin": "ㄨㄛˇ"
+            },
+            {
+              "text": "畫",
+              "zhuyin": "ㄏㄨㄚˋ"
+            },
+            {
+              "text": "好",
+              "zhuyin": "ㄏㄠˇ"
+            },
+            {
+              "text": "了",
+              "zhuyin": "˙ㄌㄜ"
+            },
+            {
+              "text": "卡",
+              "zhuyin": "ㄎㄚˇ"
+            },
+            {
+              "text": "片",
+              "zhuyin": "ㄆㄧㄢˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "安",
+              "zhuyin": "ㄢ"
+            },
+            {
+              "text": "收",
+              "zhuyin": "ㄕㄡ"
+            },
+            {
+              "text": "到",
+              "zhuyin": "ㄉㄠˋ"
+            },
+            {
+              "text": "應",
+              "zhuyin": "ㄧㄥ"
+            },
+            {
+              "text": "該",
+              "zhuyin": "ㄍㄞ"
+            },
+            {
+              "text": "很",
+              "zhuyin": "ㄏㄣˇ"
+            },
+            {
+              "text": "高",
+              "zhuyin": "ㄍㄠ"
+            },
+            {
+              "text": "興",
+              "zhuyin": "ㄒㄧㄥˋ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "card-2",
+        "name": {
+          "text": "小樂",
+          "characters": [
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "樂",
+              "zhuyin": "ㄌㄜˋ"
+            }
+          ]
+        },
+        "symptoms": {
+          "text": "卡片上有氣球。",
+          "characters": [
+            {
+              "text": "卡",
+              "zhuyin": "ㄎㄚˇ"
+            },
+            {
+              "text": "片",
+              "zhuyin": "ㄆㄧㄢˋ"
+            },
+            {
+              "text": "上",
+              "zhuyin": "ㄕㄤˋ"
+            },
+            {
+              "text": "有",
+              "zhuyin": "ㄧㄡˇ"
+            },
+            {
+              "text": "氣",
+              "zhuyin": "ㄑㄧˋ"
+            },
+            {
+              "text": "球",
+              "zhuyin": "ㄑㄧㄡˊ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "started": {
+          "text": "祝你生日快樂！",
+          "characters": [
+            {
+              "text": "祝",
+              "zhuyin": "ㄓㄨˋ"
+            },
+            {
+              "text": "你",
+              "zhuyin": "ㄋㄧˇ"
+            },
+            {
+              "text": "生",
+              "zhuyin": "ㄕㄥ"
+            },
+            {
+              "text": "日",
+              "zhuyin": "ㄖˋ"
+            },
+            {
+              "text": "快",
+              "zhuyin": "ㄎㄨㄞˋ"
+            },
+            {
+              "text": "樂",
+              "zhuyin": "ㄌㄜˋ"
+            },
+            {
+              "text": "！",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "clue": {
+          "text": "我選好了圖案，小樂收到應該很開心。",
+          "characters": [
+            {
+              "text": "我",
+              "zhuyin": "ㄨㄛˇ"
+            },
+            {
+              "text": "選",
+              "zhuyin": "ㄒㄩㄢˇ"
+            },
+            {
+              "text": "好",
+              "zhuyin": "ㄏㄠˇ"
+            },
+            {
+              "text": "了",
+              "zhuyin": "˙ㄌㄜ"
+            },
+            {
+              "text": "圖",
+              "zhuyin": "ㄊㄨˊ"
+            },
+            {
+              "text": "案",
+              "zhuyin": "ㄢˋ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "樂",
+              "zhuyin": "ㄌㄜˋ"
+            },
+            {
+              "text": "收",
+              "zhuyin": "ㄕㄡ"
+            },
+            {
+              "text": "到",
+              "zhuyin": "ㄉㄠˋ"
+            },
+            {
+              "text": "應",
+              "zhuyin": "ㄧㄥ"
+            },
+            {
+              "text": "該",
+              "zhuyin": "ㄍㄞ"
+            },
+            {
+              "text": "很",
+              "zhuyin": "ㄏㄣˇ"
+            },
+            {
+              "text": "開",
+              "zhuyin": "ㄎㄞ"
+            },
+            {
+              "text": "心",
+              "zhuyin": "ㄒㄧㄣ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "card-3",
+        "name": {
+          "text": "小美",
+          "characters": [
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "美",
+              "zhuyin": "ㄇㄟˇ"
+            }
+          ]
+        },
+        "symptoms": {
+          "text": "卡片上有蠟燭。",
+          "characters": [
+            {
+              "text": "卡",
+              "zhuyin": "ㄎㄚˇ"
+            },
+            {
+              "text": "片",
+              "zhuyin": "ㄆㄧㄢˋ"
+            },
+            {
+              "text": "上",
+              "zhuyin": "ㄕㄤˋ"
+            },
+            {
+              "text": "有",
+              "zhuyin": "ㄧㄡˇ"
+            },
+            {
+              "text": "蠟",
+              "zhuyin": "ㄌㄚˋ"
+            },
+            {
+              "text": "燭",
+              "zhuyin": "ㄓㄨˊ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "started": {
+          "text": "祝你天天開心！",
+          "characters": [
+            {
+              "text": "祝",
+              "zhuyin": "ㄓㄨˋ"
+            },
+            {
+              "text": "你",
+              "zhuyin": "ㄋㄧˇ"
+            },
+            {
+              "text": "天",
+              "zhuyin": "ㄊㄧㄢ"
+            },
+            {
+              "text": "天",
+              "zhuyin": "ㄊㄧㄢ"
+            },
+            {
+              "text": "開",
+              "zhuyin": "ㄎㄞ"
+            },
+            {
+              "text": "心",
+              "zhuyin": "ㄒㄧㄣ"
+            },
+            {
+              "text": "！",
+              "zhuyin": ""
+            }
+          ]
+        },
+        "clue": {
+          "text": "我寫好了祝福，小美收到應該很高興。",
+          "characters": [
+            {
+              "text": "我",
+              "zhuyin": "ㄨㄛˇ"
+            },
+            {
+              "text": "寫",
+              "zhuyin": "ㄒㄧㄝˇ"
+            },
+            {
+              "text": "好",
+              "zhuyin": "ㄏㄠˇ"
+            },
+            {
+              "text": "了",
+              "zhuyin": "˙ㄌㄜ"
+            },
+            {
+              "text": "祝",
+              "zhuyin": "ㄓㄨˋ"
+            },
+            {
+              "text": "福",
+              "zhuyin": "ㄈㄨˊ"
+            },
+            {
+              "text": "，",
+              "zhuyin": ""
+            },
+            {
+              "text": "小",
+              "zhuyin": "ㄒㄧㄠˇ"
+            },
+            {
+              "text": "美",
+              "zhuyin": "ㄇㄟˇ"
+            },
+            {
+              "text": "收",
+              "zhuyin": "ㄕㄡ"
+            },
+            {
+              "text": "到",
+              "zhuyin": "ㄉㄠˋ"
+            },
+            {
+              "text": "應",
+              "zhuyin": "ㄧㄥ"
+            },
+            {
+              "text": "該",
+              "zhuyin": "ㄍㄞ"
+            },
+            {
+              "text": "很",
+              "zhuyin": "ㄏㄣˇ"
+            },
+            {
+              "text": "高",
+              "zhuyin": "ㄍㄠ"
+            },
+            {
+              "text": "興",
+              "zhuyin": "ㄒㄧㄥˋ"
+            },
+            {
+              "text": "。",
+              "zhuyin": ""
+            }
+          ]
+        }
+      }
+    ],
+    "helpers": [
+      {
+        "text": "老師",
+        "characters": [
+          {
+            "text": "老",
+            "zhuyin": "ㄌㄠˇ"
+          },
+          {
+            "text": "師",
+            "zhuyin": "ㄕ"
+          }
+        ]
+      },
+      {
+        "text": "朋友",
+        "characters": [
+          {
+            "text": "朋",
+            "zhuyin": "ㄆㄥˊ"
+          },
+          {
+            "text": "友",
+            "zhuyin": "ㄧㄡˇ"
+          }
+        ]
+      },
+      {
+        "text": "夥伴",
+        "characters": [
+          {
+            "text": "夥",
+            "zhuyin": "ㄏㄨㄛˇ"
+          },
+          {
+            "text": "伴",
+            "zhuyin": "ㄅㄢˋ"
+          }
+        ]
+      }
+    ],
+    "mystery": {
+      "seconds": 60,
+      "stages": [
+        {
+          "title": "選圖案",
+          "titleText": {
+            "text": "選圖案",
+            "characters": [
+              {
+                "text": "選",
+                "zhuyin": "ㄒㄩㄢˇ"
+              },
+              {
+                "text": "圖",
+                "zhuyin": "ㄊㄨˊ"
+              },
+              {
+                "text": "案",
+                "zhuyin": "ㄢˋ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "卡片上有什麼圖案？請用在...上說一句話。",
+            "characters": [
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "片",
+                "zhuyin": "ㄆㄧㄢˋ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "有",
+                "zhuyin": "ㄧㄡˇ"
+              },
+              {
+                "text": "什",
+                "zhuyin": "ㄕㄣˊ"
+              },
+              {
+                "text": "麼",
+                "zhuyin": "˙ㄇㄜ"
+              },
+              {
+                "text": "圖",
+                "zhuyin": "ㄊㄨˊ"
+              },
+              {
+                "text": "案",
+                "zhuyin": "ㄢˋ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              },
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "在",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": ".",
+                "zhuyin": ""
+              },
+              {
+                "text": ".",
+                "zhuyin": ""
+              },
+              {
+                "text": ".",
+                "zhuyin": ""
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "話",
+                "zhuyin": "ㄏㄨㄚˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        },
+        {
+          "title": "寫祝福",
+          "titleText": {
+            "text": "寫祝福",
+            "characters": [
+              {
+                "text": "寫",
+                "zhuyin": "ㄒㄧㄝˇ"
+              },
+              {
+                "text": "祝",
+                "zhuyin": "ㄓㄨˋ"
+              },
+              {
+                "text": "福",
+                "zhuyin": "ㄈㄨˊ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "我畫好了，也寫好了祝福。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "畫",
+                "zhuyin": "ㄏㄨㄚˋ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "也",
+                "zhuyin": "ㄧㄝˇ"
+              },
+              {
+                "text": "寫",
+                "zhuyin": "ㄒㄧㄝˇ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "祝",
+                "zhuyin": "ㄓㄨˋ"
+              },
+              {
+                "text": "福",
+                "zhuyin": "ㄈㄨˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        },
+        {
+          "title": "交換卡片",
+          "titleText": {
+            "text": "交換卡片",
+            "characters": [
+              {
+                "text": "交",
+                "zhuyin": "ㄐㄧㄠ"
+              },
+              {
+                "text": "換",
+                "zhuyin": "ㄏㄨㄢˋ"
+              },
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "片",
+                "zhuyin": "ㄆㄧㄢˋ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "他收到卡片應該很高興。",
+            "characters": [
+              {
+                "text": "他",
+                "zhuyin": "ㄊㄚ"
+              },
+              {
+                "text": "收",
+                "zhuyin": "ㄕㄡ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "片",
+                "zhuyin": "ㄆㄧㄢˋ"
+              },
+              {
+                "text": "應",
+                "zhuyin": "ㄧㄥ"
+              },
+              {
+                "text": "該",
+                "zhuyin": "ㄍㄞ"
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "高",
+                "zhuyin": "ㄍㄠ"
+              },
+              {
+                "text": "興",
+                "zhuyin": "ㄒㄧㄥˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "physical": {
+      "seconds": 180,
+      "stations": [
+        {
+          "title": "選圖案",
+          "titleText": {
+            "text": "選圖案",
+            "characters": [
+              {
+                "text": "選",
+                "zhuyin": "ㄒㄩㄢˇ"
+              },
+              {
+                "text": "圖",
+                "zhuyin": "ㄊㄨˊ"
+              },
+              {
+                "text": "案",
+                "zhuyin": "ㄢˋ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "卡片上有什麼圖案？請用在...上說一句話。",
+            "characters": [
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "片",
+                "zhuyin": "ㄆㄧㄢˋ"
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "有",
+                "zhuyin": "ㄧㄡˇ"
+              },
+              {
+                "text": "什",
+                "zhuyin": "ㄕㄣˊ"
+              },
+              {
+                "text": "麼",
+                "zhuyin": "˙ㄇㄜ"
+              },
+              {
+                "text": "圖",
+                "zhuyin": "ㄊㄨˊ"
+              },
+              {
+                "text": "案",
+                "zhuyin": "ㄢˋ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              },
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "在",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": ".",
+                "zhuyin": ""
+              },
+              {
+                "text": ".",
+                "zhuyin": ""
+              },
+              {
+                "text": ".",
+                "zhuyin": ""
+              },
+              {
+                "text": "上",
+                "zhuyin": "ㄕㄤˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "話",
+                "zhuyin": "ㄏㄨㄚˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        },
+        {
+          "title": "寫祝福",
+          "titleText": {
+            "text": "寫祝福",
+            "characters": [
+              {
+                "text": "寫",
+                "zhuyin": "ㄒㄧㄝˇ"
+              },
+              {
+                "text": "祝",
+                "zhuyin": "ㄓㄨˋ"
+              },
+              {
+                "text": "福",
+                "zhuyin": "ㄈㄨˊ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "我畫好了，也寫好了祝福。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "畫",
+                "zhuyin": "ㄏㄨㄚˋ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "也",
+                "zhuyin": "ㄧㄝˇ"
+              },
+              {
+                "text": "寫",
+                "zhuyin": "ㄒㄧㄝˇ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "祝",
+                "zhuyin": "ㄓㄨˋ"
+              },
+              {
+                "text": "福",
+                "zhuyin": "ㄈㄨˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        },
+        {
+          "title": "交換卡片",
+          "titleText": {
+            "text": "交換卡片",
+            "characters": [
+              {
+                "text": "交",
+                "zhuyin": "ㄐㄧㄠ"
+              },
+              {
+                "text": "換",
+                "zhuyin": "ㄏㄨㄢˋ"
+              },
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "片",
+                "zhuyin": "ㄆㄧㄢˋ"
+              }
+            ]
+          },
+          "prompt": {
+            "text": "他收到卡片應該很高興。",
+            "characters": [
+              {
+                "text": "他",
+                "zhuyin": "ㄊㄚ"
+              },
+              {
+                "text": "收",
+                "zhuyin": "ㄕㄡ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "片",
+                "zhuyin": "ㄆㄧㄢˋ"
+              },
+              {
+                "text": "應",
+                "zhuyin": "ㄧㄥ"
+              },
+              {
+                "text": "該",
+                "zhuyin": "ㄍㄞ"
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "高",
+                "zhuyin": "ㄍㄠ"
+              },
+              {
+                "text": "興",
+                "zhuyin": "ㄒㄧㄥˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
 }

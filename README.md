@@ -111,3 +111,18 @@ Lesson 8 adds **遊戲大富翁 Playground Adventure** to its sidebar. Configure
 The optional `boardGame` field contains `rounds` (1–10), `spaces` (6–24 task IDs, repetitions allowed) and `tasks` (unique `id`, `icon`, annotated `title`, three annotated `prompts`, three annotated `examples`, and `stars` from 1–3). All references and published Zhuyin are validated. `teamTurns.ts` provides lesson-independent teams, turns and scoring; `boardState.ts` handles provisional moves and teacher resolution; the shared component uses an injectable random function. Other lessons can reuse the template without lesson-number checks. Lesson 8's original dialogue, annotations, random cards and other games are unchanged.
 
 Studio preserves board data through local saving, duplication, advanced JSON editing, import/export and the shared board preview; no new form editor is added. Import the revised Lesson 8 JSON to add the template to old drafts. Scores, positions and turns are in-memory only and reset on navigation/reload. **重設遊戲** retains configured team names but clears all progress; **重新設定隊伍** returns to setup. Spoken accuracy is teacher-confirmed, not automatically recognized. Browser coverage includes 1280px desktop and 320px mobile.
+
+## Lessons 9–12 game adaptations
+
+Each lesson adds two activities using the existing templates, without changing its dialogue, core patterns or earlier games:
+
+| Lesson | Activities |
+| --- | --- |
+| 9 | 鄰居偵探 (mystery), 鄰居地圖闖關 (physical) |
+| 10 | 文化週策展闖關 (physical), 文化週大富翁 (board) |
+| 11 | 遊樂園神秘遊客 (mystery), 遊樂園大富翁 (board) |
+| 12 | 神秘生日卡片 (mystery), 生日卡片工作坊 (physical) |
+
+Optional `playGames.modes` selects the enabled scenario activities; omitting it preserves both Lesson 7 games. Optional `presentation` supplies annotated titles, four card-field labels, instructions, safety, difficulty hints, completion and expiration text. Steps can supply annotated `titleText`; boards can supply an annotated `title`. All these fields are validated and retained by Studio import/export and preview. The existing `patients`/`symptoms` field names are retained for JSON compatibility, but adapted screens show scenario-specific labels, not medical terminology. No new game-editing form is added. Old drafts must be reimported to receive new game data.
+
+Use fictional maps and birthdays only. Children need not disclose addresses, dates of birth or health information. Physical tasks can be completed by seated card-passing; the cultural activity uses paper balls rather than food. Teachers confirm spoken completion before awarding progress; navigation/reload resets game state. Lesson 7/8 content and default behavior are unchanged.

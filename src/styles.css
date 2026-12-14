@@ -80,6 +80,8 @@ select:focus-visible,summary:focus-visible{outline:3px solid orange;outline-offs
 .game-steps h3{margin:0}
 .game-reward{font-size:24px;font-weight:800;color:#185a42}
 .game-safety{background:#fff3d6;padding:12px;border-radius:10px}
+.game-clock{display:flex;align-items:center;gap:8px;font-size:28px;font-weight:800}
+.game-clock .sentence{--hanzi-size:28px;--zhuyin-size:14px}
 .play-game summary{cursor:pointer;min-height:44px;padding:10px}
 @media(max-width:480px){.play-game{--hanzi-size:36px}.game-options{display:block}.game-options button{margin-top:12px}.game-steps{padding-left:18px}}
 .board-setup{display:grid;gap:12px;max-width:480px}
@@ -106,3 +108,10 @@ select:focus-visible,summary:focus-visible{outline:3px solid orange;outline-offs
 .board-task:focus-visible,.board-turn:focus-visible{outline:3px solid orange;outline-offset:2px}
 @media(max-width:1100px){.board-play-area.with-task{display:block}}
 @media(max-width:480px){.board-spaces{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.board-spaces>li{padding:6px}.board-spaces .sentence{--hanzi-size:24px;--zhuyin-size:14px}.board-task{--hanzi-size:36px;--zhuyin-size:18px;padding:10px}.board-turn{font-size:22px}}
+.ui-text{display:inline-flex;vertical-align:middle}
+.ui-text .sentence{--hanzi-size:20px;--zhuyin-size:10px;display:inline-flex;column-gap:1px;row-gap:0;margin-top:0}
+button .ui-text .sentence,summary .ui-text .sentence{flex-wrap:nowrap}
+.play-game>.ui-text{display:flex}
+button .ui-text .bopo,summary .ui-text .bopo{color:inherit}
+.ui-text .glyph{min-height:40px}
+.play-game>.ui-text .sentence{--hanzi-size:28px;--zhuyin-size:13px}
