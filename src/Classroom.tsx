@@ -3,6 +3,8 @@ import {Link} from 'react-router-dom';
 import type {Lesson} from './schema';
 import {ZhuyinText} from './ZhuyinText';
 import {sentencePuzzles,shuffledOrder} from './sentenceGame';
+import {MysteryGame,PhysicalMission} from './PlayGames';
+import {nextRandomIndex} from './gameRandom';
 
 export const CLASSROOM_SECTIONS = [
   {id:'overview',title:'課程總覽'},
@@ -11,6 +13,8 @@ export const CLASSROOM_SECTIONS = [
   {id:'sentences',title:'句子遊戲'},
   {id:'cards',title:'抽牌遊戲'},
   {id:'mission',title:'課堂任務'},
+  {id:'mystery',title:'🕵️ 誰是神秘病人？'},
+  {id:'physical',title:'🚑 醫院緊急任務'},
   {id:'quiz',title:'課堂小測驗'}
 ] as const;
 export type ClassroomSection = typeof CLASSROOM_SECTIONS[number]['id'];
@@ -32,7 +36,7 @@ export function ClassroomSidebar({lesson,active}:{lesson:Lesson,active:Classroom
   return <nav className="lesson-nav" aria-label={`第 ${lesson.lesson} 課目錄`}>
     <Link to="/">← 所有課程</Link>
     <p className="lesson-nav-title">第 {lesson.lesson} 課 · {lesson.title}</p>
-    <ul>{CLASSROOM_SECTIONS.map(section=><li key={section.id}>
+    <ul>{CLASSROOM_SECTIONS.filter(section=>lesson.playGames||!['mystery','physical'].includes(section.id)).map(section=><li key={section.id}>
       <Link aria-current={active===section.id?'page':undefined}
         to={section.id==='reading'?`/lessons/${lesson.id}/reading`:
           section.id==='overview'?`/lessons/${lesson.id}`:`/lessons/${lesson.id}?section=${section.id}`}>
@@ -79,12 +83,19 @@ export function LessonContent({lesson,section='overview'}:{lesson:Lesson,section
   const show = (id:ClassroomSection)=>section==='overview'||section===id;
   function draw(key:string,items:string[]) {
     setCard(previous=>{
-      let next=Math.floor(Math.random()*items.length);
-      if (items.length>1&&previous===key+':'+items[next]) next=(next+1)%items.length;
+      const next=nextRandomIndex(items.length,items.findIndex(item=>previous===key+':'+item));
       return key+':'+items[next];
     });
   }
   return <>
+    {lesson.playGames&&section==='overview'&&<section className="card">
+      <h2>合作闖關遊戲</h2><div className="actions">
+        <Link className="button" to={`/lessons/${lesson.id}?section=mystery`}>🕵️ 誰是神秘病人？</Link>
+        <Link className="button secondary" to={`/lessons/${lesson.id}?section=physical`}>🚑 醫院緊急任務</Link>
+      </div>
+    </section>}
+    {section==='mystery'&&(lesson.playGames?<MysteryGame key={JSON.stringify(lesson.playGames)} games={lesson.playGames}/>:<p>這一課尚未設定神秘病人遊戲。</p>)}
+    {section==='physical'&&(lesson.playGames?<PhysicalMission key={JSON.stringify(lesson.playGames)} games={lesson.playGames}/>:<p>這一課尚未設定實體任務遊戲。</p>)}
     {show('patterns')&&<>
       <h2>核心句型</h2>
       <div className="grid">{lesson.patterns.map((pattern,index)=>

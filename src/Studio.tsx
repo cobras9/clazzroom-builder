@@ -50,6 +50,7 @@ export default function Studio() {
   const editorRef = useRef<HTMLFormElement>(null);
   const active = workspace.drafts.find(draft=>draft.key===workspace.selected)!;
   const lesson = active.lesson;
+  const activePreviewMode=!lesson.playGames&&['mystery','physical'].includes(previewMode)?'reading':previewMode;
   const validation = useMemo(()=>{
     try {return {lesson:validateLesson(lesson),error:''};}
     catch(error) {return {lesson:null,error:errorText(error)};}
@@ -257,12 +258,14 @@ export default function Studio() {
         {active.rawJson!==null&&<p className="studio-notice">JSON 尚未套用；此處預覽目前表單。</p>}
         {missing>0&&<p className="studio-notice">尚有 {missing} 字未填注音；草稿可留空，正式內容不可。</p>}
         {validation.error?<p role="alert" className="error studio-error">{validation.error}</p>:<>
-          <label>預覽模式<select value={previewMode} onChange={event=>setPreviewMode(event.target.value)}>
+          <label>預覽模式<select value={activePreviewMode} onChange={event=>setPreviewMode(event.target.value)}>
             <option value="reading">課文閱讀</option><option value="lesson">句型與遊戲</option>
+            {lesson.playGames&&<><option value="mystery">神秘病人</option><option value="physical">醫院緊急任務</option></>}
           </select></label>
           <h3>{validation.lesson!.title}</h3>
-          {previewMode==='reading'?<ReadingContent key={active.key} lesson={validation.lesson!} preview/>:
-            <LessonContent key={active.key} lesson={validation.lesson!}/>}
+          {activePreviewMode==='reading'?<ReadingContent key={active.key} lesson={validation.lesson!} preview/>:
+            <LessonContent key={active.key+activePreviewMode} lesson={validation.lesson!}
+              section={activePreviewMode==='mystery'?'mystery':activePreviewMode==='physical'?'physical':'overview'}/>}
         </>}
       </section>
     </div>

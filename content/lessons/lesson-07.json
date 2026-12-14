@@ -771,6 +771,60 @@
       "朋友想去找老師"
     ]
   },
+  "playGames": {
+    "patients": [
+      {
+        "id": "an",
+        "name": {"text":"小安","characters":[{"text":"小","zhuyin":"ㄒㄧㄠˇ"},{"text":"安","zhuyin":"ㄢ"}]},
+        "symptoms": {"text":"頭很痛，喉嚨痛。","characters":[{"text":"頭","zhuyin":"ㄊㄡˊ"},{"text":"很","zhuyin":"ㄏㄣˇ"},{"text":"痛","zhuyin":"ㄊㄨㄥˋ"},{"text":"，","zhuyin":""},{"text":"喉","zhuyin":"ㄏㄡˊ"},{"text":"嚨","zhuyin":"˙ㄌㄨㄥ"},{"text":"痛","zhuyin":"ㄊㄨㄥˋ"},{"text":"。","zhuyin":""}]},
+        "started": {"text":"今天早上","characters":[{"text":"今","zhuyin":"ㄐㄧㄣ"},{"text":"天","zhuyin":"ㄊㄧㄢ"},{"text":"早","zhuyin":"ㄗㄠˇ"},{"text":"上","zhuyin":"ㄕㄤˋ"}]},
+        "clue": {"text":"昨天睡得很晚。","characters":[{"text":"昨","zhuyin":"ㄗㄨㄛˊ"},{"text":"天","zhuyin":"ㄊㄧㄢ"},{"text":"睡","zhuyin":"ㄕㄨㄟˋ"},{"text":"得","zhuyin":"˙ㄉㄜ"},{"text":"很","zhuyin":"ㄏㄣˇ"},{"text":"晚","zhuyin":"ㄨㄢˇ"},{"text":"。","zhuyin":""}]}
+      },
+      {
+        "id": "le",
+        "name": {"text":"小樂","characters":[{"text":"小","zhuyin":"ㄒㄧㄠˇ"},{"text":"樂","zhuyin":"ㄌㄜˋ"}]},
+        "symptoms": {"text":"肚子很痛，很想吐。","characters":[{"text":"肚","zhuyin":"ㄉㄨˋ"},{"text":"子","zhuyin":"˙ㄗ"},{"text":"很","zhuyin":"ㄏㄣˇ"},{"text":"痛","zhuyin":"ㄊㄨㄥˋ"},{"text":"，","zhuyin":""},{"text":"很","zhuyin":"ㄏㄣˇ"},{"text":"想","zhuyin":"ㄒㄧㄤˇ"},{"text":"吐","zhuyin":"ㄊㄨˋ"},{"text":"。","zhuyin":""}]},
+        "started": {"text":"下課的時候","characters":[{"text":"下","zhuyin":"ㄒㄧㄚˋ"},{"text":"課","zhuyin":"ㄎㄜˋ"},{"text":"的","zhuyin":"˙ㄉㄜ"},{"text":"時","zhuyin":"ㄕˊ"},{"text":"候","zhuyin":"ㄏㄡˋ"}]},
+        "clue": {"text":"早上沒有吃早餐。","characters":[{"text":"早","zhuyin":"ㄗㄠˇ"},{"text":"上","zhuyin":"ㄕㄤˋ"},{"text":"沒","zhuyin":"ㄇㄟˊ"},{"text":"有","zhuyin":"ㄧㄡˇ"},{"text":"吃","zhuyin":"ㄔ"},{"text":"早","zhuyin":"ㄗㄠˇ"},{"text":"餐","zhuyin":"ㄘㄢ"},{"text":"。","zhuyin":""}]}
+      },
+      {
+        "id": "yu",
+        "name": {"text":"小雨","characters":[{"text":"小","zhuyin":"ㄒㄧㄠˇ"},{"text":"雨","zhuyin":"ㄩˇ"}]},
+        "symptoms": {"text":"頭有點痛。","characters":[{"text":"頭","zhuyin":"ㄊㄡˊ"},{"text":"有","zhuyin":"ㄧㄡˇ"},{"text":"點","zhuyin":"ㄉㄧㄢˇ"},{"text":"痛","zhuyin":"ㄊㄨㄥˋ"},{"text":"。","zhuyin":""}]},
+        "started": {"text":"今天下午","characters":[{"text":"今","zhuyin":"ㄐㄧㄣ"},{"text":"天","zhuyin":"ㄊㄧㄢ"},{"text":"下","zhuyin":"ㄒㄧㄚˋ"},{"text":"午","zhuyin":"ㄨˇ"}]},
+        "clue": {"text":"昨天一直玩遊戲。","characters":[{"text":"昨","zhuyin":"ㄗㄨㄛˊ"},{"text":"天","zhuyin":"ㄊㄧㄢ"},{"text":"一","zhuyin":"ㄧ"},{"text":"直","zhuyin":"ㄓˊ"},{"text":"玩","zhuyin":"ㄨㄢˊ"},{"text":"遊","zhuyin":"ㄧㄡˊ"},{"text":"戲","zhuyin":"ㄒㄧˋ"},{"text":"。","zhuyin":""}]}
+      },
+      {
+        "id": "guang",
+        "name": {"text":"小光","characters":[{"text":"小","zhuyin":"ㄒㄧㄠˇ"},{"text":"光","zhuyin":"ㄍㄨㄤ"}]},
+        "symptoms": {"text":"喉嚨有點痛。","characters":[{"text":"喉","zhuyin":"ㄏㄡˊ"},{"text":"嚨","zhuyin":"˙ㄌㄨㄥ"},{"text":"有","zhuyin":"ㄧㄡˇ"},{"text":"點","zhuyin":"ㄉㄧㄢˇ"},{"text":"痛","zhuyin":"ㄊㄨㄥˋ"},{"text":"。","zhuyin":""}]},
+        "started": {"text":"上課的時候","characters":[{"text":"上","zhuyin":"ㄕㄤˋ"},{"text":"課","zhuyin":"ㄎㄜˋ"},{"text":"的","zhuyin":"˙ㄉㄜ"},{"text":"時","zhuyin":"ㄕˊ"},{"text":"候","zhuyin":"ㄏㄡˋ"}]},
+        "clue": {"text":"昨天說了很多話。","characters":[{"text":"昨","zhuyin":"ㄗㄨㄛˊ"},{"text":"天","zhuyin":"ㄊㄧㄢ"},{"text":"說","zhuyin":"ㄕㄨㄛ"},{"text":"了","zhuyin":"˙ㄌㄜ"},{"text":"很","zhuyin":"ㄏㄣˇ"},{"text":"多","zhuyin":"ㄉㄨㄛ"},{"text":"話","zhuyin":"ㄏㄨㄚˋ"},{"text":"。","zhuyin":""}]}
+      }
+    ],
+    "helpers": [
+      {"text":"老師","characters":[{"text":"老","zhuyin":"ㄌㄠˇ"},{"text":"師","zhuyin":"ㄕ"}]},
+      {"text":"媽媽","characters":[{"text":"媽","zhuyin":"ㄇㄚ"},{"text":"媽","zhuyin":"˙ㄇㄚ"}]},
+      {"text":"朋友","characters":[{"text":"朋","zhuyin":"ㄆㄥˊ"},{"text":"友","zhuyin":"ㄧㄡˇ"}]},
+      {"text":"護士","characters":[{"text":"護","zhuyin":"ㄏㄨˋ"},{"text":"士","zhuyin":"ㄕˋ"}]}
+    ],
+    "mystery": {
+      "seconds": 60,
+      "stages": [
+        {"title":"問診","prompt":{"text":"你怎麼了？還有呢？","characters":[{"text":"你","zhuyin":"ㄋㄧˇ"},{"text":"怎","zhuyin":"ㄗㄣˇ"},{"text":"麼","zhuyin":"˙ㄇㄜ"},{"text":"了","zhuyin":"˙ㄌㄜ"},{"text":"？","zhuyin":""},{"text":"還","zhuyin":"ㄏㄞˊ"},{"text":"有","zhuyin":"ㄧㄡˇ"},{"text":"呢","zhuyin":"˙ㄋㄜ"},{"text":"？","zhuyin":""}]}},
+        {"title":"傳話","prompt":{"text":"他說……。","characters":[{"text":"他","zhuyin":"ㄊㄚ"},{"text":"說","zhuyin":"ㄕㄨㄛ"},{"text":"…","zhuyin":""},{"text":"…","zhuyin":""},{"text":"。","zhuyin":""}]}},
+        {"title":"推理","prompt":{"text":"他好像……。為什麼？因為……。","characters":[{"text":"他","zhuyin":"ㄊㄚ"},{"text":"好","zhuyin":"ㄏㄠˇ"},{"text":"像","zhuyin":"ㄒㄧㄤˋ"},{"text":"…","zhuyin":""},{"text":"…","zhuyin":""},{"text":"。","zhuyin":""},{"text":"為","zhuyin":"ㄨㄟˋ"},{"text":"什","zhuyin":"ㄕㄣˊ"},{"text":"麼","zhuyin":"˙ㄇㄜ"},{"text":"？","zhuyin":""},{"text":"因","zhuyin":"ㄧㄣ"},{"text":"為","zhuyin":"ㄨㄟˋ"},{"text":"…","zhuyin":""},{"text":"…","zhuyin":""},{"text":"。","zhuyin":""}]}}
+      ]
+    },
+    "physical": {
+      "seconds": 900,
+      "stations": [
+        {"title":"找病人並問診","prompt":{"text":"你怎麼了？","characters":[{"text":"你","zhuyin":"ㄋㄧˇ"},{"text":"怎","zhuyin":"ㄗㄣˇ"},{"text":"麼","zhuyin":"˙ㄇㄜ"},{"text":"了","zhuyin":"˙ㄌㄜ"},{"text":"？","zhuyin":""}]}},
+        {"title":"找幫手並說陪同句","prompt":{"text":"我陪你去找老師。媽媽陪他去看醫生。","characters":[{"text":"我","zhuyin":"ㄨㄛˇ"},{"text":"陪","zhuyin":"ㄆㄟˊ"},{"text":"你","zhuyin":"ㄋㄧˇ"},{"text":"去","zhuyin":"ㄑㄩˋ"},{"text":"找","zhuyin":"ㄓㄠˇ"},{"text":"老","zhuyin":"ㄌㄠˇ"},{"text":"師","zhuyin":"ㄕ"},{"text":"。","zhuyin":""},{"text":"媽","zhuyin":"ㄇㄚ"},{"text":"媽","zhuyin":"˙ㄇㄚ"},{"text":"陪","zhuyin":"ㄆㄟˊ"},{"text":"他","zhuyin":"ㄊㄚ"},{"text":"去","zhuyin":"ㄑㄩˋ"},{"text":"看","zhuyin":"ㄎㄢˋ"},{"text":"醫","zhuyin":"ㄧ"},{"text":"生","zhuyin":"ㄕㄥ"},{"text":"。","zhuyin":""}]}},
+        {"title":"向老師報告","prompt":{"text":"老師，他說他的肚子很痛。他好像生病了。","characters":[{"text":"老","zhuyin":"ㄌㄠˇ"},{"text":"師","zhuyin":"ㄕ"},{"text":"，","zhuyin":""},{"text":"他","zhuyin":"ㄊㄚ"},{"text":"說","zhuyin":"ㄕㄨㄛ"},{"text":"他","zhuyin":"ㄊㄚ"},{"text":"的","zhuyin":"˙ㄉㄜ"},{"text":"肚","zhuyin":"ㄉㄨˋ"},{"text":"子","zhuyin":"˙ㄗ"},{"text":"很","zhuyin":"ㄏㄣˇ"},{"text":"痛","zhuyin":"ㄊㄨㄥˋ"},{"text":"。","zhuyin":""},{"text":"他","zhuyin":"ㄊㄚ"},{"text":"好","zhuyin":"ㄏㄠˇ"},{"text":"像","zhuyin":"ㄒㄧㄤˋ"},{"text":"生","zhuyin":"ㄕㄥ"},{"text":"病","zhuyin":"ㄅㄧㄥˋ"},{"text":"了","zhuyin":"˙ㄌㄜ"},{"text":"。","zhuyin":""}]}}
+      ]
+    }
+  },
   "quiz": [
     {
       "question": "東明怎麼了？",

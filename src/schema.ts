@@ -2,12 +2,30 @@ import { z } from 'zod';
 import {isHanzi, parseZhuyin} from './zhuyin';
 export const CharacterSchema = z.object({text:z.string().refine(text=>Array.from(text).length===1,'Each annotation must contain exactly one character'),zhuyin:z.string()});
 export const LineSchema = z.object({speaker:z.string().min(1),text:z.string().min(1),characters:z.array(CharacterSchema).min(1)});
+const GameTextSchema = LineSchema.omit({speaker:true});
+const GameStepSchema = z.object({
+  title:z.string().trim().min(1),prompt:GameTextSchema
+});
+export const PlayGamesSchema = z.object({
+  patients:z.array(z.object({
+    id:z.string().regex(/^[a-z0-9-]+$/),
+    name:GameTextSchema,symptoms:GameTextSchema,started:GameTextSchema,clue:GameTextSchema
+  })).min(3),
+  helpers:z.array(GameTextSchema).min(1),
+  mystery:z.object({seconds:z.number().int().min(10).max(1200),stages:z.array(GameStepSchema).length(3)}),
+  physical:z.object({seconds:z.number().int().min(10).max(1200),stations:z.array(GameStepSchema).length(3)})
+}).superRefine((games,context)=>{
+  if(new Set(games.patients.map(patient=>patient.id)).size!==games.patients.length) {
+    context.addIssue({code:'custom',path:['patients'],message:'Patient IDs must be unique'});
+  }
+});
 export const LessonDraftSchema = z.object({
   id:z.string(),lesson:z.number(),title:z.string(),status:z.enum(['draft','published']),
   sessions:z.number(),patterns:z.array(z.string()),
   lines:z.array(z.object({speaker:z.string(),text:z.string(),characters:z.array(CharacterSchema)})),
   activities:z.record(z.string(),z.array(z.string())),
-  quiz:z.array(z.object({question:z.string(),answer:z.string()}))
+  quiz:z.array(z.object({question:z.string(),answer:z.string()})),
+  playGames:PlayGamesSchema.optional()
 });
 const nonempty = z.string().trim().min(1);
 export const LessonSchema = LessonDraftSchema.extend({
@@ -18,23 +36,40 @@ export const LessonSchema = LessonDraftSchema.extend({
   quiz:z.array(z.object({question:nonempty,answer:nonempty}))
 });
 export type Lesson=z.infer<typeof LessonSchema>;
+export type GameText=z.infer<typeof GameTextSchema>;
+export type PlayGames=z.infer<typeof PlayGamesSchema>;
+export function validateAnnotatedText(line:GameText,context:string,published:boolean) {
+  if(line.characters.map(c=>c.text).join('')!==line.text)throw new Error(`${context}: 注音字元與課文不一致`);
+  for (const character of line.characters) {
+    if (isHanzi(character.text)) {
+      if (!character.zhuyin) {
+        if (published) throw new Error(`${context}: Missing Zhuyin for ${character.text}`);
+      } else {
+        try {parseZhuyin(character.zhuyin);}
+        catch (error) {throw new Error(`${context}, ${character.text}: ${String(error)}`);}
+      }
+    } else if (character.zhuyin) {
+      throw new Error(`${context}: Punctuation must not have Zhuyin (${character.text})`);
+    }
+  }
+}
 export function validateLesson(value:unknown):Lesson {
   const lesson=LessonSchema.parse(value);
   lesson.lines.forEach((line, index)=>{
     const context = `${lesson.id}, line ${index+1}`;
-    if(line.characters.map(c=>c.text).join('')!==line.text)throw new Error(`${context}: 注音字元與課文不一致`);
-    for (const character of line.characters) {
-      if (isHanzi(character.text)) {
-        if (!character.zhuyin) {
-          if (lesson.status==='published') throw new Error(`${context}: Missing Zhuyin for ${character.text}`);
-        } else {
-          try {parseZhuyin(character.zhuyin);}
-          catch (error) {throw new Error(`${context}, ${character.text}: ${String(error)}`);}
-        }
-      } else if (character.zhuyin) {
-        throw new Error(`${context}: Punctuation must not have Zhuyin (${character.text})`);
-      }
-    }
+    validateAnnotatedText(line,context,lesson.status==='published');
   });
+  if(lesson.playGames) {
+    const games=lesson.playGames;
+    games.patients.forEach(patient=>{
+      for(const field of ['name','symptoms','started','clue'] as const) {
+        validateAnnotatedText(patient[field],`${lesson.id}, patient ${patient.id}, ${field}`,lesson.status==='published');
+      }
+    });
+    games.helpers.forEach((text,index)=>validateAnnotatedText(text,`${lesson.id}, helper ${index+1}`,lesson.status==='published'));
+    for(const [mode,steps] of [['mystery',games.mystery.stages],['physical',games.physical.stations]] as const) {
+      steps.forEach((step,index)=>validateAnnotatedText(step.prompt,`${lesson.id}, ${mode} ${index+1}`,lesson.status==='published'));
+    }
+  }
   return lesson;
 }
