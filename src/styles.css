@@ -63,3 +63,22 @@ select:focus-visible,summary:focus-visible{outline:3px solid orange;outline-offs
 .sentence-result{min-height:28px;font-weight:700}
 @media(max-width:780px){.lesson-shell{display:block}.lesson-nav{position:static;margin-bottom:16px;padding:10px}.lesson-nav-title{display:none}.lesson-nav ul{flex-direction:row;overflow-x:auto;gap:6px}.lesson-nav li{flex:none}.lesson-nav>a{display:inline-block}.lesson-nav ul a{white-space:nowrap}}
 @media print{.lesson-nav{display:none}.lesson-shell{display:block}}
+.play-game{--hanzi-size:40px}
+.play-game .actions{margin:12px 0}
+.game-options{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0}
+.game-options label{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.game-options select{font:inherit;max-width:100%;min-height:44px;padding:8px;border:1px solid #8793a5;border-radius:8px;background:white;color:#25364b}
+.game-timer{border:2px solid #2376b8;border-radius:14px;padding:12px;margin:16px 0}
+.game-timer [role=timer]{font-size:32px;font-weight:800;margin:0;font-variant-numeric:tabular-nums}
+.patient-card{background:#f1f7ff;border:2px solid #8fb6db;border-radius:14px;padding:14px;margin:16px 0}
+.patient-card>div{margin:12px 0}
+.patient-card .sentence{margin-top:6px}
+.secret-placeholder{border:2px dashed #8793a5;padding:24px;border-radius:14px}
+.game-steps{padding-left:24px}
+.game-steps li{padding:10px 8px;border-left:3px solid #cad6e4;margin-bottom:10px}
+.game-steps li[aria-current=step]{border-color:#2376b8;background:#f1f7ff}
+.game-steps h3{margin:0}
+.game-reward{font-size:24px;font-weight:800;color:#185a42}
+.game-safety{background:#fff3d6;padding:12px;border-radius:10px}
+.play-game summary{cursor:pointer;min-height:44px;padding:10px}
+@media(max-width:480px){.play-game{--hanzi-size:36px}.game-options{display:block}.game-options button{margin-top:12px}.game-steps{padding-left:18px}}
