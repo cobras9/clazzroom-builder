@@ -4,9 +4,17 @@ export const CharacterSchema = z.object({text:z.string().refine(text=>Array.from
 export const LineSchema = z.object({speaker:z.string().min(1),text:z.string().min(1),characters:z.array(CharacterSchema).min(1)});
 const GameTextSchema = LineSchema.omit({speaker:true});
 const GameStepSchema = z.object({
-  title:z.string().trim().min(1),prompt:GameTextSchema
+  title:z.string().trim().min(1),prompt:GameTextSchema,titleText:GameTextSchema.optional()
+});
+const ScenarioPresentationSchema=z.object({
+  titles:z.object({mystery:GameTextSchema,physical:GameTextSchema}),
+  fields:z.array(GameTextSchema).length(4),
+  intro:GameTextSchema,safety:GameTextSchema,ready:GameTextSchema,
+  complete:GameTextSchema,expiry:GameTextSchema,
+  levels:z.array(GameTextSchema).length(3)
 });
 export const BoardGameSchema = z.object({
+  title:GameTextSchema.optional(),
   rounds:z.number().int().min(1).max(10),
   spaces:z.array(z.string()).min(6).max(24),
   tasks:z.array(z.object({
@@ -29,6 +37,8 @@ export const BoardGameSchema = z.object({
   });
 });
 export const PlayGamesSchema = z.object({
+  modes:z.array(z.enum(['mystery','physical'])).min(1).optional(),
+  presentation:ScenarioPresentationSchema.optional(),
   patients:z.array(z.object({
     id:z.string().regex(/^[a-z0-9-]+$/),
     name:GameTextSchema,symptoms:GameTextSchema,started:GameTextSchema,clue:GameTextSchema
@@ -62,6 +72,13 @@ export type Lesson=z.infer<typeof LessonSchema>;
 export type GameText=z.infer<typeof GameTextSchema>;
 export type PlayGames=z.infer<typeof PlayGamesSchema>;
 export type BoardGame=z.infer<typeof BoardGameSchema>;
+export function hasScenarioGame(lesson:Lesson,mode:'mystery'|'physical') {
+  return !!lesson.playGames&&(!lesson.playGames.modes||lesson.playGames.modes.includes(mode));
+}
+export function scenarioGameTitle(lesson:Lesson,mode:'mystery'|'physical') {
+  return lesson.playGames?.presentation?.titles[mode].text??
+    (mode==='mystery'?'🕵️ 誰是神秘病人？':'🚑 醫院緊急任務');
+}
 export function validateAnnotatedText(line:GameText,context:string,published:boolean) {
   if(line.characters.map(c=>c.text).join('')!==line.text)throw new Error(`${context}: 注音字元與課文不一致`);
   for (const character of line.characters) {
@@ -85,6 +102,12 @@ export function validateLesson(value:unknown):Lesson {
   });
   if(lesson.playGames) {
     const games=lesson.playGames;
+    if(games.presentation) {
+      const p=games.presentation;
+      for(const text of [...Object.values(p.titles),...p.fields,p.intro,p.safety,p.ready,p.complete,p.expiry,...p.levels]) {
+        validateAnnotatedText(text,`${lesson.id}, game presentation`,lesson.status==='published');
+      }
+    }
     games.patients.forEach(patient=>{
       for(const field of ['name','symptoms','started','clue'] as const) {
         validateAnnotatedText(patient[field],`${lesson.id}, patient ${patient.id}, ${field}`,lesson.status==='published');
@@ -92,12 +115,16 @@ export function validateLesson(value:unknown):Lesson {
     });
     games.helpers.forEach((text,index)=>validateAnnotatedText(text,`${lesson.id}, helper ${index+1}`,lesson.status==='published'));
     for(const [mode,steps] of [['mystery',games.mystery.stages],['physical',games.physical.stations]] as const) {
-      steps.forEach((step,index)=>validateAnnotatedText(step.prompt,`${lesson.id}, ${mode} ${index+1}`,lesson.status==='published'));
+      steps.forEach((step,index)=>{
+        validateAnnotatedText(step.prompt,`${lesson.id}, ${mode} ${index+1}`,lesson.status==='published');
+        if(step.titleText)validateAnnotatedText(step.titleText,`${lesson.id}, ${mode} title ${index+1}`,lesson.status==='published');
+      });
     }
   }
   if(lesson.boardGame)for(const [field,text] of Object.entries(lesson.boardGame.guide)) {
     validateAnnotatedText(text,`${lesson.id}, board guide ${field}`,lesson.status==='published');
   }
+  if(lesson.boardGame?.title)validateAnnotatedText(lesson.boardGame.title,`${lesson.id}, board title`,lesson.status==='published');
   lesson.boardGame?.tasks.forEach(task=>{
     validateAnnotatedText(task.title,`${lesson.id}, board ${task.id}, title`,lesson.status==='published');
     for(const field of ['prompts','examples'] as const) {

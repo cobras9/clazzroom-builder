@@ -80,6 +80,8 @@ select:focus-visible,summary:focus-visible{outline:3px solid orange;outline-offs
 .game-steps h3{margin:0}
 .game-reward{font-size:24px;font-weight:800;color:#185a42}
 .game-safety{background:#fff3d6;padding:12px;border-radius:10px}
+.game-clock{display:flex;align-items:center;gap:8px;font-size:28px;font-weight:800}
+.game-clock .sentence{--hanzi-size:28px;--zhuyin-size:14px}
 .play-game summary{cursor:pointer;min-height:44px;padding:10px}
 @media(max-width:480px){.play-game{--hanzi-size:36px}.game-options{display:block}.game-options button{margin-top:12px}.game-steps{padding-left:18px}}
 .board-setup{display:grid;gap:12px;max-width:480px}

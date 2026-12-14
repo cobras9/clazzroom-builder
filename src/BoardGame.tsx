@@ -99,8 +99,8 @@ export function PlaygroundBoard({game,random=Math.random}:{game:BoardGame;random
   const [playing,setPlaying]=useState<string[]|null>(null);
   const [error,setError]=useState('');
   const [zhuyin,setZhuyin]=useState(true);
-  return <article className="card play-game board-game" aria-label="遊戲大富翁">
-    <h2>🎲 遊戲大富翁 Playground Adventure</h2>
+  return <article className="card play-game board-game" aria-label={game.title?.text??'遊戲大富翁'}>
+    <h2>{game.title?<Text text={game.title} visible={zhuyin}/>:'🎲 遊戲大富翁 Playground Adventure'}</h2>
     <Text text={game.guide.intro} visible={zhuyin}/>
     <div className="game-safety"><Text text={game.guide.safety} visible={zhuyin}/></div>
     {playing?<Round game={game} names={playing} random={random} zhuyin={zhuyin} setZhuyin={setZhuyin} onSetup={()=>{setPlaying(null);setError('');}}/>:
