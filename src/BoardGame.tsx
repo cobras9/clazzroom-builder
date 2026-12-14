@@ -4,6 +4,7 @@ import {ZhuyinText} from './ZhuyinText';
 import {nextRandomIndex} from './gameRandom';
 import {advanceBoard,createBoardState,type BoardState,type BoardAction} from './boardState';
 import {createTeamTurns} from './teamTurns';
+import {UiText} from './UiText';
 
 function Text({text,visible}:{text:GameText;visible:boolean}) {
   return <ZhuyinText line={{speaker:'',...text}} visible={visible}/>;
@@ -38,10 +39,17 @@ function Round({game,names,random,onSetup,zhuyin,setZhuyin}:{game:BoardGame;name
   },[pending,finished]);
   return <>
     <div className="game-options">
-      <label>遊戲難度 <select value={difficulty} disabled={!!pending} onChange={event=>setDifficulty(Number(event.target.value))}>
-        <option value="0">Level 1：說一句</option><option value="1">Level 2：加細節</option><option value="2">Level 3：加比較或轉折</option>
-      </select></label>
-      <button type="button" className="secondary" aria-pressed={zhuyin} onClick={()=>setZhuyin(!zhuyin)}>{zhuyin?'隱藏注音':'顯示注音'}</button>
+      {game.title?<>
+        <label>🎚️ Level <select aria-label="遊戲難度" value={difficulty} disabled={!!pending} onChange={event=>setDifficulty(Number(event.target.value))}>
+          {[0,1,2].map(level=><option key={level} value={level}>Level {level+1}</option>)}
+        </select></label>
+        <button type="button" className="secondary" aria-label={zhuyin?'隱藏注音':'顯示注音'} aria-pressed={zhuyin} onClick={()=>setZhuyin(!zhuyin)}>ㄅㄆㄇ {zhuyin?'✓':'✗'}</button>
+      </>:<>
+        <label>遊戲難度 <select value={difficulty} disabled={!!pending} onChange={event=>setDifficulty(Number(event.target.value))}>
+          <option value="0">Level 1：說一句</option><option value="1">Level 2：加細節</option><option value="2">Level 3：加比較或轉折</option>
+        </select></label>
+        <button type="button" className="secondary" aria-pressed={zhuyin} onClick={()=>setZhuyin(!zhuyin)}>{zhuyin?'隱藏注音':'顯示注音'}</button>
+      </>}
     </div>
     <div className="board-turn" ref={turnRef} tabIndex={-1}
       aria-label={finished?`${game.rounds} 回合完成`:`第 ${turns.round}/${game.rounds} 回合，輪到 ${turns.teams[turns.active].name}`}>
@@ -54,9 +62,9 @@ function Round({game,names,random,onSetup,zhuyin,setZhuyin}:{game:BoardGame;name
       <strong>{team.name}</strong><span aria-label={`${team.score} 顆星，第 ${positions[index]+1} 格`}>⭐ {team.score} · 📍 {positions[index]+1}</span>
     </li>)}</ul>
     <div className="actions">
-      <button type="button" ref={dieRef} disabled={!!pending||finished} onClick={()=>dispatch({type:'roll',die:nextRandomIndex(6,-1,random)+1})}>🎲 擲骰</button>
-      <button type="button" className="secondary" onClick={()=>dispatch({type:'reset'})}>重設遊戲</button>
-      <button type="button" className="secondary" onClick={onSetup}>重新設定隊伍</button>
+      <button type="button" ref={dieRef} disabled={!!pending||finished} aria-label="🎲 擲骰" onClick={()=>dispatch({type:'roll',die:nextRandomIndex(6,-1,random)+1})}>🎲 {game.title?<UiText text="擲骰" visible={zhuyin}/>:'擲骰'}</button>
+      <button type="button" className="secondary" aria-label="重設遊戲" onClick={()=>dispatch({type:'reset'})}>{game.title?<>🔄 <UiText text="再玩一次" visible={zhuyin}/></>:'重設遊戲'}</button>
+      <button type="button" className="secondary" aria-label="重新設定隊伍" onClick={onSetup}>{game.title?<>👥 <UiText text="換隊" visible={zhuyin}/></>:'重新設定隊伍'}</button>
     </div>
     <div role="status" className="game-reward board-status">
       {finished?<Text text={game.guide.finished} visible={zhuyin}/>:<>
@@ -70,12 +78,12 @@ function Round({game,names,random,onSetup,zhuyin,setZhuyin}:{game:BoardGame;name
       <h3 aria-label={`骰子 ${pending.die}，第 ${pending.to+1} 格，${task.title.text}`}>🎲 {pending.die} → 📍 {pending.to+1} · {task.icon}</h3>
       <Text text={task.title} visible={zhuyin}/>
       <Text text={task.prompts[difficulty]} visible={zhuyin}/>
-      <details><summary>老師示例／需要時看提示</summary><Text text={task.examples[difficulty]} visible={zhuyin}/></details>
+      <details><summary>{game.title?<>💡 <UiText text="看看老師說" visible={zhuyin}/></>:'老師示例／需要時看提示'}</summary><Text text={task.examples[difficulty]} visible={zhuyin}/></details>
       <Text text={game.guide.taskNote} visible={zhuyin}/>
       <p>⭐ +{task.stars}</p>
       <div className="actions">
-        <button type="button" onClick={()=>dispatch({type:'resolve',success:true,stars:task.stars})}>老師確認：完成</button>
-        <button type="button" className="secondary" onClick={()=>dispatch({type:'resolve',success:false,stars:0})}>再試一次（留在原地）</button>
+        <button type="button" aria-label="老師確認：完成" onClick={()=>dispatch({type:'resolve',success:true,stars:task.stars})}>{game.title?<>✅ <UiText text="老師說完成" visible={zhuyin}/></>:'老師確認：完成'}</button>
+        <button type="button" className="secondary" aria-label="再試一次（留在原地）" onClick={()=>dispatch({type:'resolve',success:false,stars:0})}>{game.title?<>↩️ <UiText text="再試一次" visible={zhuyin}/></>:'再試一次（留在原地）'}</button>
       </div>
     </section>}
     <ol className="board-spaces" aria-label="遊戲棋盤">{game.spaces.map((id,index)=>{
@@ -109,14 +117,14 @@ export function PlaygroundBoard({game,random=Math.random}:{game:BoardGame;random
         try {const turns=createTeamTurns(names.slice(0,count));setPlaying(turns.teams.map(team=>team.name));setError('');}
         catch(error) {setError(String(error));}
       }}>
-        <label>隊伍數量 <select value={count} onChange={event=>setCount(Number(event.target.value))}>
-          {[2,3,4].map(number=><option value={number} key={number}>{number} 隊</option>)}
+        <label>{game.title?<>👥 <UiText text="隊" visible={zhuyin}/></>:'隊伍數量'} <select aria-label="隊伍數量" value={count} onChange={event=>setCount(Number(event.target.value))}>
+          {[2,3,4].map(number=><option value={number} key={number}>{game.title?`👥 ${number}`:`${number} 隊`}</option>)}
         </select></label>
-        {names.slice(0,count).map((name,index)=><label key={index}>第 {index+1} 隊名稱
-          <input value={name} maxLength={24} required onChange={event=>setNames(current=>current.map((value,i)=>i===index?event.target.value:value))}/>
+        {names.slice(0,count).map((name,index)=><label key={index}>{game.title?<span>👥 {index+1}</span>:`第 ${index+1} 隊名稱`}
+          <input aria-label={`第 ${index+1} 隊名稱`} value={name} maxLength={24} required onChange={event=>setNames(current=>current.map((value,i)=>i===index?event.target.value:value))}/>
         </label>)}
         {error&&<p role="alert" className="error">{error}</p>}
-        <button type="submit">開始棋盤遊戲</button>
+        <button type="submit" aria-label="開始棋盤遊戲">{game.title?<>▶️ <UiText text="開始遊戲" visible={zhuyin}/></>:'開始棋盤遊戲'}</button>
       </form>}
   </article>;
 }

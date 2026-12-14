@@ -28,3 +28,9 @@ it('retains contextual readings in new task text',()=>{
   const twelve=validateLesson(lessons[3]);
   for(const card of twelve.playGames!.patients)expect(card.symptoms.characters.find(c=>c.text==='上')!.zhuyin).toBe('ㄕㄤˋ');
 });
+it('annotates new-game controls only with reviewed readings',async()=>{
+  const {uiText}=await import('../src/UiText');
+  expect(uiText('這張卡三站都完成了').characters.every(c=>c.zhuyin)).toBe(true);
+  expect(uiText('看看老師說').characters.map(c=>c.zhuyin)).toEqual(['ㄎㄢˋ','ㄎㄢˋ','ㄌㄠˇ','ㄕ','ㄕㄨㄛ']);
+  expect(()=>uiText('病人')).toThrow('Missing reviewed UI reading');
+});

@@ -2,6 +2,27 @@ import {expect,test} from '@playwright/test';
 import {readFileSync} from 'node:fs';
 import {validateLesson} from '../../src/schema';
 
+// Every visible Han character in a new game must carry Zhuyin; teacher-typed team names are the only exception.
+async function expectFullyAnnotated(game:import('@playwright/test').Locator) {
+  const bare=await game.evaluate(root=>{
+    const han=/\p{Script=Han}/u;
+    const found:string[]=[];
+    for(const glyph of root.querySelectorAll('.glyph'))
+      if(han.test(glyph.querySelector('.hanzi')?.textContent??'')&&!glyph.querySelector('.bopo'))found.push('no bopo: '+glyph.textContent);
+    const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+    for(let node=walker.nextNode();node;node=walker.nextNode()) {
+      const parent=node.parentElement!;
+      if(parent.closest('.glyph,option,.team-scores strong,.board-turn strong,.board-status strong,.board-tokens,.pending-token'))continue;
+      if(parent.closest('details:not([open]) > :not(summary)'))continue;
+      if(!(parent as HTMLElement).offsetParent&&getComputedStyle(parent).position!=='fixed')continue;
+      if(han.test(node.textContent??''))found.push(node.textContent!.trim());
+    }
+    return found;
+  });
+  expect(bare).toEqual([]);
+  expect(await game.innerText()).not.toContain('病人');
+}
+
 const lessons=[9,10,11,12].map(n=>validateLesson(JSON.parse(readFileSync(`content/lessons/lesson-${String(n).padStart(2,'0')}.json`,'utf8'))));
 test.beforeEach(async({page})=>{
   await page.addInitScript(()=>{Math.random=()=>0;});
@@ -15,11 +36,13 @@ for(const lesson of lessons) {
       await page.getByRole('navigation',{name:`第 ${lesson.lesson} 課目錄`}).getByRole('link',{name:title,exact:true}).click();
       const game=page.getByRole('article',{name:title,exact:true});
       await expect(game).toBeVisible();
+      await expectFullyAnnotated(game);
       const titleText=game.locator('h2 .glyph');
       expect(await titleText.count()).toBeGreaterThan(0);
       await expect(game.locator('h2 .bopo')).toHaveCount(await titleText.count());
       if(mode==='board') {
         await game.getByRole('button',{name:'開始棋盤遊戲',exact:true}).click();
+        await expectFullyAnnotated(game);
         await game.getByRole('button',{name:'🎲 擲骰',exact:true}).focus();
         await page.keyboard.press('Enter');
         const task=game.getByRole('region',{name:'本回合任務'});
@@ -30,8 +53,9 @@ for(const lesson of lessons) {
         await expect(scores.first()).toContainText('⭐ 0 · 📍 1');
         await game.getByLabel('遊戲難度').selectOption('2');
         await game.getByRole('button',{name:'🎲 擲骰',exact:true}).click();
-        await task.getByText('老師示例／需要時看提示',{exact:true}).click();
+        await task.locator('summary').click();
         await expect(task.getByRole('group',{name:lesson.boardGame!.tasks[1].examples[2].text,exact:true})).toBeVisible();
+        await expectFullyAnnotated(game);
         await game.screenshot({path:`test-results/${lesson.id}-games-${info.project.name}.png`});
         await task.getByRole('button',{name:'老師確認：完成',exact:true}).click();
         await expect(scores.nth(1)).toContainText('⭐ 1 · 📍 2');
@@ -45,6 +69,7 @@ for(const lesson of lessons) {
         await game.getByRole('button',{name:'顯示任務資料',exact:true}).click();
         await expect(card.getByRole('group',{name:lesson.playGames!.patients[0].clue.text,exact:true})).toBeVisible();
         await expect(game.getByRole('button',{name:`老師確認：完成${lesson.playGames!.mystery.stages[0].title}`,exact:true})).toBeDisabled();
+        await expectFullyAnnotated(game);
         await game.screenshot({path:`test-results/${lesson.id}-games-${info.project.name}.png`});
         await game.getByRole('button',{name:'隱藏任務資料',exact:true}).click();
         await expect(card).toHaveCount(0);
@@ -55,6 +80,8 @@ for(const lesson of lessons) {
         await game.getByRole('button',{name:'重設倒數',exact:true}).click();
         for(const step of lesson.playGames!.mystery.stages)await game.getByRole('button',{name:`老師確認：完成${step.title}`,exact:true}).click();
         await expect(game.getByRole('status')).toContainText('⭐ 1');
+        await expect(game.getByRole('button',{name:'本輪已完成',exact:true})).toBeDisabled();
+        await expectFullyAnnotated(game);
         await game.getByRole('button',{name:'🔄 下一張卡',exact:true}).click();
         await expect(card).toHaveCount(0);
         await game.getByRole('button',{name:'顯示任務資料',exact:true}).click();
@@ -62,6 +89,8 @@ for(const lesson of lessons) {
       } else {
         await game.getByRole('button',{name:'🎲 產生任務',exact:true}).click();
         await expect(game.getByRole('region',{name:'任務資料'})).toBeVisible();
+        await game.locator('details summary').click();
+        await expectFullyAnnotated(game);
         await game.getByRole('button',{name:'開始倒數',exact:true}).click();
         await page.clock.runFor(1000);
         await game.getByRole('button',{name:'暫停倒數',exact:true}).click();
@@ -74,6 +103,8 @@ for(const lesson of lessons) {
         }
         await expect(game.getByRole('status')).toContainText('🏅 9/9');
         await expect(game.getByRole('group',{name:lesson.playGames!.presentation!.complete.text,exact:true})).toBeVisible();
+        await expect(game.getByRole('button',{name:'這張卡三站都完成了',exact:true})).toBeDisabled();
+        await expectFullyAnnotated(game);
         await game.getByRole('button',{name:'🔄 產生下一組任務',exact:true}).click();
         await expect(game.getByRole('status')).toContainText('🏅 0/9');
       }
