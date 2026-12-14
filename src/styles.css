@@ -85,7 +85,9 @@ select:focus-visible,summary:focus-visible{outline:3px solid orange;outline-offs
 .board-setup{display:grid;gap:12px;max-width:480px}
 .board-setup label{display:flex;flex-direction:column;gap:6px}
 .board-setup input,.board-setup select{font:inherit;min-height:44px;width:100%;min-width:0;padding:8px;border:1px solid #8793a5;border-radius:8px}
-.board-turn{font-size:26px;font-weight:800}
+.board-turn{font-size:26px;font-weight:800;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.board-turn .sentence{display:inline-flex;--hanzi-size:34px}
+.board-status{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
 .team-scores{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .team-scores>li{border:2px solid #cad6e4;border-radius:12px;padding:12px;display:flex;flex-direction:column;overflow-wrap:anywhere}
 .team-scores>li[aria-current=true]{border-color:#2376b8;background:#f1f7ff}

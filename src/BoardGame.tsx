@@ -9,9 +9,14 @@ function Text({text,visible}:{text:GameText;visible:boolean}) {
   return <ZhuyinText line={{speaker:'',...text}} visible={visible}/>;
 }
 
-function Round({game,names,random,onSetup}:{game:BoardGame;names:string[];random:()=>number;onSetup:()=>void}) {
+const UI_READINGS:Record<string,string>={第:'ㄉㄧˋ',回:'ㄏㄨㄟˊ',合:'ㄏㄜˊ',輪:'ㄌㄨㄣˊ',到:'ㄉㄠˋ'};
+function ui(text:string):GameText {
+  return {text,characters:[...text].map(character=>({text:character,zhuyin:UI_READINGS[character]??''}))};
+}
+
+function Round({game,names,random,onSetup,zhuyin,setZhuyin}:{game:BoardGame;names:string[];random:()=>number;onSetup:()=>void;
+  zhuyin:boolean;setZhuyin:(value:boolean)=>void}) {
   const [difficulty,setDifficulty]=useState(0);
-  const [zhuyin,setZhuyin]=useState(true);
   const [state,dispatch]=useReducer((state:BoardState,action:BoardAction|{type:'reset'})=>
     action.type==='reset'?createBoardState(names):advanceBoard(state,action,game.spaces.length,game.rounds),names,createBoardState);
   const {turns,pending,positions}=state;
@@ -38,22 +43,36 @@ function Round({game,names,random,onSetup}:{game:BoardGame;names:string[];random
       </select></label>
       <button type="button" className="secondary" aria-pressed={zhuyin} onClick={()=>setZhuyin(!zhuyin)}>{zhuyin?'隱藏注音':'顯示注音'}</button>
     </div>
-    <p className="board-turn" ref={turnRef} tabIndex={-1}>{finished?`${game.rounds} 回合任務完成！`:`第 ${turns.round}/${game.rounds} 回合 · 輪到 ${turns.teams[turns.active].name}`}</p>
+    <div className="board-turn" ref={turnRef} tabIndex={-1}
+      aria-label={finished?`${game.rounds} 回合完成`:`第 ${turns.round}/${game.rounds} 回合，輪到 ${turns.teams[turns.active].name}`}>
+      {finished?<>🏁 <Text text={ui('回合')} visible={zhuyin}/> {game.rounds}/{game.rounds}</>:<>
+        <Text text={ui('第')} visible={zhuyin}/> {turns.round}/{game.rounds} <Text text={ui('回合')} visible={zhuyin}/>
+        {' · '}<Text text={ui('輪到')} visible={zhuyin}/> <strong>{turns.teams[turns.active].name}</strong>
+      </>}
+    </div>
     <ul className="team-scores" aria-label="隊伍分數">{turns.teams.map((team,index)=><li key={team.id} aria-current={!finished&&turns.active===index?'true':undefined}>
-      <strong>{team.name}</strong><span>⭐ {team.score} · 第 {positions[index]+1} 格</span>
+      <strong>{team.name}</strong><span aria-label={`${team.score} 顆星，第 ${positions[index]+1} 格`}>⭐ {team.score} · 📍 {positions[index]+1}</span>
     </li>)}</ul>
     <div className="actions">
       <button type="button" ref={dieRef} disabled={!!pending||finished} onClick={()=>dispatch({type:'roll',die:nextRandomIndex(6,-1,random)+1})}>🎲 擲骰</button>
       <button type="button" className="secondary" onClick={()=>dispatch({type:'reset'})}>重設遊戲</button>
       <button type="button" className="secondary" onClick={onSetup}>重新設定隊伍</button>
     </div>
-    <p role="status" className="game-reward">{state.message}{finished?' 全隊一起慶祝中文練習，不比較誰先到終點。':''}</p>
+    <div role="status" className="game-reward board-status">
+      {finished?<Text text={game.guide.finished} visible={zhuyin}/>:<>
+        {(state.outcome.kind==='success'||state.outcome.kind==='retry')&&
+          <strong>{state.outcome.team}{state.outcome.kind==='success'?` · ⭐ +${state.outcome.stars}`:''}</strong>}
+        <Text text={game.guide[state.outcome.kind]} visible={zhuyin}/>
+      </>}
+    </div>
     <div className={`board-play-area${task?' with-task':''}`}>
     {task&&pending&&<section className="board-task" aria-label="本回合任務" ref={taskRef} tabIndex={-1}>
-      <h3>骰子 {pending.die} · 第 {pending.to+1} 格 · {task.icon}</h3>
+      <h3 aria-label={`骰子 ${pending.die}，第 ${pending.to+1} 格，${task.title.text}`}>🎲 {pending.die} → 📍 {pending.to+1} · {task.icon}</h3>
+      <Text text={task.title} visible={zhuyin}/>
       <Text text={task.prompts[difficulty]} visible={zhuyin}/>
       <details><summary>老師示例／需要時看提示</summary><Text text={task.examples[difficulty]} visible={zhuyin}/></details>
-      <p>完成可得 {task.stars} 顆星。老師依本隊難度確認口說；拒絕動作或坐著完成也可以。</p>
+      <Text text={game.guide.taskNote} visible={zhuyin}/>
+      <p>⭐ +{task.stars}</p>
       <div className="actions">
         <button type="button" onClick={()=>dispatch({type:'resolve',success:true,stars:task.stars})}>老師確認：完成</button>
         <button type="button" className="secondary" onClick={()=>dispatch({type:'resolve',success:false,stars:0})}>再試一次（留在原地）</button>
@@ -67,7 +86,7 @@ function Round({game,names,random,onSetup}:{game:BoardGame;names:string[];random
         <ul className="board-tokens" aria-label={`第 ${index+1} 格棋子`}>
           {turns.teams.map((team,i)=>positions[i]===index?<li key={team.id}>{team.name}</li>:null)}
         </ul>
-        {pending?.to===index&&<p className="pending-token">{turns.teams[turns.active].name} · 待確認</p>}
+        {pending?.to===index&&<p className="pending-token" aria-label={`${turns.teams[turns.active].name} 待老師確認`}>⏳ {turns.teams[turns.active].name}</p>}
       </li>;
     })}</ol>
     </div>
@@ -79,11 +98,12 @@ export function PlaygroundBoard({game,random=Math.random}:{game:BoardGame;random
   const [names,setNames]=useState(['紅隊','藍隊','綠隊','黃隊']);
   const [playing,setPlaying]=useState<string[]|null>(null);
   const [error,setError]=useState('');
+  const [zhuyin,setZhuyin]=useState(true);
   return <article className="card play-game board-game" aria-label="遊戲大富翁">
     <h2>🎲 遊戲大富翁 Playground Adventure</h2>
-    <p>2–4 隊合作輪流：擲骰 → 說中文 → 老師確認 → 才能前進。短棋盤繞圈練習，不比誰跑得快。</p>
-    <p className="game-safety">只走不跑，不爬高、不強迫動作；可坐著找圖卡、用手勢或傳卡。挑戰格不是耐力比賽。</p>
-    {playing?<Round game={game} names={playing} random={random} onSetup={()=>{setPlaying(null);setError('');}}/>:
+    <Text text={game.guide.intro} visible={zhuyin}/>
+    <div className="game-safety"><Text text={game.guide.safety} visible={zhuyin}/></div>
+    {playing?<Round game={game} names={playing} random={random} zhuyin={zhuyin} setZhuyin={setZhuyin} onSetup={()=>{setPlaying(null);setError('');}}/>:
       <form className="board-setup" onSubmit={event=>{
         event.preventDefault();
         try {const turns=createTeamTurns(names.slice(0,count));setPlaying(turns.teams.map(team=>team.name));setError('');}

@@ -16,7 +16,11 @@ export const BoardGameSchema = z.object({
     prompts:z.array(GameTextSchema).length(3),
     examples:z.array(GameTextSchema).length(3),
     stars:z.number().int().min(1).max(3)
-  })).min(1).max(24)
+  })).min(1).max(24),
+  guide:z.object({
+    intro:GameTextSchema,safety:GameTextSchema,taskNote:GameTextSchema,waiting:GameTextSchema,
+    pending:GameTextSchema,success:GameTextSchema,retry:GameTextSchema,finished:GameTextSchema
+  })
 }).superRefine((game,context)=>{
   const ids=new Set(game.tasks.map(task=>task.id));
   if(ids.size!==game.tasks.length)context.addIssue({code:'custom',path:['tasks'],message:'Board task IDs must be unique'});
@@ -90,6 +94,9 @@ export function validateLesson(value:unknown):Lesson {
     for(const [mode,steps] of [['mystery',games.mystery.stages],['physical',games.physical.stations]] as const) {
       steps.forEach((step,index)=>validateAnnotatedText(step.prompt,`${lesson.id}, ${mode} ${index+1}`,lesson.status==='published'));
     }
+  }
+  if(lesson.boardGame)for(const [field,text] of Object.entries(lesson.boardGame.guide)) {
+    validateAnnotatedText(text,`${lesson.id}, board guide ${field}`,lesson.status==='published');
   }
   lesson.boardGame?.tasks.forEach(task=>{
     validateAnnotatedText(task.title,`${lesson.id}, board ${task.id}, title`,lesson.status==='published');

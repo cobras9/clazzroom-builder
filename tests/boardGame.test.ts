@@ -56,6 +56,14 @@ describe('teacher-confirmed circular board',()=>{
 });
 
 describe('annotated board data and Studio',()=>{
+  it('keeps the user-designed comparison on the challenge space at every level',()=>{
+    const challenge=lesson8.boardGame.tasks.find(task=>task.id==='challenge')!;
+    for(const text of [...challenge.prompts,...challenge.examples].map(text=>text.text)) {
+      expect(text).toContain('站得久');
+    }
+    expect(challenge.prompts.every(text=>text.text.includes('看看誰站得久')||text.text.includes('說出誰站得久'))).toBe(true);
+    expect(challenge.examples.every(text=>text.text.startsWith('看看誰站得久'))).toBe(true);
+  });
   it('preserves the template in validated JSON, saved drafts and independent duplicates',()=>{
     const lesson=validateLesson(lesson8);
     expect(lesson.boardGame).toEqual(lesson8.boardGame);
@@ -82,6 +90,9 @@ describe('annotated board data and Studio',()=>{
     const short=structuredClone(lesson8);
     short.boardGame.tasks[0].examples.pop();
     expect(()=>validateLesson(short)).toThrow();
+    const guide=structuredClone(lesson8);
+    guide.boardGame.guide.intro.characters[0].zhuyin='';
+    expect(()=>validateLesson(guide)).toThrow('board guide intro: Missing Zhuyin');
     const {boardGame:_,...old}=lesson8;
     expect(validateLesson(old).boardGame).toBeUndefined();
   });

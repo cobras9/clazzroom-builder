@@ -1409,8 +1409,40 @@
         "stars": 1,
         "prompts": [
           {
-            "text": "看看誰站得久？也可以坐著說。",
+            "text": "跟另一組一起站，看看誰站得久！",
             "characters": [
+              {
+                "text": "跟",
+                "zhuyin": "ㄍㄣ"
+              },
+              {
+                "text": "另",
+                "zhuyin": "ㄌㄧㄥˋ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "組",
+                "zhuyin": "ㄗㄨˇ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "起",
+                "zhuyin": "ㄑㄧˇ"
+              },
+              {
+                "text": "站",
+                "zhuyin": "ㄓㄢˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
               {
                 "text": "看",
                 "zhuyin": "ㄎㄢˋ"
@@ -1436,32 +1468,69 @@
                 "zhuyin": "ㄐㄧㄡˇ"
               },
               {
-                "text": "？",
+                "text": "！",
                 "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "跟另一組一起站，說出誰站得久。",
+            "characters": [
+              {
+                "text": "跟",
+                "zhuyin": "ㄍㄣ"
               },
               {
-                "text": "也",
-                "zhuyin": "ㄧㄝˇ"
+                "text": "另",
+                "zhuyin": "ㄌㄧㄥˋ"
               },
               {
-                "text": "可",
-                "zhuyin": "ㄎㄜˇ"
+                "text": "一",
+                "zhuyin": "ㄧ"
               },
               {
-                "text": "以",
-                "zhuyin": "ㄧˇ"
+                "text": "組",
+                "zhuyin": "ㄗㄨˇ"
               },
               {
-                "text": "坐",
-                "zhuyin": "ㄗㄨㄛˋ"
+                "text": "一",
+                "zhuyin": "ㄧ"
               },
               {
-                "text": "著",
-                "zhuyin": "˙ㄓㄜ"
+                "text": "起",
+                "zhuyin": "ㄑㄧˇ"
+              },
+              {
+                "text": "站",
+                "zhuyin": "ㄓㄢˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
               },
               {
                 "text": "說",
                 "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "出",
+                "zhuyin": "ㄔㄨ"
+              },
+              {
+                "text": "誰",
+                "zhuyin": "ㄕㄟˊ"
+              },
+              {
+                "text": "站",
+                "zhuyin": "ㄓㄢˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "久",
+                "zhuyin": "ㄐㄧㄡˇ"
               },
               {
                 "text": "。",
@@ -1470,15 +1539,47 @@
             ]
           },
           {
-            "text": "看看誰站得久？再說一個不同的動作。",
+            "text": "跟另一組一起站，說出誰站得久，再說誰跳得高。",
             "characters": [
               {
-                "text": "看",
-                "zhuyin": "ㄎㄢˋ"
+                "text": "跟",
+                "zhuyin": "ㄍㄣ"
               },
               {
-                "text": "看",
-                "zhuyin": "˙ㄎㄢ"
+                "text": "另",
+                "zhuyin": "ㄌㄧㄥˋ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "組",
+                "zhuyin": "ㄗㄨˇ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "起",
+                "zhuyin": "ㄑㄧˇ"
+              },
+              {
+                "text": "站",
+                "zhuyin": "ㄓㄢˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "出",
+                "zhuyin": "ㄔㄨ"
               },
               {
                 "text": "誰",
@@ -1497,7 +1598,7 @@
                 "zhuyin": "ㄐㄧㄡˇ"
               },
               {
-                "text": "？",
+                "text": "，",
                 "zhuyin": ""
               },
               {
@@ -1509,109 +1610,20 @@
                 "zhuyin": "ㄕㄨㄛ"
               },
               {
-                "text": "一",
-                "zhuyin": "ㄧ"
-              },
-              {
-                "text": "個",
-                "zhuyin": "ㄍㄜˋ"
-              },
-              {
-                "text": "不",
-                "zhuyin": "ㄅㄨˋ"
-              },
-              {
-                "text": "同",
-                "zhuyin": "ㄊㄨㄥˊ"
-              },
-              {
-                "text": "的",
-                "zhuyin": "˙ㄉㄜ"
-              },
-              {
-                "text": "動",
-                "zhuyin": "ㄉㄨㄥˋ"
-              },
-              {
-                "text": "作",
-                "zhuyin": "ㄗㄨㄛˋ"
-              },
-              {
-                "text": "。",
-                "zhuyin": ""
-              }
-            ]
-          },
-          {
-            "text": "看看誰站得久？再說一個你敢做的動作。",
-            "characters": [
-              {
-                "text": "看",
-                "zhuyin": "ㄎㄢˋ"
-              },
-              {
-                "text": "看",
-                "zhuyin": "˙ㄎㄢ"
-              },
-              {
                 "text": "誰",
                 "zhuyin": "ㄕㄟˊ"
               },
               {
-                "text": "站",
-                "zhuyin": "ㄓㄢˋ"
+                "text": "跳",
+                "zhuyin": "ㄊㄧㄠˋ"
               },
               {
                 "text": "得",
                 "zhuyin": "˙ㄉㄜ"
               },
               {
-                "text": "久",
-                "zhuyin": "ㄐㄧㄡˇ"
-              },
-              {
-                "text": "？",
-                "zhuyin": ""
-              },
-              {
-                "text": "再",
-                "zhuyin": "ㄗㄞˋ"
-              },
-              {
-                "text": "說",
-                "zhuyin": "ㄕㄨㄛ"
-              },
-              {
-                "text": "一",
-                "zhuyin": "ㄧ"
-              },
-              {
-                "text": "個",
-                "zhuyin": "ㄍㄜˋ"
-              },
-              {
-                "text": "你",
-                "zhuyin": "ㄋㄧˇ"
-              },
-              {
-                "text": "敢",
-                "zhuyin": "ㄍㄢˇ"
-              },
-              {
-                "text": "做",
-                "zhuyin": "ㄗㄨㄛˋ"
-              },
-              {
-                "text": "的",
-                "zhuyin": "˙ㄉㄜ"
-              },
-              {
-                "text": "動",
-                "zhuyin": "ㄉㄨㄥˋ"
-              },
-              {
-                "text": "作",
-                "zhuyin": "ㄗㄨㄛˋ"
+                "text": "高",
+                "zhuyin": "ㄍㄠ"
               },
               {
                 "text": "。",
@@ -1622,97 +1634,7 @@
         ],
         "examples": [
           {
-            "text": "我站得久。",
-            "characters": [
-              {
-                "text": "我",
-                "zhuyin": "ㄨㄛˇ"
-              },
-              {
-                "text": "站",
-                "zhuyin": "ㄓㄢˋ"
-              },
-              {
-                "text": "得",
-                "zhuyin": "˙ㄉㄜ"
-              },
-              {
-                "text": "久",
-                "zhuyin": "ㄐㄧㄡˇ"
-              },
-              {
-                "text": "。",
-                "zhuyin": ""
-              }
-            ]
-          },
-          {
-            "text": "我站得久，但是我也可以坐著玩。",
-            "characters": [
-              {
-                "text": "我",
-                "zhuyin": "ㄨㄛˇ"
-              },
-              {
-                "text": "站",
-                "zhuyin": "ㄓㄢˋ"
-              },
-              {
-                "text": "得",
-                "zhuyin": "˙ㄉㄜ"
-              },
-              {
-                "text": "久",
-                "zhuyin": "ㄐㄧㄡˇ"
-              },
-              {
-                "text": "，",
-                "zhuyin": ""
-              },
-              {
-                "text": "但",
-                "zhuyin": "ㄉㄢˋ"
-              },
-              {
-                "text": "是",
-                "zhuyin": "ㄕˋ"
-              },
-              {
-                "text": "我",
-                "zhuyin": "ㄨㄛˇ"
-              },
-              {
-                "text": "也",
-                "zhuyin": "ㄧㄝˇ"
-              },
-              {
-                "text": "可",
-                "zhuyin": "ㄎㄜˇ"
-              },
-              {
-                "text": "以",
-                "zhuyin": "ㄧˇ"
-              },
-              {
-                "text": "坐",
-                "zhuyin": "ㄗㄨㄛˋ"
-              },
-              {
-                "text": "著",
-                "zhuyin": "˙ㄓㄜ"
-              },
-              {
-                "text": "玩",
-                "zhuyin": "ㄨㄢˊ"
-              },
-              {
-                "text": "。",
-                "zhuyin": ""
-              }
-            ]
-          },
-          {
-            "text": "看看誰站得久，我站得久，但是朋友跳得高。",
+            "text": "看看誰站得久！",
             "characters": [
               {
                 "text": "看",
@@ -1739,12 +1661,106 @@
                 "zhuyin": "ㄐㄧㄡˇ"
               },
               {
-                "text": "，",
+                "text": "！",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "看看誰站得久！我們站得久。",
+            "characters": [
+              {
+                "text": "看",
+                "zhuyin": "ㄎㄢˋ"
+              },
+              {
+                "text": "看",
+                "zhuyin": "˙ㄎㄢ"
+              },
+              {
+                "text": "誰",
+                "zhuyin": "ㄕㄟˊ"
+              },
+              {
+                "text": "站",
+                "zhuyin": "ㄓㄢˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "久",
+                "zhuyin": "ㄐㄧㄡˇ"
+              },
+              {
+                "text": "！",
                 "zhuyin": ""
               },
               {
                 "text": "我",
                 "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "們",
+                "zhuyin": "˙ㄇㄣ"
+              },
+              {
+                "text": "站",
+                "zhuyin": "ㄓㄢˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "久",
+                "zhuyin": "ㄐㄧㄡˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "看看誰站得久！他們站得久，但是我們跳得高。",
+            "characters": [
+              {
+                "text": "看",
+                "zhuyin": "ㄎㄢˋ"
+              },
+              {
+                "text": "看",
+                "zhuyin": "˙ㄎㄢ"
+              },
+              {
+                "text": "誰",
+                "zhuyin": "ㄕㄟˊ"
+              },
+              {
+                "text": "站",
+                "zhuyin": "ㄓㄢˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "久",
+                "zhuyin": "ㄐㄧㄡˇ"
+              },
+              {
+                "text": "！",
+                "zhuyin": ""
+              },
+              {
+                "text": "他",
+                "zhuyin": "ㄊㄚ"
+              },
+              {
+                "text": "們",
+                "zhuyin": "˙ㄇㄣ"
               },
               {
                 "text": "站",
@@ -1771,12 +1787,12 @@
                 "zhuyin": "ㄕˋ"
               },
               {
-                "text": "朋",
-                "zhuyin": "ㄆㄥˊ"
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
               },
               {
-                "text": "友",
-                "zhuyin": "ㄧㄡˇ"
+                "text": "們",
+                "zhuyin": "˙ㄇㄣ"
               },
               {
                 "text": "跳",
@@ -3034,6 +3050,620 @@
           }
         ]
       }
-    ]
+    ],
+    "guide": {
+      "intro": {
+        "text": "每一隊先擲骰，再說中文。老師說完成了，才可以前進。",
+        "characters": [
+          {
+            "text": "每",
+            "zhuyin": "ㄇㄟˇ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "隊",
+            "zhuyin": "ㄉㄨㄟˋ"
+          },
+          {
+            "text": "先",
+            "zhuyin": "ㄒㄧㄢ"
+          },
+          {
+            "text": "擲",
+            "zhuyin": "ㄓˊ"
+          },
+          {
+            "text": "骰",
+            "zhuyin": "ㄊㄡˊ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "再",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "中",
+            "zhuyin": "ㄓㄨㄥ"
+          },
+          {
+            "text": "文",
+            "zhuyin": "ㄨㄣˊ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          },
+          {
+            "text": "老",
+            "zhuyin": "ㄌㄠˇ"
+          },
+          {
+            "text": "師",
+            "zhuyin": "ㄕ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "完",
+            "zhuyin": "ㄨㄢˊ"
+          },
+          {
+            "text": "成",
+            "zhuyin": "ㄔㄥˊ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "才",
+            "zhuyin": "ㄘㄞˊ"
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "前",
+            "zhuyin": "ㄑㄧㄢˊ"
+          },
+          {
+            "text": "進",
+            "zhuyin": "ㄐㄧㄣˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "safety": {
+        "text": "只走不跑，不爬高。不想站，可以坐著說。",
+        "characters": [
+          {
+            "text": "只",
+            "zhuyin": "ㄓˇ"
+          },
+          {
+            "text": "走",
+            "zhuyin": "ㄗㄡˇ"
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "跑",
+            "zhuyin": "ㄆㄠˇ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "爬",
+            "zhuyin": "ㄆㄚˊ"
+          },
+          {
+            "text": "高",
+            "zhuyin": "ㄍㄠ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          },
+          {
+            "text": "不",
+            "zhuyin": "ㄅㄨˋ"
+          },
+          {
+            "text": "想",
+            "zhuyin": "ㄒㄧㄤˇ"
+          },
+          {
+            "text": "站",
+            "zhuyin": "ㄓㄢˋ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "坐",
+            "zhuyin": "ㄗㄨㄛˋ"
+          },
+          {
+            "text": "著",
+            "zhuyin": "˙ㄓㄜ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "taskNote": {
+        "text": "說對了才可以走。說錯了沒關係，下一次再試一次。",
+        "characters": [
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "對",
+            "zhuyin": "ㄉㄨㄟˋ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "才",
+            "zhuyin": "ㄘㄞˊ"
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "走",
+            "zhuyin": "ㄗㄡˇ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "錯",
+            "zhuyin": "ㄘㄨㄛˋ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "沒",
+            "zhuyin": "ㄇㄟˊ"
+          },
+          {
+            "text": "關",
+            "zhuyin": "ㄍㄨㄢ"
+          },
+          {
+            "text": "係",
+            "zhuyin": "˙ㄒㄧ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "下",
+            "zhuyin": "ㄒㄧㄚˋ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "次",
+            "zhuyin": "ㄘˋ"
+          },
+          {
+            "text": "再",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "試",
+            "zhuyin": "ㄕˋ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "次",
+            "zhuyin": "ㄘˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "waiting": {
+        "text": "先擲骰，再說中文。",
+        "characters": [
+          {
+            "text": "先",
+            "zhuyin": "ㄒㄧㄢ"
+          },
+          {
+            "text": "擲",
+            "zhuyin": "ㄓˊ"
+          },
+          {
+            "text": "骰",
+            "zhuyin": "ㄊㄡˊ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "再",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "中",
+            "zhuyin": "ㄓㄨㄥ"
+          },
+          {
+            "text": "文",
+            "zhuyin": "ㄨㄣˊ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "pending": {
+        "text": "請說中文。老師說完成了，棋子才可以走。",
+        "characters": [
+          {
+            "text": "請",
+            "zhuyin": "ㄑㄧㄥˇ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "中",
+            "zhuyin": "ㄓㄨㄥ"
+          },
+          {
+            "text": "文",
+            "zhuyin": "ㄨㄣˊ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          },
+          {
+            "text": "老",
+            "zhuyin": "ㄌㄠˇ"
+          },
+          {
+            "text": "師",
+            "zhuyin": "ㄕ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "完",
+            "zhuyin": "ㄨㄢˊ"
+          },
+          {
+            "text": "成",
+            "zhuyin": "ㄔㄥˊ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "棋",
+            "zhuyin": "ㄑㄧˊ"
+          },
+          {
+            "text": "子",
+            "zhuyin": "ㄗˇ"
+          },
+          {
+            "text": "才",
+            "zhuyin": "ㄘㄞˊ"
+          },
+          {
+            "text": "可",
+            "zhuyin": "ㄎㄜˇ"
+          },
+          {
+            "text": "以",
+            "zhuyin": "ㄧˇ"
+          },
+          {
+            "text": "走",
+            "zhuyin": "ㄗㄡˇ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "success": {
+        "text": "說得很好！前進，得到星星！",
+        "characters": [
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "得",
+            "zhuyin": "˙ㄉㄜ"
+          },
+          {
+            "text": "很",
+            "zhuyin": "ㄏㄣˇ"
+          },
+          {
+            "text": "好",
+            "zhuyin": "ㄏㄠˇ"
+          },
+          {
+            "text": "！",
+            "zhuyin": ""
+          },
+          {
+            "text": "前",
+            "zhuyin": "ㄑㄧㄢˊ"
+          },
+          {
+            "text": "進",
+            "zhuyin": "ㄐㄧㄣˋ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "得",
+            "zhuyin": "ㄉㄜˊ"
+          },
+          {
+            "text": "到",
+            "zhuyin": "ㄉㄠˋ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "星",
+            "zhuyin": "ㄒㄧㄥ"
+          },
+          {
+            "text": "！",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "retry": {
+        "text": "沒關係，留在原地，下一次再試一次。",
+        "characters": [
+          {
+            "text": "沒",
+            "zhuyin": "ㄇㄟˊ"
+          },
+          {
+            "text": "關",
+            "zhuyin": "ㄍㄨㄢ"
+          },
+          {
+            "text": "係",
+            "zhuyin": "˙ㄒㄧ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "留",
+            "zhuyin": "ㄌㄧㄡˊ"
+          },
+          {
+            "text": "在",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "原",
+            "zhuyin": "ㄩㄢˊ"
+          },
+          {
+            "text": "地",
+            "zhuyin": "ㄉㄧˋ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "下",
+            "zhuyin": "ㄒㄧㄚˋ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "次",
+            "zhuyin": "ㄘˋ"
+          },
+          {
+            "text": "再",
+            "zhuyin": "ㄗㄞˋ"
+          },
+          {
+            "text": "試",
+            "zhuyin": "ㄕˋ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "次",
+            "zhuyin": "ㄘˋ"
+          },
+          {
+            "text": "。",
+            "zhuyin": ""
+          }
+        ]
+      },
+      "finished": {
+        "text": "遊戲完成了！大家一起說中文，都很棒！",
+        "characters": [
+          {
+            "text": "遊",
+            "zhuyin": "ㄧㄡˊ"
+          },
+          {
+            "text": "戲",
+            "zhuyin": "ㄒㄧˋ"
+          },
+          {
+            "text": "完",
+            "zhuyin": "ㄨㄢˊ"
+          },
+          {
+            "text": "成",
+            "zhuyin": "ㄔㄥˊ"
+          },
+          {
+            "text": "了",
+            "zhuyin": "˙ㄌㄜ"
+          },
+          {
+            "text": "！",
+            "zhuyin": ""
+          },
+          {
+            "text": "大",
+            "zhuyin": "ㄉㄚˋ"
+          },
+          {
+            "text": "家",
+            "zhuyin": "ㄐㄧㄚ"
+          },
+          {
+            "text": "一",
+            "zhuyin": "ㄧ"
+          },
+          {
+            "text": "起",
+            "zhuyin": "ㄑㄧˇ"
+          },
+          {
+            "text": "說",
+            "zhuyin": "ㄕㄨㄛ"
+          },
+          {
+            "text": "中",
+            "zhuyin": "ㄓㄨㄥ"
+          },
+          {
+            "text": "文",
+            "zhuyin": "ㄨㄣˊ"
+          },
+          {
+            "text": "，",
+            "zhuyin": ""
+          },
+          {
+            "text": "都",
+            "zhuyin": "ㄉㄡ"
+          },
+          {
+            "text": "很",
+            "zhuyin": "ㄏㄣˇ"
+          },
+          {
+            "text": "棒",
+            "zhuyin": "ㄅㄤˋ"
+          },
+          {
+            "text": "！",
+            "zhuyin": ""
+          }
+        ]
+      }
+    }
   }
 }
