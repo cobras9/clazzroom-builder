@@ -5,6 +5,7 @@ import {ZhuyinText} from './ZhuyinText';
 import {sentencePuzzles,shuffledOrder} from './sentenceGame';
 import {MysteryGame,PhysicalMission} from './PlayGames';
 import {nextRandomIndex} from './gameRandom';
+import {PlaygroundBoard} from './BoardGame';
 
 export const CLASSROOM_SECTIONS = [
   {id:'overview',title:'課程總覽'},
@@ -15,6 +16,7 @@ export const CLASSROOM_SECTIONS = [
   {id:'mission',title:'課堂任務'},
   {id:'mystery',title:'🕵️ 誰是神秘病人？'},
   {id:'physical',title:'🚑 醫院緊急任務'},
+  {id:'board',title:'🎲 遊戲大富翁'},
   {id:'quiz',title:'課堂小測驗'}
 ] as const;
 export type ClassroomSection = typeof CLASSROOM_SECTIONS[number]['id'];
@@ -36,7 +38,9 @@ export function ClassroomSidebar({lesson,active}:{lesson:Lesson,active:Classroom
   return <nav className="lesson-nav" aria-label={`第 ${lesson.lesson} 課目錄`}>
     <Link to="/">← 所有課程</Link>
     <p className="lesson-nav-title">第 {lesson.lesson} 課 · {lesson.title}</p>
-    <ul>{CLASSROOM_SECTIONS.filter(section=>lesson.playGames||!['mystery','physical'].includes(section.id)).map(section=><li key={section.id}>
+    <ul>{CLASSROOM_SECTIONS.filter(section=>
+      (!['mystery','physical'].includes(section.id)||lesson.playGames)&&
+      (section.id!=='board'||lesson.boardGame)).map(section=><li key={section.id}>
       <Link aria-current={active===section.id?'page':undefined}
         to={section.id==='reading'?`/lessons/${lesson.id}/reading`:
           section.id==='overview'?`/lessons/${lesson.id}`:`/lessons/${lesson.id}?section=${section.id}`}>
@@ -88,6 +92,10 @@ export function LessonContent({lesson,section='overview'}:{lesson:Lesson,section
     });
   }
   return <>
+    {lesson.boardGame&&section==='overview'&&<section className="card">
+      <h2>棋盤闖關遊戲</h2><Link className="button" to={`/lessons/${lesson.id}?section=board`}>🎲 遊戲大富翁</Link>
+    </section>}
+    {section==='board'&&(lesson.boardGame?<PlaygroundBoard key={JSON.stringify(lesson.boardGame)} game={lesson.boardGame}/>:<p>這一課尚未設定棋盤遊戲。</p>)}
     {lesson.playGames&&section==='overview'&&<section className="card">
       <h2>合作闖關遊戲</h2><div className="actions">
         <Link className="button" to={`/lessons/${lesson.id}?section=mystery`}>🕵️ 誰是神秘病人？</Link>

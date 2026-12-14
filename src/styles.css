@@ -82,3 +82,27 @@ select:focus-visible,summary:focus-visible{outline:3px solid orange;outline-offs
 .game-safety{background:#fff3d6;padding:12px;border-radius:10px}
 .play-game summary{cursor:pointer;min-height:44px;padding:10px}
 @media(max-width:480px){.play-game{--hanzi-size:36px}.game-options{display:block}.game-options button{margin-top:12px}.game-steps{padding-left:18px}}
+.board-setup{display:grid;gap:12px;max-width:480px}
+.board-setup label{display:flex;flex-direction:column;gap:6px}
+.board-setup input,.board-setup select{font:inherit;min-height:44px;width:100%;min-width:0;padding:8px;border:1px solid #8793a5;border-radius:8px}
+.board-turn{font-size:26px;font-weight:800;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.board-turn .sentence{display:inline-flex;--hanzi-size:34px}
+.board-status{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
+.team-scores{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.team-scores>li{border:2px solid #cad6e4;border-radius:12px;padding:12px;display:flex;flex-direction:column;overflow-wrap:anywhere}
+.team-scores>li[aria-current=true]{border-color:#2376b8;background:#f1f7ff}
+.board-spaces{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.board-spaces>li{border:2px solid #cad6e4;border-radius:14px;padding:10px;min-width:0}
+.board-spaces>li.pending-space{border-color:#b05b00;background:#fff3d6}
+.board-spaces .sentence{--hanzi-size:20px;--zhuyin-size:12px}
+.board-space-number{font-weight:800}
+.board-tokens{list-style:none;padding:0;margin-top:8px}
+.board-tokens li,.pending-token{font-size:15px;background:#eaf3ff;border-radius:8px;padding:6px;margin:4px 0;overflow-wrap:anywhere}
+.pending-token{background:#ffe0ad;border:1px dashed #b05b00}
+.board-play-area.with-task{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.board-play-area .board-spaces{order:1}
+.board-task{--hanzi-size:32px;--zhuyin-size:15px;order:2;min-width:0;border:3px solid #2376b8;background:#f1f7ff;border-radius:14px;padding:16px;margin-top:16px}
+.board-task h3{margin-top:0}
+.board-task:focus-visible,.board-turn:focus-visible{outline:3px solid orange;outline-offset:2px}
+@media(max-width:1100px){.board-play-area.with-task{display:block}}
+@media(max-width:480px){.board-spaces{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.board-spaces>li{padding:6px}.board-spaces .sentence{--hanzi-size:24px;--zhuyin-size:14px}.board-task{--hanzi-size:36px;--zhuyin-size:18px;padding:10px}.board-turn{font-size:22px}}

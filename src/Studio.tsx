@@ -50,7 +50,8 @@ export default function Studio() {
   const editorRef = useRef<HTMLFormElement>(null);
   const active = workspace.drafts.find(draft=>draft.key===workspace.selected)!;
   const lesson = active.lesson;
-  const activePreviewMode=!lesson.playGames&&['mystery','physical'].includes(previewMode)?'reading':previewMode;
+  const activePreviewMode=(!lesson.playGames&&['mystery','physical'].includes(previewMode))||
+    (!lesson.boardGame&&previewMode==='board')?'reading':previewMode;
   const validation = useMemo(()=>{
     try {return {lesson:validateLesson(lesson),error:''};}
     catch(error) {return {lesson:null,error:errorText(error)};}
@@ -261,11 +262,12 @@ export default function Studio() {
           <label>預覽模式<select value={activePreviewMode} onChange={event=>setPreviewMode(event.target.value)}>
             <option value="reading">課文閱讀</option><option value="lesson">句型與遊戲</option>
             {lesson.playGames&&<><option value="mystery">神秘病人</option><option value="physical">醫院緊急任務</option></>}
+            {lesson.boardGame&&<option value="board">遊戲大富翁</option>}
           </select></label>
           <h3>{validation.lesson!.title}</h3>
           {activePreviewMode==='reading'?<ReadingContent key={active.key} lesson={validation.lesson!} preview/>:
             <LessonContent key={active.key+activePreviewMode} lesson={validation.lesson!}
-              section={activePreviewMode==='mystery'?'mystery':activePreviewMode==='physical'?'physical':'overview'}/>}
+              section={activePreviewMode==='mystery'?'mystery':activePreviewMode==='physical'?'physical':activePreviewMode==='board'?'board':'overview'}/>}
         </>}
       </section>
     </div>

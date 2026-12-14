@@ -6,6 +6,28 @@ const GameTextSchema = LineSchema.omit({speaker:true});
 const GameStepSchema = z.object({
   title:z.string().trim().min(1),prompt:GameTextSchema
 });
+export const BoardGameSchema = z.object({
+  rounds:z.number().int().min(1).max(10),
+  spaces:z.array(z.string()).min(6).max(24),
+  tasks:z.array(z.object({
+    id:z.string().regex(/^[a-z0-9-]+$/),
+    icon:z.string().min(1),
+    title:GameTextSchema,
+    prompts:z.array(GameTextSchema).length(3),
+    examples:z.array(GameTextSchema).length(3),
+    stars:z.number().int().min(1).max(3)
+  })).min(1).max(24),
+  guide:z.object({
+    intro:GameTextSchema,safety:GameTextSchema,taskNote:GameTextSchema,waiting:GameTextSchema,
+    pending:GameTextSchema,success:GameTextSchema,retry:GameTextSchema,finished:GameTextSchema
+  })
+}).superRefine((game,context)=>{
+  const ids=new Set(game.tasks.map(task=>task.id));
+  if(ids.size!==game.tasks.length)context.addIssue({code:'custom',path:['tasks'],message:'Board task IDs must be unique'});
+  game.spaces.forEach((id,index)=>{
+    if(!ids.has(id))context.addIssue({code:'custom',path:['spaces',index],message:'Board space must reference an existing task'});
+  });
+});
 export const PlayGamesSchema = z.object({
   patients:z.array(z.object({
     id:z.string().regex(/^[a-z0-9-]+$/),
@@ -25,7 +47,8 @@ export const LessonDraftSchema = z.object({
   lines:z.array(z.object({speaker:z.string(),text:z.string(),characters:z.array(CharacterSchema)})),
   activities:z.record(z.string(),z.array(z.string())),
   quiz:z.array(z.object({question:z.string(),answer:z.string()})),
-  playGames:PlayGamesSchema.optional()
+  playGames:PlayGamesSchema.optional(),
+  boardGame:BoardGameSchema.optional()
 });
 const nonempty = z.string().trim().min(1);
 export const LessonSchema = LessonDraftSchema.extend({
@@ -38,6 +61,7 @@ export const LessonSchema = LessonDraftSchema.extend({
 export type Lesson=z.infer<typeof LessonSchema>;
 export type GameText=z.infer<typeof GameTextSchema>;
 export type PlayGames=z.infer<typeof PlayGamesSchema>;
+export type BoardGame=z.infer<typeof BoardGameSchema>;
 export function validateAnnotatedText(line:GameText,context:string,published:boolean) {
   if(line.characters.map(c=>c.text).join('')!==line.text)throw new Error(`${context}: 注音字元與課文不一致`);
   for (const character of line.characters) {
@@ -71,5 +95,14 @@ export function validateLesson(value:unknown):Lesson {
       steps.forEach((step,index)=>validateAnnotatedText(step.prompt,`${lesson.id}, ${mode} ${index+1}`,lesson.status==='published'));
     }
   }
+  if(lesson.boardGame)for(const [field,text] of Object.entries(lesson.boardGame.guide)) {
+    validateAnnotatedText(text,`${lesson.id}, board guide ${field}`,lesson.status==='published');
+  }
+  lesson.boardGame?.tasks.forEach(task=>{
+    validateAnnotatedText(task.title,`${lesson.id}, board ${task.id}, title`,lesson.status==='published');
+    for(const field of ['prompts','examples'] as const) {
+      task[field].forEach((text,index)=>validateAnnotatedText(text,`${lesson.id}, board ${task.id}, ${field} ${index+1}`,lesson.status==='published'));
+    }
+  });
   return lesson;
 }
