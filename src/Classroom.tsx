@@ -18,7 +18,10 @@ export type ClassroomSection = typeof CLASSROOM_SECTIONS[number]['id'];
 const classroomMissions:Partial<Record<number,{title:string;text:string}>> = {
   7:{title:'🏥 小小中文診所',text:'四人輪流當醫生、病人、護士與朋友，練習五個核心句型。'},
   8:{title:'🎪 遊戲嘉年華',text:'四個活動站：尋寶、勇氣、動作挑戰、時間句型。第三堂綜合運用。'},
-  9:{title:'🏘️ 我的鄰居小地圖',text:'第一堂聽說與搬家，第二堂找位置與比遠近，第三堂反義詞配對與鄰居介紹。小組輪流抽牌，在虛構地圖上說完整句子。'}
+  9:{title:'🏘️ 我的鄰居小地圖',text:'第一堂聽說與搬家，第二堂找位置與比遠近，第三堂反義詞配對與鄰居介紹。小組輪流抽牌，在虛構地圖上說完整句子。'},
+  10:{title:'🎎 文化週小小策展人',text:'第一堂認識展品與「除了…還…」，第二堂排練才藝、練習「怎麼辦」「…就好了」，第三堂布置展位並做短介紹。夾豆子用紙團或大毛球代替。'},
+  11:{title:'🎡 遊樂園小導遊',text:'第一堂分享經驗「又…了一次」，第二堂用動作練「一會兒…一會兒…」「V來V去」，第三堂規劃路線並扮演導遊，用「更」比較感受。'},
+  12:{title:'🎂 生日卡片工作坊',text:'第一堂選圖案「在…上」，第二堂動手做卡片「V好了」，第三堂和同伴交換祝福「收到」「應該」。可用虛構對象，不需公開真實生日。'}
 };
 
 export function isClassroomSection(value:string|null):value is ClassroomSection {

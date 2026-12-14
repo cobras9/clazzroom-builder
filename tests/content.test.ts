@@ -2,14 +2,20 @@ import {describe, expect, it} from 'vitest';
 import lesson7 from '../content/lessons/lesson-07.json';
 import lesson8 from '../content/lessons/lesson-08.json';
 import lesson9 from '../content/lessons/lesson-09.json';
+import lesson10 from '../content/lessons/lesson-10.json';
+import lesson11 from '../content/lessons/lesson-11.json';
+import lesson12 from '../content/lessons/lesson-12.json';
 import legacy7 from '../content/lesson-07.json';
 import legacy8 from '../content/lesson-08.json';
 import {lessons} from '../src/data';
 import {validateLesson} from '../src/schema';
 
 describe('lesson content structure (not linguistic review)', () => {
+  it('schedules each registered lesson as three weekly classes', () => {
+    for (const lesson of lessons) expect(lesson.sessions).toBe(3);
+  });
   it('loads the reviewed unified lessons, not legacy blank-token content', () => {
-    expect(lessons).toEqual([lesson7, lesson8, lesson9]);
+    expect(lessons).toEqual([lesson7, lesson8, lesson9, lesson10, lesson11, lesson12]);
   });
   it.each([
     [lesson7, legacy7, {symptom:'symptoms',reason:'reasons',reported:'reported',guess:'guesses',company:'accompany'}],
@@ -42,6 +48,37 @@ describe('lesson content structure (not linguistic review)', () => {
       ['心美', '我認識右邊的鄰居，他家有兩個小朋友，還有一隻鳥。'],
       ['東明', '那麼，你認識左邊的鄰居嗎？'],
       ['心美', '我家左邊是一棟很舊的房子，現在沒有人住。']
+    ]],
+    [lesson10, [
+      ['老師', '下個禮拜是文化週，你們要介紹什麼?'],
+      ['張莉', '我可以帶毛筆來，教大家寫書法。'],
+      ['東明', '我想介紹臺灣小吃，請媽媽幫我做炒米粉。'],
+      ['大文', '我很會扯鈴，我要表演扯鈴。'],
+      ['心美', '我要教大家怎麼用筷子夾豆子。'],
+      ['大文', '除了扯鈴，我還可以踢毽子，我踢毽子也很厲害。'],
+      ['老師', '非常好！大家回去好好準備吧！'],
+      ['友朋', '我什麼都不會，怎麼辦？'],
+      ['心美', '沒關係 ，你跟我一起夾豆子就好了。']
+    ]],
+    [lesson11, [
+      ['心美', '上星期我去遊樂園玩，你們去過嗎？'],
+      ['友朋', '我去過很多次，今年又去了一次。'],
+      ['心美', '你們覺得什麼最好玩？'],
+      ['友朋', '我喜歡旋轉木馬，一會兒上，一會兒下，很好玩。'],
+      ['東明', '我最喜歡碰碰車，撞來撞去很有趣。'],
+      ['心美', '我覺得摩天輪最好玩，可是到了最高的地方，有點可怕。'],
+      ['東明', '你們敢不敢坐雲霄飛車？我敢坐，可是有一點緊張！'],
+      ['心美', '我不敢，它太快了，聽到別人大叫，我就更緊張。']
+    ]],
+    [lesson12, [
+      ['大文', '張莉的生日快到了，我想送一張特別的卡片給她。'],
+      ['爸爸', '你要自己畫一張卡片嗎？'],
+      ['大文', '我同學說可以用電腦做卡片。你可以教我怎麼做嗎？'],
+      ['爸爸', '你可以在網路上選一張卡片。你要什麼圖案？'],
+      ['大文', '我想要有蛋糕、蠟燭、氣球的圖案。'],
+      ['爸爸', '選好了。你要在卡片上寫幾句祝福的話嗎？'],
+      ['大文', '我要寫「祝你生日快樂、天天開心」。'],
+      ['爸爸', '好，我幫你打字，張莉收到這張卡片應該很高興。']
     ]],
     [lesson8, [
       ['心美', '下課了，我們去教室外面玩吧！'],
@@ -80,8 +117,22 @@ describe('lesson content structure (not linguistic review)', () => {
     expect(readings(lesson9, '一隻鳥')).toEqual(['ㄧ', 'ㄓ', 'ㄋㄧㄠˇ']);
     expect(readings(lesson9, '一棟')).toEqual(['ㄧ', 'ㄉㄨㄥˋ']);
     expect(readings(lesson9, '沒有人住')).toEqual(['ㄇㄟˊ', 'ㄧㄡˇ', 'ㄖㄣˊ', 'ㄓㄨˋ']);
+    expect(readings(lesson10, '扯鈴')).toEqual(['ㄔㄜˇ', 'ㄌㄧㄥˊ']);
+    expect(readings(lesson10, '教大家')).toEqual(['ㄐㄧㄠ', 'ㄉㄚˋ', 'ㄐㄧㄚ']);
+    expect(readings(lesson10, '毽子')).toEqual(['ㄐㄧㄢˋ', '˙ㄗ']);
+    expect(readings(lesson10, '回去')).toEqual(['ㄏㄨㄟˊ', '˙ㄑㄩ']);
+    expect(readings(lesson10, '沒關係')).toEqual(['ㄇㄟˊ', 'ㄍㄨㄢ', '˙ㄒㄧ']);
+    expect(readings(lesson10, '還可以')).toEqual(['ㄏㄞˊ', 'ㄎㄜˇ', 'ㄧˇ']);
+    expect(readings(lesson11, '一會兒')).toEqual(['ㄧ', 'ㄏㄨㄟˇ', 'ㄦ']);
+    expect(readings(lesson11, '旋轉')).toEqual(['ㄒㄩㄢˊ', 'ㄓㄨㄢˇ']);
+    expect(readings(lesson11, '覺得')).toEqual(['ㄐㄩㄝˊ', '˙ㄉㄜ']);
+    expect(readings(lesson11, '地方')).toEqual(['ㄉㄧˋ', '˙ㄈㄤ']);
+    expect(readings(lesson11, '更緊張')).toEqual(['ㄍㄥˋ', 'ㄐㄧㄣˇ', 'ㄓㄤ']);
+    expect(readings(lesson12, '選好了')).toEqual(['ㄒㄩㄢˇ', 'ㄏㄠˇ', '˙ㄌㄜ']);
+    expect(readings(lesson12, '網路上')).toEqual(['ㄨㄤˇ', 'ㄌㄨˋ', 'ㄕㄤˋ']);
+    expect(readings(lesson12, '應該')).toEqual(['ㄧㄥ', 'ㄍㄞ']);
   });
-  it.each([lesson7, lesson8, lesson9])('validates $id annotation coverage', lesson => {
+  it.each([lesson7, lesson8, lesson9, lesson10, lesson11, lesson12])('validates $id annotation coverage', lesson => {
     expect(validateLesson(lesson)).toEqual(lesson);
   });
   it('keeps the supplied address digits unannotated without rewriting the text', () => {
@@ -98,6 +149,17 @@ describe('lesson content structure (not linguistic review)', () => {
     expect(lesson9.activities['新舊/大小/冷熱/胖瘦/長短']).toEqual([
       '房子／新／舊','公園／大／小','飲料／冷／熱','玩具熊／胖／瘦','鉛筆／長／短'
     ]);
+  });
+  it.each([lesson10, lesson11, lesson12])('$id has three classes, supplied patterns as decks, and quiz answers', lesson => {
+    expect(lesson.sessions).toBe(3);
+    expect(Object.keys(lesson.activities)).toEqual(lesson.patterns);
+    expect(lesson.quiz.length).toBeGreaterThanOrEqual(5);
+  });
+  it('keeps supplied pattern punctuation and the Lesson 10 space before the comma', () => {
+    expect(lesson10.patterns).toEqual(['除了...還...', '怎麼辦', '…就好了', '什麼(N)都...']);
+    expect(lesson11.patterns).toEqual(['又（Ｖ）了一次', '一會兒...,一會兒...', '（V）來（Ｖ）去', '更']);
+    expect(lesson12.patterns).toEqual(['在...上', '（Ｖ）好（了）', '收到', '應該']);
+    expect(lesson10.lines[8].characters.slice(3, 5)).toEqual([{text:' ', zhuyin:''}, {text:'，', zhuyin:''}]);
   });
   it('rejects missing published readings, but allows unfinished drafts', () => {
     const lesson = structuredClone(lesson7);

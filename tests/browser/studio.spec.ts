@@ -6,7 +6,8 @@ import {STUDIO_STORAGE_KEY} from '../../src/studioState';
 const lesson7=validateLesson(JSON.parse(readFileSync('content/lessons/lesson-07.json','utf8')));
 const lesson8=validateLesson(JSON.parse(readFileSync('content/lessons/lesson-08.json','utf8')));
 const lesson9=validateLesson(JSON.parse(readFileSync('content/lessons/lesson-09.json','utf8')));
-const lessons=[lesson7,lesson8,lesson9];
+const laterLessons=[10,11,12].map(number=>validateLesson(JSON.parse(readFileSync(`content/lessons/lesson-${number}.json`,'utf8'))));
+const lessons=[lesson7,lesson8,lesson9,...laterLessons];
 const nextNumber=Math.max(...lessons.map(lesson=>lesson.lesson))+1;
 const nextId=`lesson-${String(nextNumber).padStart(2,'0')}`;
 const followingId=`lesson-${String(nextNumber+1).padStart(2,'0')}`;
@@ -30,6 +31,22 @@ test('imports and exports Lesson 9 unchanged with three classes and readable pre
   await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue('lesson-09');
   await expect(page.getByRole('textbox',{name:'第 1 句課文',exact:true})).toHaveValue(lesson9.lines[0].text);
 });
+
+for (const lesson of [lesson7,lesson8,...laterLessons]) {
+  test(`imports and exports ${lesson.id} unchanged for three classes`,async({page})=>{
+    await page.goto('#/studio');
+    await page.getByLabel('匯入 JSON 為新草稿',{exact:true}).setInputFiles({
+      name:`${lesson.id}.json`,mimeType:'application/json',buffer:Buffer.from(JSON.stringify(lesson))
+    });
+    await expect(page.getByLabel('課程 ID',{exact:true})).toHaveValue(lesson.id);
+    await expect(page.getByLabel('堂數',{exact:true})).toHaveValue('3');
+    const preview=page.getByRole('region',{name:'Classroom 即時預覽'});
+    for (const line of lesson.lines) {
+      await expect(preview.getByRole('group',{name:line.text,exact:true})).toBeVisible();
+    }
+    expect(await exportedLesson(page)).toEqual(lesson);
+  });
+}
 
 async function exportedLesson(page:Page) {
   const pending=page.waitForEvent('download');

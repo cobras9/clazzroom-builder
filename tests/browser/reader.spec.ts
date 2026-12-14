@@ -2,8 +2,8 @@ import {expect, test, type Locator} from '@playwright/test';
 import {readFileSync} from 'node:fs';
 import {validateLesson} from '../../src/schema';
 
-const lessons = [7, 8, 9].map(number => validateLesson(JSON.parse(
-  readFileSync(`content/lessons/lesson-0${number}.json`, 'utf8')
+const lessons = [7, 8, 9, 10, 11, 12].map(number => validateLesson(JSON.parse(
+  readFileSync(`content/lessons/lesson-${String(number).padStart(2,"0")}.json`, 'utf8')
 )));
 
 async function expectCentredAnnotations(scope:Locator) {
