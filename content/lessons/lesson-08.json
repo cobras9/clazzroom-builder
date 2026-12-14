@@ -624,5 +624,2416 @@
       "question": "張莉為什麼不敢溜滑梯？",
       "answer": "因為太高了。"
     }
-  ]
+  ],
+  "boardGame": {
+    "rounds": 3,
+    "spaces": [
+      "treasure",
+      "time",
+      "challenge",
+      "rock",
+      "courage",
+      "reward",
+      "treasure",
+      "courage",
+      "time",
+      "challenge",
+      "rock",
+      "reward"
+    ],
+    "tasks": [
+      {
+        "id": "treasure",
+        "icon": "🔍",
+        "title": {
+          "text": "尋寶格",
+          "characters": [
+            {
+              "text": "尋",
+              "zhuyin": "ㄒㄩㄣˊ"
+            },
+            {
+              "text": "寶",
+              "zhuyin": "ㄅㄠˇ"
+            },
+            {
+              "text": "格",
+              "zhuyin": "ㄍㄜˊ"
+            }
+          ]
+        },
+        "stars": 1,
+        "prompts": [
+          {
+            "text": "你找得到卡片嗎？",
+            "characters": [
+              {
+                "text": "你",
+                "zhuyin": "ㄋㄧˇ"
+              },
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "片",
+                "zhuyin": "ㄆㄧㄢˋ"
+              },
+              {
+                "text": "嗎",
+                "zhuyin": "˙ㄇㄚ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "你找得到卡片嗎？再說一件找不到的物品。",
+            "characters": [
+              {
+                "text": "你",
+                "zhuyin": "ㄋㄧˇ"
+              },
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "片",
+                "zhuyin": "ㄆㄧㄢˋ"
+              },
+              {
+                "text": "嗎",
+                "zhuyin": "˙ㄇㄚ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "件",
+                "zhuyin": "ㄐㄧㄢˋ"
+              },
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "不",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "的",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "物",
+                "zhuyin": "ㄨˋ"
+              },
+              {
+                "text": "品",
+                "zhuyin": "ㄆㄧㄣˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "你找得到卡片嗎？說說你怎麼找。",
+            "characters": [
+              {
+                "text": "你",
+                "zhuyin": "ㄋㄧˇ"
+              },
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "片",
+                "zhuyin": "ㄆㄧㄢˋ"
+              },
+              {
+                "text": "嗎",
+                "zhuyin": "˙ㄇㄚ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "你",
+                "zhuyin": "ㄋㄧˇ"
+              },
+              {
+                "text": "怎",
+                "zhuyin": "ㄗㄣˇ"
+              },
+              {
+                "text": "麼",
+                "zhuyin": "˙ㄇㄜ"
+              },
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "text": "我找得到卡片。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "片",
+                "zhuyin": "ㄆㄧㄢˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "我找不到卡片，可是我找得到老師。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "不",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "片",
+                "zhuyin": "ㄆㄧㄢˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "可",
+                "zhuyin": "ㄎㄜˇ"
+              },
+              {
+                "text": "是",
+                "zhuyin": "ㄕˋ"
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "老",
+                "zhuyin": "ㄌㄠˇ"
+              },
+              {
+                "text": "師",
+                "zhuyin": "ㄕ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "我找不到卡片，但是朋友陪我一起找。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "不",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "片",
+                "zhuyin": "ㄆㄧㄢˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "但",
+                "zhuyin": "ㄉㄢˋ"
+              },
+              {
+                "text": "是",
+                "zhuyin": "ㄕˋ"
+              },
+              {
+                "text": "朋",
+                "zhuyin": "ㄆㄥˊ"
+              },
+              {
+                "text": "友",
+                "zhuyin": "ㄧㄡˇ"
+              },
+              {
+                "text": "陪",
+                "zhuyin": "ㄆㄟˊ"
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "起",
+                "zhuyin": "ㄑㄧˇ"
+              },
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "courage",
+        "icon": "💪",
+        "title": {
+          "text": "勇氣格",
+          "characters": [
+            {
+              "text": "勇",
+              "zhuyin": "ㄩㄥˇ"
+            },
+            {
+              "text": "氣",
+              "zhuyin": "ㄑㄧˋ"
+            },
+            {
+              "text": "格",
+              "zhuyin": "ㄍㄜˊ"
+            }
+          ]
+        },
+        "stars": 1,
+        "prompts": [
+          {
+            "text": "你敢溜滑梯嗎？",
+            "characters": [
+              {
+                "text": "你",
+                "zhuyin": "ㄋㄧˇ"
+              },
+              {
+                "text": "敢",
+                "zhuyin": "ㄍㄢˇ"
+              },
+              {
+                "text": "溜",
+                "zhuyin": "ㄌㄧㄡ"
+              },
+              {
+                "text": "滑",
+                "zhuyin": "ㄏㄨㄚˊ"
+              },
+              {
+                "text": "梯",
+                "zhuyin": "ㄊㄧ"
+              },
+              {
+                "text": "嗎",
+                "zhuyin": "˙ㄇㄚ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "你敢溜滑梯嗎？請說原因。",
+            "characters": [
+              {
+                "text": "你",
+                "zhuyin": "ㄋㄧˇ"
+              },
+              {
+                "text": "敢",
+                "zhuyin": "ㄍㄢˇ"
+              },
+              {
+                "text": "溜",
+                "zhuyin": "ㄌㄧㄡ"
+              },
+              {
+                "text": "滑",
+                "zhuyin": "ㄏㄨㄚˊ"
+              },
+              {
+                "text": "梯",
+                "zhuyin": "ㄊㄧ"
+              },
+              {
+                "text": "嗎",
+                "zhuyin": "˙ㄇㄚ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              },
+              {
+                "text": "請",
+                "zhuyin": "ㄑㄧㄥˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "原",
+                "zhuyin": "ㄩㄢˊ"
+              },
+              {
+                "text": "因",
+                "zhuyin": "ㄧㄣ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "你敢溜滑梯嗎？再說一件你敢做的事。",
+            "characters": [
+              {
+                "text": "你",
+                "zhuyin": "ㄋㄧˇ"
+              },
+              {
+                "text": "敢",
+                "zhuyin": "ㄍㄢˇ"
+              },
+              {
+                "text": "溜",
+                "zhuyin": "ㄌㄧㄡ"
+              },
+              {
+                "text": "滑",
+                "zhuyin": "ㄏㄨㄚˊ"
+              },
+              {
+                "text": "梯",
+                "zhuyin": "ㄊㄧ"
+              },
+              {
+                "text": "嗎",
+                "zhuyin": "˙ㄇㄚ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "件",
+                "zhuyin": "ㄐㄧㄢˋ"
+              },
+              {
+                "text": "你",
+                "zhuyin": "ㄋㄧˇ"
+              },
+              {
+                "text": "敢",
+                "zhuyin": "ㄍㄢˇ"
+              },
+              {
+                "text": "做",
+                "zhuyin": "ㄗㄨㄛˋ"
+              },
+              {
+                "text": "的",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "事",
+                "zhuyin": "ㄕˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "text": "我不敢溜滑梯。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "不",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "敢",
+                "zhuyin": "ㄍㄢˇ"
+              },
+              {
+                "text": "溜",
+                "zhuyin": "ㄌㄧㄡ"
+              },
+              {
+                "text": "滑",
+                "zhuyin": "ㄏㄨㄚˊ"
+              },
+              {
+                "text": "梯",
+                "zhuyin": "ㄊㄧ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "我不敢溜滑梯，因為太高了。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "不",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "敢",
+                "zhuyin": "ㄍㄢˇ"
+              },
+              {
+                "text": "溜",
+                "zhuyin": "ㄌㄧㄡ"
+              },
+              {
+                "text": "滑",
+                "zhuyin": "ㄏㄨㄚˊ"
+              },
+              {
+                "text": "梯",
+                "zhuyin": "ㄊㄧ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "因",
+                "zhuyin": "ㄧㄣ"
+              },
+              {
+                "text": "為",
+                "zhuyin": "ㄨㄟˋ"
+              },
+              {
+                "text": "太",
+                "zhuyin": "ㄊㄞˋ"
+              },
+              {
+                "text": "高",
+                "zhuyin": "ㄍㄠ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "我不敢溜滑梯，因為太高了，但是我敢跳繩。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "不",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "敢",
+                "zhuyin": "ㄍㄢˇ"
+              },
+              {
+                "text": "溜",
+                "zhuyin": "ㄌㄧㄡ"
+              },
+              {
+                "text": "滑",
+                "zhuyin": "ㄏㄨㄚˊ"
+              },
+              {
+                "text": "梯",
+                "zhuyin": "ㄊㄧ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "因",
+                "zhuyin": "ㄧㄣ"
+              },
+              {
+                "text": "為",
+                "zhuyin": "ㄨㄟˋ"
+              },
+              {
+                "text": "太",
+                "zhuyin": "ㄊㄞˋ"
+              },
+              {
+                "text": "高",
+                "zhuyin": "ㄍㄠ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "但",
+                "zhuyin": "ㄉㄢˋ"
+              },
+              {
+                "text": "是",
+                "zhuyin": "ㄕˋ"
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "敢",
+                "zhuyin": "ㄍㄢˇ"
+              },
+              {
+                "text": "跳",
+                "zhuyin": "ㄊㄧㄠˋ"
+              },
+              {
+                "text": "繩",
+                "zhuyin": "ㄕㄥˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "challenge",
+        "icon": "⏱️",
+        "title": {
+          "text": "挑戰格",
+          "characters": [
+            {
+              "text": "挑",
+              "zhuyin": "ㄊㄧㄠˇ"
+            },
+            {
+              "text": "戰",
+              "zhuyin": "ㄓㄢˋ"
+            },
+            {
+              "text": "格",
+              "zhuyin": "ㄍㄜˊ"
+            }
+          ]
+        },
+        "stars": 1,
+        "prompts": [
+          {
+            "text": "看看誰站得久？也可以坐著說。",
+            "characters": [
+              {
+                "text": "看",
+                "zhuyin": "ㄎㄢˋ"
+              },
+              {
+                "text": "看",
+                "zhuyin": "˙ㄎㄢ"
+              },
+              {
+                "text": "誰",
+                "zhuyin": "ㄕㄟˊ"
+              },
+              {
+                "text": "站",
+                "zhuyin": "ㄓㄢˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "久",
+                "zhuyin": "ㄐㄧㄡˇ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              },
+              {
+                "text": "也",
+                "zhuyin": "ㄧㄝˇ"
+              },
+              {
+                "text": "可",
+                "zhuyin": "ㄎㄜˇ"
+              },
+              {
+                "text": "以",
+                "zhuyin": "ㄧˇ"
+              },
+              {
+                "text": "坐",
+                "zhuyin": "ㄗㄨㄛˋ"
+              },
+              {
+                "text": "著",
+                "zhuyin": "˙ㄓㄜ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "看看誰站得久？再說一個不同的動作。",
+            "characters": [
+              {
+                "text": "看",
+                "zhuyin": "ㄎㄢˋ"
+              },
+              {
+                "text": "看",
+                "zhuyin": "˙ㄎㄢ"
+              },
+              {
+                "text": "誰",
+                "zhuyin": "ㄕㄟˊ"
+              },
+              {
+                "text": "站",
+                "zhuyin": "ㄓㄢˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "久",
+                "zhuyin": "ㄐㄧㄡˇ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "個",
+                "zhuyin": "ㄍㄜˋ"
+              },
+              {
+                "text": "不",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "同",
+                "zhuyin": "ㄊㄨㄥˊ"
+              },
+              {
+                "text": "的",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "動",
+                "zhuyin": "ㄉㄨㄥˋ"
+              },
+              {
+                "text": "作",
+                "zhuyin": "ㄗㄨㄛˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "看看誰站得久？再說一個你敢做的動作。",
+            "characters": [
+              {
+                "text": "看",
+                "zhuyin": "ㄎㄢˋ"
+              },
+              {
+                "text": "看",
+                "zhuyin": "˙ㄎㄢ"
+              },
+              {
+                "text": "誰",
+                "zhuyin": "ㄕㄟˊ"
+              },
+              {
+                "text": "站",
+                "zhuyin": "ㄓㄢˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "久",
+                "zhuyin": "ㄐㄧㄡˇ"
+              },
+              {
+                "text": "？",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "個",
+                "zhuyin": "ㄍㄜˋ"
+              },
+              {
+                "text": "你",
+                "zhuyin": "ㄋㄧˇ"
+              },
+              {
+                "text": "敢",
+                "zhuyin": "ㄍㄢˇ"
+              },
+              {
+                "text": "做",
+                "zhuyin": "ㄗㄨㄛˋ"
+              },
+              {
+                "text": "的",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "動",
+                "zhuyin": "ㄉㄨㄥˋ"
+              },
+              {
+                "text": "作",
+                "zhuyin": "ㄗㄨㄛˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "text": "我站得久。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "站",
+                "zhuyin": "ㄓㄢˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "久",
+                "zhuyin": "ㄐㄧㄡˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "我站得久，但是我也可以坐著玩。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "站",
+                "zhuyin": "ㄓㄢˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "久",
+                "zhuyin": "ㄐㄧㄡˇ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "但",
+                "zhuyin": "ㄉㄢˋ"
+              },
+              {
+                "text": "是",
+                "zhuyin": "ㄕˋ"
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "也",
+                "zhuyin": "ㄧㄝˇ"
+              },
+              {
+                "text": "可",
+                "zhuyin": "ㄎㄜˇ"
+              },
+              {
+                "text": "以",
+                "zhuyin": "ㄧˇ"
+              },
+              {
+                "text": "坐",
+                "zhuyin": "ㄗㄨㄛˋ"
+              },
+              {
+                "text": "著",
+                "zhuyin": "˙ㄓㄜ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "看看誰站得久，我站得久，但是朋友跳得高。",
+            "characters": [
+              {
+                "text": "看",
+                "zhuyin": "ㄎㄢˋ"
+              },
+              {
+                "text": "看",
+                "zhuyin": "˙ㄎㄢ"
+              },
+              {
+                "text": "誰",
+                "zhuyin": "ㄕㄟˊ"
+              },
+              {
+                "text": "站",
+                "zhuyin": "ㄓㄢˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "久",
+                "zhuyin": "ㄐㄧㄡˇ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "站",
+                "zhuyin": "ㄓㄢˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "久",
+                "zhuyin": "ㄐㄧㄡˇ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "但",
+                "zhuyin": "ㄉㄢˋ"
+              },
+              {
+                "text": "是",
+                "zhuyin": "ㄕˋ"
+              },
+              {
+                "text": "朋",
+                "zhuyin": "ㄆㄥˊ"
+              },
+              {
+                "text": "友",
+                "zhuyin": "ㄧㄡˇ"
+              },
+              {
+                "text": "跳",
+                "zhuyin": "ㄊㄧㄠˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "高",
+                "zhuyin": "ㄍㄠ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "time",
+        "icon": "🗓️",
+        "title": {
+          "text": "時間格",
+          "characters": [
+            {
+              "text": "時",
+              "zhuyin": "ㄕˊ"
+            },
+            {
+              "text": "間",
+              "zhuyin": "ㄐㄧㄢ"
+            },
+            {
+              "text": "格",
+              "zhuyin": "ㄍㄜˊ"
+            }
+          ]
+        },
+        "stars": 1,
+        "prompts": [
+          {
+            "text": "用昨天才說一句話。",
+            "characters": [
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "昨",
+                "zhuyin": "ㄗㄨㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "才",
+                "zhuyin": "ㄘㄞˊ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "話",
+                "zhuyin": "ㄏㄨㄚˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "用昨天才說一句話，再說今天做什麼。",
+            "characters": [
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "昨",
+                "zhuyin": "ㄗㄨㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "才",
+                "zhuyin": "ㄘㄞˊ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "話",
+                "zhuyin": "ㄏㄨㄚˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "今",
+                "zhuyin": "ㄐㄧㄣ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "做",
+                "zhuyin": "ㄗㄨㄛˋ"
+              },
+              {
+                "text": "什",
+                "zhuyin": "ㄕㄣˊ"
+              },
+              {
+                "text": "麼",
+                "zhuyin": "˙ㄇㄜ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "用昨天才說一句話，再說今天和昨天有什麼不同。",
+            "characters": [
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "昨",
+                "zhuyin": "ㄗㄨㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "才",
+                "zhuyin": "ㄘㄞˊ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "話",
+                "zhuyin": "ㄏㄨㄚˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "今",
+                "zhuyin": "ㄐㄧㄣ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "和",
+                "zhuyin": "ㄏㄢˋ"
+              },
+              {
+                "text": "昨",
+                "zhuyin": "ㄗㄨㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "有",
+                "zhuyin": "ㄧㄡˇ"
+              },
+              {
+                "text": "什",
+                "zhuyin": "ㄕㄣˊ"
+              },
+              {
+                "text": "麼",
+                "zhuyin": "˙ㄇㄜ"
+              },
+              {
+                "text": "不",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "同",
+                "zhuyin": "ㄊㄨㄥˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "text": "我昨天才學跳繩。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "昨",
+                "zhuyin": "ㄗㄨㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "才",
+                "zhuyin": "ㄘㄞˊ"
+              },
+              {
+                "text": "學",
+                "zhuyin": "ㄒㄩㄝˊ"
+              },
+              {
+                "text": "跳",
+                "zhuyin": "ㄊㄧㄠˋ"
+              },
+              {
+                "text": "繩",
+                "zhuyin": "ㄕㄥˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "我昨天才學跳繩，今天又跳了一次。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "昨",
+                "zhuyin": "ㄗㄨㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "才",
+                "zhuyin": "ㄘㄞˊ"
+              },
+              {
+                "text": "學",
+                "zhuyin": "ㄒㄩㄝˊ"
+              },
+              {
+                "text": "跳",
+                "zhuyin": "ㄊㄧㄠˋ"
+              },
+              {
+                "text": "繩",
+                "zhuyin": "ㄕㄥˊ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "今",
+                "zhuyin": "ㄐㄧㄣ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "又",
+                "zhuyin": "ㄧㄡˋ"
+              },
+              {
+                "text": "跳",
+                "zhuyin": "ㄊㄧㄠˋ"
+              },
+              {
+                "text": "了",
+                "zhuyin": "˙ㄌㄜ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "次",
+                "zhuyin": "ㄘˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "我昨天才學跳繩，昨天跳得慢，今天跳得快。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "昨",
+                "zhuyin": "ㄗㄨㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "才",
+                "zhuyin": "ㄘㄞˊ"
+              },
+              {
+                "text": "學",
+                "zhuyin": "ㄒㄩㄝˊ"
+              },
+              {
+                "text": "跳",
+                "zhuyin": "ㄊㄧㄠˋ"
+              },
+              {
+                "text": "繩",
+                "zhuyin": "ㄕㄥˊ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "昨",
+                "zhuyin": "ㄗㄨㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "跳",
+                "zhuyin": "ㄊㄧㄠˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "慢",
+                "zhuyin": "ㄇㄢˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "今",
+                "zhuyin": "ㄐㄧㄣ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "跳",
+                "zhuyin": "ㄊㄧㄠˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "快",
+                "zhuyin": "ㄎㄨㄞˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rock",
+        "icon": "🎲",
+        "title": {
+          "text": "猜拳格",
+          "characters": [
+            {
+              "text": "猜",
+              "zhuyin": "ㄘㄞ"
+            },
+            {
+              "text": "拳",
+              "zhuyin": "ㄑㄩㄢˊ"
+            },
+            {
+              "text": "格",
+              "zhuyin": "ㄍㄜˊ"
+            }
+          ]
+        },
+        "stars": 1,
+        "prompts": [
+          {
+            "text": "跟另一組猜拳，先說剪刀、石頭、布。",
+            "characters": [
+              {
+                "text": "跟",
+                "zhuyin": "ㄍㄣ"
+              },
+              {
+                "text": "另",
+                "zhuyin": "ㄌㄧㄥˋ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "組",
+                "zhuyin": "ㄗㄨˇ"
+              },
+              {
+                "text": "猜",
+                "zhuyin": "ㄘㄞ"
+              },
+              {
+                "text": "拳",
+                "zhuyin": "ㄑㄩㄢˊ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "先",
+                "zhuyin": "ㄒㄧㄢ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "剪",
+                "zhuyin": "ㄐㄧㄢˇ"
+              },
+              {
+                "text": "刀",
+                "zhuyin": "ㄉㄠ"
+              },
+              {
+                "text": "、",
+                "zhuyin": ""
+              },
+              {
+                "text": "石",
+                "zhuyin": "ㄕˊ"
+              },
+              {
+                "text": "頭",
+                "zhuyin": "˙ㄊㄡ"
+              },
+              {
+                "text": "、",
+                "zhuyin": ""
+              },
+              {
+                "text": "布",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "跟另一組猜拳，再說你敢玩什麼。",
+            "characters": [
+              {
+                "text": "跟",
+                "zhuyin": "ㄍㄣ"
+              },
+              {
+                "text": "另",
+                "zhuyin": "ㄌㄧㄥˋ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "組",
+                "zhuyin": "ㄗㄨˇ"
+              },
+              {
+                "text": "猜",
+                "zhuyin": "ㄘㄞ"
+              },
+              {
+                "text": "拳",
+                "zhuyin": "ㄑㄩㄢˊ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "你",
+                "zhuyin": "ㄋㄧˇ"
+              },
+              {
+                "text": "敢",
+                "zhuyin": "ㄍㄢˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "什",
+                "zhuyin": "ㄕㄣˊ"
+              },
+              {
+                "text": "麼",
+                "zhuyin": "˙ㄇㄜ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "跟另一組猜拳，再用因為說說你想玩什麼。",
+            "characters": [
+              {
+                "text": "跟",
+                "zhuyin": "ㄍㄣ"
+              },
+              {
+                "text": "另",
+                "zhuyin": "ㄌㄧㄥˋ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "組",
+                "zhuyin": "ㄗㄨˇ"
+              },
+              {
+                "text": "猜",
+                "zhuyin": "ㄘㄞ"
+              },
+              {
+                "text": "拳",
+                "zhuyin": "ㄑㄩㄢˊ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "因",
+                "zhuyin": "ㄧㄣ"
+              },
+              {
+                "text": "為",
+                "zhuyin": "ㄨㄟˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "你",
+                "zhuyin": "ㄋㄧˇ"
+              },
+              {
+                "text": "想",
+                "zhuyin": "ㄒㄧㄤˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "什",
+                "zhuyin": "ㄕㄣˊ"
+              },
+              {
+                "text": "麼",
+                "zhuyin": "˙ㄇㄜ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "text": "剪刀、石頭、布。",
+            "characters": [
+              {
+                "text": "剪",
+                "zhuyin": "ㄐㄧㄢˇ"
+              },
+              {
+                "text": "刀",
+                "zhuyin": "ㄉㄠ"
+              },
+              {
+                "text": "、",
+                "zhuyin": ""
+              },
+              {
+                "text": "石",
+                "zhuyin": "ㄕˊ"
+              },
+              {
+                "text": "頭",
+                "zhuyin": "˙ㄊㄡ"
+              },
+              {
+                "text": "、",
+                "zhuyin": ""
+              },
+              {
+                "text": "布",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "剪刀、石頭、布。我敢玩捉迷藏。",
+            "characters": [
+              {
+                "text": "剪",
+                "zhuyin": "ㄐㄧㄢˇ"
+              },
+              {
+                "text": "刀",
+                "zhuyin": "ㄉㄠ"
+              },
+              {
+                "text": "、",
+                "zhuyin": ""
+              },
+              {
+                "text": "石",
+                "zhuyin": "ㄕˊ"
+              },
+              {
+                "text": "頭",
+                "zhuyin": "˙ㄊㄡ"
+              },
+              {
+                "text": "、",
+                "zhuyin": ""
+              },
+              {
+                "text": "布",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "敢",
+                "zhuyin": "ㄍㄢˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "捉",
+                "zhuyin": "ㄓㄨㄛ"
+              },
+              {
+                "text": "迷",
+                "zhuyin": "ㄇㄧˊ"
+              },
+              {
+                "text": "藏",
+                "zhuyin": "ㄘㄤˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "剪刀、石頭、布。我想玩捉迷藏，因為很好玩。",
+            "characters": [
+              {
+                "text": "剪",
+                "zhuyin": "ㄐㄧㄢˇ"
+              },
+              {
+                "text": "刀",
+                "zhuyin": "ㄉㄠ"
+              },
+              {
+                "text": "、",
+                "zhuyin": ""
+              },
+              {
+                "text": "石",
+                "zhuyin": "ㄕˊ"
+              },
+              {
+                "text": "頭",
+                "zhuyin": "˙ㄊㄡ"
+              },
+              {
+                "text": "、",
+                "zhuyin": ""
+              },
+              {
+                "text": "布",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              },
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "想",
+                "zhuyin": "ㄒㄧㄤˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "捉",
+                "zhuyin": "ㄓㄨㄛ"
+              },
+              {
+                "text": "迷",
+                "zhuyin": "ㄇㄧˊ"
+              },
+              {
+                "text": "藏",
+                "zhuyin": "ㄘㄤˊ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "因",
+                "zhuyin": "ㄧㄣ"
+              },
+              {
+                "text": "為",
+                "zhuyin": "ㄨㄟˋ"
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "玩",
+                "zhuyin": "ㄨㄢˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reward",
+        "icon": "⭐",
+        "title": {
+          "text": "獎勵格",
+          "characters": [
+            {
+              "text": "獎",
+              "zhuyin": "ㄐㄧㄤˇ"
+            },
+            {
+              "text": "勵",
+              "zhuyin": "ㄌㄧˋ"
+            },
+            {
+              "text": "格",
+              "zhuyin": "ㄍㄜˊ"
+            }
+          ]
+        },
+        "stars": 2,
+        "prompts": [
+          {
+            "text": "用敢或不敢說一句話。",
+            "characters": [
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "敢",
+                "zhuyin": "ㄍㄢˇ"
+              },
+              {
+                "text": "或",
+                "zhuyin": "ㄏㄨㄛˋ"
+              },
+              {
+                "text": "不",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "敢",
+                "zhuyin": "ㄍㄢˇ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "話",
+                "zhuyin": "ㄏㄨㄚˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "用找得到或找不到說一句話，再說原因。",
+            "characters": [
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "或",
+                "zhuyin": "ㄏㄨㄛˋ"
+              },
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "不",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "話",
+                "zhuyin": "ㄏㄨㄚˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "原",
+                "zhuyin": "ㄩㄢˊ"
+              },
+              {
+                "text": "因",
+                "zhuyin": "ㄧㄣ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "用昨天才說一句話，再加但是。",
+            "characters": [
+              {
+                "text": "用",
+                "zhuyin": "ㄩㄥˋ"
+              },
+              {
+                "text": "昨",
+                "zhuyin": "ㄗㄨㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "才",
+                "zhuyin": "ㄘㄞˊ"
+              },
+              {
+                "text": "說",
+                "zhuyin": "ㄕㄨㄛ"
+              },
+              {
+                "text": "一",
+                "zhuyin": "ㄧ"
+              },
+              {
+                "text": "句",
+                "zhuyin": "ㄐㄩˋ"
+              },
+              {
+                "text": "話",
+                "zhuyin": "ㄏㄨㄚˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "再",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "加",
+                "zhuyin": "ㄐㄧㄚ"
+              },
+              {
+                "text": "但",
+                "zhuyin": "ㄉㄢˋ"
+              },
+              {
+                "text": "是",
+                "zhuyin": "ㄕˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "text": "我敢跳繩。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "敢",
+                "zhuyin": "ㄍㄢˇ"
+              },
+              {
+                "text": "跳",
+                "zhuyin": "ㄊㄧㄠˋ"
+              },
+              {
+                "text": "繩",
+                "zhuyin": "ㄕㄥˊ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "我找不到卡片，因為卡片在桌子下。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "找",
+                "zhuyin": "ㄓㄠˇ"
+              },
+              {
+                "text": "不",
+                "zhuyin": "ㄅㄨˋ"
+              },
+              {
+                "text": "到",
+                "zhuyin": "ㄉㄠˋ"
+              },
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "片",
+                "zhuyin": "ㄆㄧㄢˋ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "因",
+                "zhuyin": "ㄧㄣ"
+              },
+              {
+                "text": "為",
+                "zhuyin": "ㄨㄟˋ"
+              },
+              {
+                "text": "卡",
+                "zhuyin": "ㄎㄚˇ"
+              },
+              {
+                "text": "片",
+                "zhuyin": "ㄆㄧㄢˋ"
+              },
+              {
+                "text": "在",
+                "zhuyin": "ㄗㄞˋ"
+              },
+              {
+                "text": "桌",
+                "zhuyin": "ㄓㄨㄛ"
+              },
+              {
+                "text": "子",
+                "zhuyin": "˙ㄗ"
+              },
+              {
+                "text": "下",
+                "zhuyin": "ㄒㄧㄚˋ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          },
+          {
+            "text": "我昨天才學跳繩，但是今天跳得很好。",
+            "characters": [
+              {
+                "text": "我",
+                "zhuyin": "ㄨㄛˇ"
+              },
+              {
+                "text": "昨",
+                "zhuyin": "ㄗㄨㄛˊ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "才",
+                "zhuyin": "ㄘㄞˊ"
+              },
+              {
+                "text": "學",
+                "zhuyin": "ㄒㄩㄝˊ"
+              },
+              {
+                "text": "跳",
+                "zhuyin": "ㄊㄧㄠˋ"
+              },
+              {
+                "text": "繩",
+                "zhuyin": "ㄕㄥˊ"
+              },
+              {
+                "text": "，",
+                "zhuyin": ""
+              },
+              {
+                "text": "但",
+                "zhuyin": "ㄉㄢˋ"
+              },
+              {
+                "text": "是",
+                "zhuyin": "ㄕˋ"
+              },
+              {
+                "text": "今",
+                "zhuyin": "ㄐㄧㄣ"
+              },
+              {
+                "text": "天",
+                "zhuyin": "ㄊㄧㄢ"
+              },
+              {
+                "text": "跳",
+                "zhuyin": "ㄊㄧㄠˋ"
+              },
+              {
+                "text": "得",
+                "zhuyin": "˙ㄉㄜ"
+              },
+              {
+                "text": "很",
+                "zhuyin": "ㄏㄣˇ"
+              },
+              {
+                "text": "好",
+                "zhuyin": "ㄏㄠˇ"
+              },
+              {
+                "text": "。",
+                "zhuyin": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }
